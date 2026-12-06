@@ -1,0 +1,46 @@
+{
+  "states": [
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "menu",
+      "label": "Expand Images",
+      "sha256": "6759e7425cf6f9699041ef058459b180d2130e4bb1a9cc92a8c4519d4f722965"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-2.png",
+      "index": 1,
+      "kind": "menu",
+      "label": "Expand PDF",
+      "sha256": "00d05165740891a152d30b540e89cb6d91bc9dd3a7a05435429fe18efbba1e6c"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-3.png",
+      "index": 2,
+      "kind": "menu",
+      "label": "Expand Data",
+      "sha256": "5bfc9a60deff4c698dadcfbd6c1a19ed97e5015fa40f06b926c06eddc0d4ed47"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-4.png",
+      "index": 3,
+      "kind": "menu",
+      "label": "Expand Developer",
+      "sha256": "fec14d29c93e6278a3d4ee3241039f3228f097c145b84c76affb74bd3600a7b0"
+    }
+  ],
+  "url": "https://jellykit.site/",
+  "width": 1440
+}

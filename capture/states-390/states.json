@@ -1,0 +1,28 @@
+{
+  "states": [
+    {
+      "changed": [
+        "expanded",
+        "dialog appeared"
+      ],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "menu",
+      "label": "Local",
+      "sha256": "37612cc3ab384ec57cac1ed8e24e5c7600eba5b7869e672b2ffdfb6379240c38"
+    },
+    {
+      "changed": [
+        "expanded",
+        "dialog appeared"
+      ],
+      "file": "state-2.png",
+      "index": 1,
+      "kind": "dialog",
+      "label": "Language: EN",
+      "sha256": "0a7acf57db3ceb799368ceb0a21eb2cc70bdc549e2e542b566d4575fa8a48308"
+    }
+  ],
+  "url": "https://jellykit.site/",
+  "width": 390
+}

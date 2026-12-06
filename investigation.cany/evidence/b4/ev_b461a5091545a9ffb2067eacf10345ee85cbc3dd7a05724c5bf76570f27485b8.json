@@ -1,0 +1,357 @@
+{
+  "id": "ev_b461a5091545a9ffb2067eacf10345ee85cbc3dd7a05724c5bf76570f27485b8",
+  "subject": {
+    "kind": "website",
+    "name": "https://jellykit.site/"
+  },
+  "operation": "web_page_watch",
+  "params": {
+    "endpoint": "http://127.0.0.1:50815",
+    "sensitive_value_declarations": 0
+  },
+  "result": {
+    "accessibility": null,
+    "console": {
+      "count": 0,
+      "entries": [],
+      "has_text": false
+    },
+    "dom": {
+      "attribute_names": [
+        "alt",
+        "aria-atomic",
+        "aria-controls",
+        "aria-current",
+        "aria-expanded",
+        "aria-haspopup",
+        "aria-hidden",
+        "aria-label",
+        "aria-labelledby",
+        "aria-live",
+        "as",
+        "async",
+        "charset",
+        "class",
+        "content",
+        "crossorigin",
+        "cx",
+        "cy",
+        "d",
+        "data-cat",
+        "data-nscript",
+        "data-precedence",
+        "data-sponsor-link",
+        "data-support-link",
+        "data-theme",
+        "data-tool",
+        "data-umami-event",
+        "data-umami-event-slot",
+        "data-umami-event-sponsor",
+        "data-website-id",
+        "dir",
+        "fetchpriority",
+        "fill",
+        "height",
+        "hidden",
+        "href",
+        "hreflang",
+        "id",
+        "lang",
+        "multiple",
+        "name",
+        "nomodule",
+        "points",
+        "preserveaspectratio",
+        "property",
+        "r",
+        "rel",
+        "rx",
+        "ry",
+        "src",
+        "stroke",
+        "stroke-linecap",
+        "stroke-linejoin",
+        "stroke-width",
+        "style",
+        "tabindex",
+        "target",
+        "title",
+        "type",
+        "viewbox",
+        "width",
+        "x",
+        "x1",
+        "x2",
+        "xmlns",
+        "y",
+        "y1",
+        "y2"
+      ],
+      "elements_by_name": {
+        "a": 272,
+        "aside": 1,
+        "b": 2,
+        "body": 1,
+        "br": 4,
+        "button": 23,
+        "circle": 86,
+        "dialog": 3,
+        "div": 358,
+        "ellipse": 4,
+        "footer": 1,
+        "h1": 1,
+        "h2": 17,
+        "h3": 65,
+        "head": 1,
+        "header": 12,
+        "html": 1,
+        "i": 1,
+        "img": 12,
+        "input": 1,
+        "kbd": 6,
+        "li": 93,
+        "line": 25,
+        "link": 44,
+        "main": 1,
+        "mark": 2,
+        "meta": 19,
+        "nav": 5,
+        "next-route-announcer": 1,
+        "ol": 1,
+        "p": 110,
+        "path": 1018,
+        "polyline": 1,
+        "rect": 57,
+        "script": 25,
+        "section": 18,
+        "span": 950,
+        "svg": 397,
+        "title": 1,
+        "ul": 9
+      },
+      "text_nodes": 790,
+      "total_nodes": 4492,
+      "truncated": false
+    },
+    "dropped_events": 0,
+    "frame_origins": [
+      "https://jellykit.site"
+    ],
+    "network": {
+      "request_count": 0,
+      "requests": []
+    },
+    "origin": "https://jellykit.site/",
+    "resources": [
+      {
+        "mime_type": "text/javascript",
+        "type": "Script",
+        "url": "https://analytics.jellykit.site/script.js"
+      },
+      {
+        "mime_type": "image/svg+xml",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/switch-ai.svg"
+      },
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://jellykit.site/_next/static/media/inter-latin-opsz-normal.34fk6-9m1aguk.woff2"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/epic-desk.png"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/clave.png"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/doomers-ai.png"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/codecrafters.png"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/aspen.png"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/mojoz-gummishooter.png"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/slipscore.png"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/hydradb.png"
+      },
+      {
+        "mime_type": "image/jpeg",
+        "type": "Image",
+        "url": "https://jellykit.site/x-avatar.jpg"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/context-dev.png"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://jellykit.site/sponsors/the-assembly.png"
+      }
+    ],
+    "scripts": [
+      {
+        "length": 263,
+        "source_map_url": null,
+        "url": "https://jellykit.site/"
+      },
+      {
+        "length": 13894,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/3p7gnnvnrg033.js"
+      },
+      {
+        "length": 31519,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/0orbntuk79rbk.js"
+      },
+      {
+        "length": 9722,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/turbopack-1cjz8nyjp9_8g.js"
+      },
+      {
+        "length": 34187,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/14e91sw76wfsf.js"
+      },
+      {
+        "length": 46798,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/22wp9qqj869pr.js"
+      },
+      {
+        "length": 155815,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/3qyj6223gkpvi.js"
+      },
+      {
+        "length": 204555,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/1zme0pwsddiwy.js"
+      },
+      {
+        "length": 30338,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/0mgkeu9orylvf.js"
+      },
+      {
+        "length": 14445,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/42g4keemyscee.js"
+      },
+      {
+        "length": 15103,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/0ejfx90ft42q6.js"
+      },
+      {
+        "length": 27720,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/2rd76d3o6804c.js"
+      },
+      {
+        "length": 101262,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/03_nylhfnz023.js"
+      },
+      {
+        "length": 228089,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/2ry38hiwbkyv7.js"
+      },
+      {
+        "length": 1115840,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/2u0-zdb85kcy1.js"
+      },
+      {
+        "length": 4773,
+        "source_map_url": null,
+        "url": "https://analytics.jellykit.site/script.js"
+      },
+      {
+        "length": 18658,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/3c8v9t-unecm8.js"
+      },
+      {
+        "length": 19914,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/36rz85r30p5l_.js"
+      },
+      {
+        "length": 12677,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/28njvhsp8gr8s.js"
+      },
+      {
+        "length": 31332,
+        "source_map_url": null,
+        "url": "https://jellykit.site/_next/static/chunks/2td_grddv_4rq.js"
+      }
+    ],
+    "scripts_truncated": false,
+    "secret_redactions": 0,
+    "storage_keys": null,
+    "watch_ms": 10000,
+    "websockets": {
+      "connections": [],
+      "frames": []
+    }
+  },
+  "summary": "Watched https://jellykit.site/ for 10000ms: 0 request outline(s), 0 console entr(y/ies).",
+  "confidence": "observed",
+  "authority": "earlier-record",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "passive_snapshot",
+      "message": "A passive observation of one moment in a live page; it shows what happened during the window, not everything the page can do."
+    },
+    {
+      "code": "values_not_kept",
+      "message": "Cookies, authorization headers and storage values are never kept; JSON bodies are reduced to outlines and declared secrets are redacted."
+    }
+  ],
+  "coverage": {
+    "status": "partial"
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://jellykit.site/"
+    }
+  ],
+  "links": []
+}

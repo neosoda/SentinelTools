@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/recent/",
+    "slug": "recent",
+    "url": "https://jellykit.site/recent/"
+  },
+  {
+    "path": "/favorites/",
+    "slug": "favorites",
+    "url": "https://jellykit.site/favorites/"
+  },
+  {
+    "path": "/images/",
+    "slug": "images",
+    "url": "https://jellykit.site/images/"
+  },
+  {
+    "path": "/pdf/",
+    "slug": "pdf",
+    "url": "https://jellykit.site/pdf/"
+  }
+]

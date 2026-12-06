@@ -1,0 +1,86 @@
+{
+  "states": [
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "menu",
+      "label": "Expand Images",
+      "sha256": "c13edd966c1bb343e9cfea18e756c8d9fe03b967ae09c5ca3659a9c8ed1e0a5b"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-2.png",
+      "index": 1,
+      "kind": "menu",
+      "label": "Expand PDF",
+      "sha256": "993ed78ffb9a72cf22f8b3eea3708708e09d306cac3d0230c110cc4f141d6d30"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-3.png",
+      "index": 2,
+      "kind": "menu",
+      "label": "Expand Data",
+      "sha256": "a3235c39b2f98d2aa384de0af650fdbb740bd08f53f8b4b95d77b8f809fc405c"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-4.png",
+      "index": 3,
+      "kind": "menu",
+      "label": "Expand Developer",
+      "sha256": "807ad556e0beee93cb8abb8074442ea6e2034f7ebe9112a244423405e8be7211"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-5.png",
+      "index": 4,
+      "kind": "menu",
+      "label": "Expand Text",
+      "sha256": "1cbf281734c04ae236b8b0fe50ab68eeedeca0bf16b42f18d9cea93488939d32"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-6.png",
+      "index": 5,
+      "kind": "menu",
+      "label": "Expand Design",
+      "sha256": "a1a627b8a10abccf818496d8d9ce42148d8c19579406500fe150c837f53186bb"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-7.png",
+      "index": 6,
+      "kind": "menu",
+      "label": "Expand Career",
+      "sha256": "ba169797abdb284227bbb978ade1e34975b6a638b9c5fba241c0c3627e486ee1"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-8.png",
+      "index": 7,
+      "kind": "menu",
+      "label": "Expand Files",
+      "sha256": "d07f95f0c1b0157e4a6e856c5044be4232002cf65781e6fac060c7117bc257e8"
+    }
+  ],
+  "url": "http://127.0.0.1:54842/",
+  "width": 1440
+}

@@ -1,0 +1,581 @@
+{
+  "id": "ev_315b654749d982deae39eb58aad01c8b8c039163917a348ca693895b406473d9",
+  "subject": {
+    "kind": "website",
+    "name": "https://jellykit.site/images/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": true,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 106,
+      "images": 0,
+      "links": 165,
+      "outline": 565
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 134,
+          "value": "#fdfcf9"
+        },
+        {
+          "count": 99,
+          "value": "#a9b5ef"
+        },
+        {
+          "count": 9,
+          "value": "#f2c0d6"
+        },
+        {
+          "count": 9,
+          "value": "#2a2723"
+        },
+        {
+          "count": 7,
+          "value": "#f3b1a8"
+        },
+        {
+          "count": 4,
+          "value": "#f6dc84"
+        },
+        {
+          "count": 4,
+          "value": "#aee3c6"
+        },
+        {
+          "count": 4,
+          "value": "#e2b1ec"
+        },
+        {
+          "count": 3,
+          "value": "#ffffff"
+        },
+        {
+          "count": 3,
+          "value": "#2a272321"
+        },
+        {
+          "count": 3,
+          "value": "#a9b6ec38"
+        },
+        {
+          "count": 2,
+          "value": "#d6ecaa"
+        },
+        {
+          "count": 2,
+          "value": "#d2c9f0"
+        },
+        {
+          "count": 2,
+          "value": "#f4c79a"
+        },
+        {
+          "count": 2,
+          "value": "#e0c7aa"
+        },
+        {
+          "count": 2,
+          "value": "#f1b3cb"
+        }
+      ],
+      "css_variables": {
+        "--accent": "#3554f5",
+        "--accent-fg": "#fff",
+        "--acid": "#d6ecaa",
+        "--active": "#1111111a",
+        "--animate-pulse": "pulse 2s cubic-bezier(.4, 0, .6, 1) infinite",
+        "--animate-spin": "spin 1s linear infinite",
+        "--aspect-video": "16 / 9",
+        "--blue": "#a9b5ef",
+        "--bw": "1px",
+        "--cat": "var(--yellow)",
+        "--cat-soft": "color-mix(in srgb, var(--cat) 22%, transparent)",
+        "--cat-tint": "color-mix(in srgb, var(--cat) 14%, var(--surface))",
+        "--color-black": "#000",
+        "--color-white": "#fff",
+        "--container-2xl": "42rem",
+        "--container-3xl": "48rem",
+        "--container-4xl": "56rem",
+        "--container-6xl": "72rem",
+        "--container-lg": "32rem",
+        "--container-md": "28rem",
+        "--container-sm": "24rem",
+        "--container-xl": "36rem",
+        "--container-xs": "20rem",
+        "--coral": "#f3b1a8",
+        "--cyan": "#a8dde3",
+        "--danger": "#d4291b",
+        "--danger-soft": "#d4291b1a",
+        "--default-font-family": "var(--font-sans)",
+        "--default-mono-font-family": "var(--font-mono)",
+        "--default-transition-duration": ".15s",
+        "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+        "--dur": ".18s",
+        "--dur-fast": ".12s",
+        "--dur-slow": ".24s",
+        "--ease": "cubic-bezier(.2, .8, .2, 1)",
+        "--edge": "#2a272321",
+        "--edge-strong": "#2a27233d",
+        "--field": "#fff",
+        "--focus": "#3554f5",
+        "--font-display": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
+        "--font-mono": "ui-monospace, \"SF Mono\", SFMono-Regular, \"JetBrains Mono\", Menlo, Consolas, monospace",
+        "--font-sans": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
+        "--font-serif": "ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif",
+        "--font-weight-black": "900",
+        "--font-weight-bold": "700",
+        "--font-weight-extrabold": "800",
+        "--font-weight-medium": "500",
+        "--font-weight-normal": "400",
+        "--font-weight-semibold": "600",
+        "--header-height": "56px",
+        "--hover": "#2a27230a",
+        "--ink": "#2a2723",
+        "--ink-2": "#4d4943",
+        "--ink-3": "#6e6a62",
+        "--ink-4": "#9e998f",
+        "--ink-rgb": "42 39 35",
+        "--lavender": "#d2c9f0",
+        "--leading-relaxed": "1.625",
+        "--leading-snug": "1.375",
+        "--leading-tight": "1.25",
+        "--lightningcss-dark": "",
+        "--lightningcss-light": "initial",
+        "--line-mid": "#2a272329",
+        "--line-soft": "#2a272314",
+        "--magenta": "#e2b1ec",
+        "--mint": "#aee3c6",
+        "--on-cat": "#111",
+        "--orange": "#f4c79a",
+        "--paper": "#f7f5f0",
+        "--paper-2": "#f2efe8",
+        "--pink": "#f2c0d6",
+        "--r": "10px",
+        "--r-lg": "14px",
+        "--r-sm": "6px",
+        "--rose": "#f1b3cb",
+        "--sh": "0 1px 2px #2a27230d, 0 4px 14px #2a27230f",
+        "--sh-lg": "0 2px 4px #2a27230d, 0 12px 28px #2a272314",
+        "--sh-sm": "0 1px 2px #2a27230f",
+        "--sh-xl": "0 4px 8px #2a27230f, 0 20px 44px #2a27231a",
+        "--shadow-color": "#2a27231a",
+        "--sidebar-width": "248px",
+        "--spacing": ".25rem",
+        "--success": "#12804a",
+        "--success-soft": "#12804a1f",
+        "--surface": "#fdfcf9",
+        "--surface-2": "#efebe3",
+        "--syn-comment": "#77736a",
+        "--syn-fn": "#00707f",
+        "--syn-key": "#2f4fe0",
+        "--syn-keyword": "#9b21b8",
+        "--syn-number": "#b04a00",
+        "--syn-string": "#17733a",
+        "--tan": "#e0c7aa",
+        "--text-2xl--line-height": "calc(2 / 1.5)",
+        "--text-3xl": "1.875rem",
+        "--text-3xl--line-height": "calc(2.25 / 1.875)",
+        "--text-5xl": "3rem",
+        "--text-5xl--line-height": "1",
+        "--text-6xl": "3.75rem",
+        "--text-6xl--line-height": "1",
+        "--text-7xl": "4.5rem",
+        "--text-7xl--line-height": "1",
+        "--text-8xl": "6rem",
+        "--text-8xl--line-height": "1",
+        "--text-base--line-height": "calc(1.5 / 1)",
+        "--text-lg": "17px",
+        "--text-lg--line-height": "calc(1.75 / 1.125)",
+        "--text-sm--line-height": "calc(1.25 / .875)",
+        "--text-xl--line-height": "calc(1.75 / 1.25)",
+        "--text-xs--line-height": "calc(1 / .75)",
+        "--tracking-normal": "0em",
+        "--tracking-tight": "-.025em",
+        "--tracking-tighter": "-.05em",
+        "--tracking-wide": ".025em",
+        "--tracking-wider": ".05em",
+        "--tracking-widest": ".1em",
+        "--warning": "#9a6500",
+        "--warning-soft": "#9a65001f",
+        "--yellow": "#f6dc84"
+      },
+      "font_faces": [
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "100 900"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 103,
+          "value": "13px"
+        },
+        {
+          "count": 99,
+          "value": "16px"
+        },
+        {
+          "count": 91,
+          "value": "9.5px"
+        },
+        {
+          "count": 44,
+          "value": "12px"
+        },
+        {
+          "count": 23,
+          "value": "13.5px"
+        },
+        {
+          "count": 16,
+          "value": "11px"
+        },
+        {
+          "count": 4,
+          "value": "14px"
+        },
+        {
+          "count": 4,
+          "value": "10px"
+        },
+        {
+          "count": 3,
+          "value": "24px"
+        },
+        {
+          "count": 3,
+          "value": "21px"
+        },
+        {
+          "count": 2,
+          "value": "17px"
+        },
+        {
+          "count": 2,
+          "value": "10.5px"
+        },
+        {
+          "count": 1,
+          "value": "80px"
+        },
+        {
+          "count": 1,
+          "value": "19px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 131,
+          "value": "700"
+        },
+        {
+          "count": 118,
+          "value": "600"
+        },
+        {
+          "count": 108,
+          "value": "400"
+        },
+        {
+          "count": 22,
+          "value": "650"
+        },
+        {
+          "count": 12,
+          "value": "800"
+        },
+        {
+          "count": 4,
+          "value": "900"
+        },
+        {
+          "count": 1,
+          "value": "500"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 375,
+          "value": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif"
+        },
+        {
+          "count": 21,
+          "value": "ui-monospace, \"SF Mono\", SFMono-Regular, \"JetBrains Mono\", Menlo, Consolas, monospace"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 1,
+          "value": "1320px"
+        },
+        {
+          "count": 1,
+          "value": "672px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 108,
+          "value": "14px"
+        },
+        {
+          "count": 107,
+          "value": "3px"
+        },
+        {
+          "count": 100,
+          "value": "6px"
+        },
+        {
+          "count": 60,
+          "value": "4px"
+        },
+        {
+          "count": 19,
+          "value": "10px"
+        },
+        {
+          "count": 11,
+          "value": "9999px"
+        },
+        {
+          "count": 8,
+          "value": "5px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 103,
+          "value": "rgba(42, 39, 35, 0.05) 0px 1px 2px 0px, rgba(42, 39, 35, 0.06) 0px 4px 14px 0px"
+        },
+        {
+          "count": 10,
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.06) 0px 1px 2px 0px"
+        },
+        {
+          "count": 2,
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.1) 1.5px 1.5px 0px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.05) 0px 1px 2px 0px, rgba(42, 39, 35, 0.06) 0px 4px 14px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 428,
+          "value": "16px"
+        },
+        {
+          "count": 304,
+          "value": "4px"
+        },
+        {
+          "count": 274,
+          "value": "8px"
+        },
+        {
+          "count": 260,
+          "value": "6px"
+        },
+        {
+          "count": 235,
+          "value": "12px"
+        },
+        {
+          "count": 103,
+          "value": "10px"
+        },
+        {
+          "count": 66,
+          "value": "4.65625px"
+        },
+        {
+          "count": 46,
+          "value": "2px"
+        },
+        {
+          "count": 29,
+          "value": "22.5312px"
+        },
+        {
+          "count": 14,
+          "value": "24px"
+        },
+        {
+          "count": 9,
+          "value": "40px"
+        },
+        {
+          "count": 5,
+          "value": "20px"
+        },
+        {
+          "count": 3,
+          "value": "48px"
+        },
+        {
+          "count": 3,
+          "value": "17.5938px"
+        },
+        {
+          "count": 2,
+          "value": "-1px"
+        },
+        {
+          "count": 1,
+          "value": "96px"
+        },
+        {
+          "count": 1,
+          "value": "64px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 267,
+          "value": "#2a2723"
+        },
+        {
+          "count": 108,
+          "value": "#4d4943"
+        },
+        {
+          "count": 14,
+          "value": "#6e6a62"
+        },
+        {
+          "count": 4,
+          "value": "#111111"
+        },
+        {
+          "count": 3,
+          "value": "#f7f5f0"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\PROJETS\\JELLY\\capture\\routes\\images",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 900,
+        "noise_tiles": 0,
+        "sha256": "79a89df457b9f27bcc628efbd91f9f2156864318e98fbed2de08d18632d5c4b9",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 900,
+        "noise_tiles": 0,
+        "sha256": "97c402604ac64005493581d46de2ce67865d05180f7029570a30508e89b060aa",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 900,
+        "noise_tiles": 0,
+        "sha256": "270a0b0cf9d6a2fde018a9f8552b62d48e282ec4c8b7155c3c3b74b2029f8693",
+        "width": 390
+      }
+    ],
+    "title": "Images Tools | Free, No Upload | Jellykit",
+    "url": "https://jellykit.site/images/"
+  },
+  "summary": "Captured https://jellykit.site/images/: 3 screenshot(s), 565 outline items, 106 headings, 0 images, 165 links, 0 forms → C:\\PROJETS\\JELLY\\capture\\routes\\images.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://jellykit.site/images/"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\PROJETS\\JELLY\\capture\\routes\\images"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ev_c03ca45eb4d167693b3f0088e495e0161ba0cbec884e259d134fb307d1d28eb7",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:62858/pdf/"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:62858/pdf/",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.108",
+    "facts": {
+      "elements": 1550,
+      "forms": 0,
+      "height": 900,
+      "images": 0,
+      "lang": "en",
+      "links": 129,
+      "ready": "complete",
+      "title": "PDF Tools | Free, No Upload | LocalKit",
+      "url": "http://127.0.0.1:62858/pdf/",
+      "width": 1440
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "title": "PDF Tools | Free, No Upload | LocalKit",
+    "url": "http://127.0.0.1:62858/pdf/"
+  },
+  "summary": "Opened http://127.0.0.1:62858/pdf/: \"PDF Tools | Free, No Upload | LocalKit\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:62858/pdf/"
+    }
+  ],
+  "links": []
+}

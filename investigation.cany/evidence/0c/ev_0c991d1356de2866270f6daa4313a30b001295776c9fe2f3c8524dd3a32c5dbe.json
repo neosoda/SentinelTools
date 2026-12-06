@@ -1,0 +1,126 @@
+{
+  "id": "ev_0c991d1356de2866270f6daa4313a30b001295776c9fe2f3c8524dd3a32c5dbe",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:64921/"
+  },
+  "operation": "web_page_states_capture",
+  "params": {
+    "max_states": 8,
+    "width": 1440
+  },
+  "result": {
+    "folder": "C:\\PROJETS\\JELLY\\checks\\round-6\\states",
+    "found": 8,
+    "states": [
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-1.png",
+        "index": 0,
+        "kind": "menu",
+        "label": "Expand Images",
+        "sha256": "20c2633bc897b44a36624288492475fc1c11dd765510a7a49e30ebc34959f2e0"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-2.png",
+        "index": 1,
+        "kind": "menu",
+        "label": "Expand PDF",
+        "sha256": "a4b9496e0cd09e38850754ad6274f6fa88228855fa39d183631b8ba1b1abedd8"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-3.png",
+        "index": 2,
+        "kind": "menu",
+        "label": "Expand Data",
+        "sha256": "f5ff1d4fb8282a8d5e7e7ae982916b02868e5e5c5c0f802c296828240fdd4dbb"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-4.png",
+        "index": 3,
+        "kind": "menu",
+        "label": "Expand Developer",
+        "sha256": "6f7c22bf89e9d2e3c51ac9f415a195044a09fb4ab0e1905cc74d00b19fefb6f3"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-5.png",
+        "index": 4,
+        "kind": "menu",
+        "label": "Expand Text",
+        "sha256": "e28139e7ce943daa243b9c71d0447d453d632d7ebc4e00b6b818db1971d354cf"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-6.png",
+        "index": 5,
+        "kind": "menu",
+        "label": "Expand Design",
+        "sha256": "5a28fca0761ed2bc032e1d70f834f6c5989beaaff4a59d523ddac1ba88ce2d4f"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-7.png",
+        "index": 6,
+        "kind": "menu",
+        "label": "Expand Career",
+        "sha256": "12b952568810e3f9ec73343f5901796bb680654401c7d2b4724ee2fa6d927358"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-8.png",
+        "index": 7,
+        "kind": "menu",
+        "label": "Expand Files",
+        "sha256": "ed37b23259a68dd1697a0e3778d3fa05f53baaba525a3a94170136782734594a"
+      }
+    ],
+    "url": "http://127.0.0.1:64921/"
+  },
+  "summary": "Opened 8 of 8 control(s) on http://127.0.0.1:64921/; 8 pictured in C:\\PROJETS\\JELLY\\checks\\round-6\\states.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "first_controls",
+      "message": "Only the first controls found are opened, one at a time; menus inside menus and hover-only menus are not."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 8,
+    "total": 8
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:64921/"
+    }
+  ],
+  "links": []
+}

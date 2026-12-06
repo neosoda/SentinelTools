@@ -1,0 +1,8018 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 1,
+      "main": 1,
+      "navigation": 3
+    },
+    "lang": "en",
+    "unnamed_controls": 1,
+    "unnamed_examples": [
+      "a.ms-0.5"
+    ]
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://jellykit.site/_next/static/media/inter-latin-opsz-normal.34fk6-9m1aguk.woff2"
+    ],
+    "images": [],
+    "inline_scripts": 4,
+    "requests": [
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://jellykit.site/_next/static/chunks/1q62xz37vzreo.css"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://jellykit.site/_next/static/chunks/3p7gnnvnrg033.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/0orbntuk79rbk.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/2ry38hiwbkyv7.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/3qyj6223gkpvi.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/turbopack-1cjz8nyjp9_8g.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/42g4keemyscee.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/14e91sw76wfsf.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/2rd76d3o6804c.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/1zme0pwsddiwy.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/22wp9qqj869pr.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/2u0-zdb85kcy1.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/0mgkeu9orylvf.js"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://analytics.jellykit.site/script.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/36rz85r30p5l_.js"
+      },
+      {
+        "bytes": 300,
+        "type": "link",
+        "url": "https://jellykit.site/manifest.webmanifest"
+      },
+      {
+        "bytes": 0,
+        "type": "css",
+        "url": "https://jellykit.site/_next/static/media/inter-latin-opsz-normal.34fk6-9m1aguk.woff2"
+      },
+      {
+        "bytes": 300,
+        "type": "other",
+        "url": "https://jellykit.site/icon.svg"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://analytics.jellykit.site/api/send"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/recent/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/favorites/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/images/"
+      },
+      {
+        "bytes": 512,
+        "type": "fetch",
+        "url": "https://jellykit.site/favorites/__next._tree.txt"
+      },
+      {
+        "bytes": 510,
+        "type": "fetch",
+        "url": "https://jellykit.site/recent/__next._tree.txt"
+      },
+      {
+        "bytes": 498,
+        "type": "fetch",
+        "url": "https://jellykit.site/__next._tree.txt"
+      },
+      {
+        "bytes": 655,
+        "type": "fetch",
+        "url": "https://jellykit.site/images/__next._tree.txt"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/pdf/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-editor/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-studio/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-compress/"
+      },
+      {
+        "bytes": 654,
+        "type": "fetch",
+        "url": "https://jellykit.site/pdf/__next._tree.txt"
+      },
+      {
+        "bytes": 556,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-editor/__next._tree.txt"
+      },
+      {
+        "bytes": 556,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-studio/__next._tree.txt"
+      },
+      {
+        "bytes": 559,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-compress/__next._tree.txt"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-merge/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/career/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/contact/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/privacy/"
+      },
+      {
+        "bytes": 556,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-merge/__next._tree.txt"
+      },
+      {
+        "bytes": 534,
+        "type": "fetch",
+        "url": "https://jellykit.site/career/__next._tree.txt"
+      },
+      {
+        "bytes": 512,
+        "type": "fetch",
+        "url": "https://jellykit.site/privacy/__next._tree.txt"
+      },
+      {
+        "bytes": 511,
+        "type": "fetch",
+        "url": "https://jellykit.site/contact/__next._tree.txt"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/settings/"
+      },
+      {
+        "bytes": 300,
+        "type": "link",
+        "url": "https://jellykit.site/sponsors/clave.png"
+      },
+      {
+        "bytes": 3403,
+        "type": "fetch",
+        "url": "https://jellykit.site/__next.__PAGE__.txt"
+      },
+      {
+        "bytes": 2756,
+        "type": "fetch",
+        "url": "https://jellykit.site/recent/__next.recent.__PAGE__.txt"
+      },
+      {
+        "bytes": 2757,
+        "type": "fetch",
+        "url": "https://jellykit.site/favorites/__next.favorites.__PAGE__.txt"
+      },
+      {
+        "bytes": 511,
+        "type": "fetch",
+        "url": "https://jellykit.site/settings/__next._tree.txt"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/3c8v9t-unecm8.js"
+      },
+      {
+        "bytes": 3070,
+        "type": "fetch",
+        "url": "https://jellykit.site/images/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/0ejfx90ft42q6.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/03_nylhfnz023.js"
+      },
+      {
+        "bytes": 3071,
+        "type": "fetch",
+        "url": "https://jellykit.site/pdf/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 6548,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-editor/__next.tools.$d$id.__PAGE__.txt"
+      },
+      {
+        "bytes": 5774,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-studio/__next.tools.$d$id.__PAGE__.txt"
+      },
+      {
+        "bytes": 5741,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-compress/__next.tools.$d$id.__PAGE__.txt"
+      },
+      {
+        "bytes": 5757,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-merge/__next.tools.$d$id.__PAGE__.txt"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/3ti01rkebv58k.js"
+      },
+      {
+        "bytes": 3059,
+        "type": "fetch",
+        "url": "https://jellykit.site/data/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3088,
+        "type": "fetch",
+        "url": "https://jellykit.site/developer/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3038,
+        "type": "fetch",
+        "url": "https://jellykit.site/text/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3069,
+        "type": "fetch",
+        "url": "https://jellykit.site/design/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3719,
+        "type": "fetch",
+        "url": "https://jellykit.site/career/__next.career.__PAGE__.txt"
+      },
+      {
+        "bytes": 3069,
+        "type": "fetch",
+        "url": "https://jellykit.site/files/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3081,
+        "type": "fetch",
+        "url": "https://jellykit.site/utilities/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3090,
+        "type": "fetch",
+        "url": "https://jellykit.site/business/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3087,
+        "type": "fetch",
+        "url": "https://jellykit.site/social/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 4312,
+        "type": "fetch",
+        "url": "https://jellykit.site/contact/__next.contact.__PAGE__.txt"
+      },
+      {
+        "bytes": 2820,
+        "type": "fetch",
+        "url": "https://jellykit.site/privacy/__next.privacy.__PAGE__.txt"
+      },
+      {
+        "bytes": 2758,
+        "type": "fetch",
+        "url": "https://jellykit.site/settings/__next.settings.__PAGE__.txt"
+      },
+      {
+        "bytes": 5771,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-split/__next.tools.$d$id.__PAGE__.txt"
+      },
+      {
+        "bytes": 5821,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-unlock/__next.tools.$d$id.__PAGE__.txt"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/28njvhsp8gr8s.js"
+      },
+      {
+        "bytes": 5810,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-to-images/__next.tools.$d$id.__PAGE__.txt"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/2td_grddv_4rq.js"
+      },
+      {
+        "bytes": 5887,
+        "type": "fetch",
+        "url": "https://jellykit.site/tools/pdf-redact/__next.tools.$d$id.__PAGE__.txt"
+      }
+    ],
+    "scripts": [
+      "https://jellykit.site/_next/static/chunks/0orbntuk79rbk.js",
+      "https://jellykit.site/_next/static/chunks/2ry38hiwbkyv7.js",
+      "https://jellykit.site/_next/static/chunks/3qyj6223gkpvi.js",
+      "https://jellykit.site/_next/static/chunks/turbopack-1cjz8nyjp9_8g.js",
+      "https://jellykit.site/_next/static/chunks/42g4keemyscee.js",
+      "https://jellykit.site/_next/static/chunks/14e91sw76wfsf.js",
+      "https://jellykit.site/_next/static/chunks/2rd76d3o6804c.js",
+      "https://jellykit.site/_next/static/chunks/1zme0pwsddiwy.js",
+      "https://jellykit.site/_next/static/chunks/22wp9qqj869pr.js",
+      "https://jellykit.site/_next/static/chunks/2u0-zdb85kcy1.js",
+      "https://jellykit.site/_next/static/chunks/0mgkeu9orylvf.js",
+      "https://jellykit.site/_next/static/chunks/36rz85r30p5l_.js",
+      "https://jellykit.site/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "https://jellykit.site/_next/static/chunks/3c8v9t-unecm8.js",
+      "https://jellykit.site/_next/static/chunks/0ejfx90ft42q6.js",
+      "https://jellykit.site/_next/static/chunks/03_nylhfnz023.js",
+      "https://jellykit.site/_next/static/chunks/3ti01rkebv58k.js",
+      "https://jellykit.site/_next/static/chunks/28njvhsp8gr8s.js",
+      "https://jellykit.site/_next/static/chunks/2td_grddv_4rq.js",
+      "https://jellykit.site/_next/static/chunks/3p7gnnvnrg033.js",
+      "https://analytics.jellykit.site/script.js"
+    ],
+    "stylesheets": [
+      "https://jellykit.site/_next/static/chunks/1q62xz37vzreo.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 576,
+      "query": "min-width 576px"
+    },
+    {
+      "count": 3,
+      "px": 640,
+      "query": "min-width 640px"
+    },
+    {
+      "count": 3,
+      "px": 768,
+      "query": "min-width 768px"
+    },
+    {
+      "count": 3,
+      "px": 1024,
+      "query": "min-width 1024px"
+    },
+    {
+      "count": 2,
+      "px": 1280,
+      "query": "min-width 1280px"
+    },
+    {
+      "count": 1,
+      "px": 1536,
+      "query": "min-width 1536px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 97,
+        "value": "#fdfcf9"
+      },
+      {
+        "count": 72,
+        "value": "#f3b1a8"
+      },
+      {
+        "count": 4,
+        "value": "#f6dc84"
+      },
+      {
+        "count": 4,
+        "value": "#2a2723"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff"
+      },
+      {
+        "count": 3,
+        "value": "#aee3c6"
+      },
+      {
+        "count": 3,
+        "value": "#2a272321"
+      },
+      {
+        "count": 3,
+        "value": "#f0b2a938"
+      },
+      {
+        "count": 2,
+        "value": "#a9b5ef"
+      },
+      {
+        "count": 2,
+        "value": "#d6ecaa"
+      },
+      {
+        "count": 2,
+        "value": "#d2c9f0"
+      },
+      {
+        "count": 2,
+        "value": "#f2c0d6"
+      },
+      {
+        "count": 2,
+        "value": "#f4c79a"
+      },
+      {
+        "count": 2,
+        "value": "#e0c7aa"
+      },
+      {
+        "count": 2,
+        "value": "#f1b3cb"
+      },
+      {
+        "count": 2,
+        "value": "#a8dde3"
+      }
+    ],
+    "css_variables": {
+      "--accent": "#3554f5",
+      "--accent-fg": "#fff",
+      "--acid": "#d6ecaa",
+      "--active": "#1111111a",
+      "--animate-pulse": "pulse 2s cubic-bezier(.4, 0, .6, 1) infinite",
+      "--animate-spin": "spin 1s linear infinite",
+      "--aspect-video": "16 / 9",
+      "--blue": "#a9b5ef",
+      "--bw": "1px",
+      "--cat": "var(--yellow)",
+      "--cat-soft": "color-mix(in srgb, var(--cat) 22%, transparent)",
+      "--cat-tint": "color-mix(in srgb, var(--cat) 14%, var(--surface))",
+      "--color-black": "#000",
+      "--color-white": "#fff",
+      "--container-2xl": "42rem",
+      "--container-3xl": "48rem",
+      "--container-4xl": "56rem",
+      "--container-6xl": "72rem",
+      "--container-lg": "32rem",
+      "--container-md": "28rem",
+      "--container-sm": "24rem",
+      "--container-xl": "36rem",
+      "--container-xs": "20rem",
+      "--coral": "#f3b1a8",
+      "--cyan": "#a8dde3",
+      "--danger": "#d4291b",
+      "--danger-soft": "#d4291b1a",
+      "--default-font-family": "var(--font-sans)",
+      "--default-mono-font-family": "var(--font-mono)",
+      "--default-transition-duration": ".15s",
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--dur": ".18s",
+      "--dur-fast": ".12s",
+      "--dur-slow": ".24s",
+      "--ease": "cubic-bezier(.2, .8, .2, 1)",
+      "--edge": "#2a272321",
+      "--edge-strong": "#2a27233d",
+      "--field": "#fff",
+      "--focus": "#3554f5",
+      "--font-display": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
+      "--font-mono": "ui-monospace, \"SF Mono\", SFMono-Regular, \"JetBrains Mono\", Menlo, Consolas, monospace",
+      "--font-sans": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
+      "--font-serif": "ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif",
+      "--font-weight-black": "900",
+      "--font-weight-bold": "700",
+      "--font-weight-extrabold": "800",
+      "--font-weight-medium": "500",
+      "--font-weight-normal": "400",
+      "--font-weight-semibold": "600",
+      "--header-height": "56px",
+      "--hover": "#2a27230a",
+      "--ink": "#2a2723",
+      "--ink-2": "#4d4943",
+      "--ink-3": "#6e6a62",
+      "--ink-4": "#9e998f",
+      "--ink-rgb": "42 39 35",
+      "--lavender": "#d2c9f0",
+      "--leading-relaxed": "1.625",
+      "--leading-snug": "1.375",
+      "--leading-tight": "1.25",
+      "--lightningcss-dark": "",
+      "--lightningcss-light": "initial",
+      "--line-mid": "#2a272329",
+      "--line-soft": "#2a272314",
+      "--magenta": "#e2b1ec",
+      "--mint": "#aee3c6",
+      "--on-cat": "#111",
+      "--orange": "#f4c79a",
+      "--paper": "#f7f5f0",
+      "--paper-2": "#f2efe8",
+      "--pink": "#f2c0d6",
+      "--r": "10px",
+      "--r-lg": "14px",
+      "--r-sm": "6px",
+      "--rose": "#f1b3cb",
+      "--sh": "0 1px 2px #2a27230d, 0 4px 14px #2a27230f",
+      "--sh-lg": "0 2px 4px #2a27230d, 0 12px 28px #2a272314",
+      "--sh-sm": "0 1px 2px #2a27230f",
+      "--sh-xl": "0 4px 8px #2a27230f, 0 20px 44px #2a27231a",
+      "--shadow-color": "#2a27231a",
+      "--sidebar-width": "248px",
+      "--spacing": ".25rem",
+      "--success": "#12804a",
+      "--success-soft": "#12804a1f",
+      "--surface": "#fdfcf9",
+      "--surface-2": "#efebe3",
+      "--syn-comment": "#77736a",
+      "--syn-fn": "#00707f",
+      "--syn-key": "#2f4fe0",
+      "--syn-keyword": "#9b21b8",
+      "--syn-number": "#b04a00",
+      "--syn-string": "#17733a",
+      "--tan": "#e0c7aa",
+      "--text-2xl--line-height": "calc(2 / 1.5)",
+      "--text-3xl": "1.875rem",
+      "--text-3xl--line-height": "calc(2.25 / 1.875)",
+      "--text-5xl": "3rem",
+      "--text-5xl--line-height": "1",
+      "--text-6xl": "3.75rem",
+      "--text-6xl--line-height": "1",
+      "--text-7xl": "4.5rem",
+      "--text-7xl--line-height": "1",
+      "--text-8xl": "6rem",
+      "--text-8xl--line-height": "1",
+      "--text-base--line-height": "calc(1.5 / 1)",
+      "--text-lg": "17px",
+      "--text-lg--line-height": "calc(1.75 / 1.125)",
+      "--text-sm--line-height": "calc(1.25 / .875)",
+      "--text-xl--line-height": "calc(1.75 / 1.25)",
+      "--text-xs--line-height": "calc(1 / .75)",
+      "--tracking-normal": "0em",
+      "--tracking-tight": "-.025em",
+      "--tracking-tighter": "-.05em",
+      "--tracking-wide": ".025em",
+      "--tracking-wider": ".05em",
+      "--tracking-widest": ".1em",
+      "--warning": "#9a6500",
+      "--warning-soft": "#9a65001f",
+      "--yellow": "#f6dc84"
+    },
+    "font_faces": [
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "100 900"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 67,
+        "value": "13px"
+      },
+      {
+        "count": 62,
+        "value": "16px"
+      },
+      {
+        "count": 59,
+        "value": "9.5px"
+      },
+      {
+        "count": 46,
+        "value": "12px"
+      },
+      {
+        "count": 23,
+        "value": "13.5px"
+      },
+      {
+        "count": 15,
+        "value": "11px"
+      },
+      {
+        "count": 8,
+        "value": "10px"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "17px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "21px"
+      },
+      {
+        "count": 2,
+        "value": "10.5px"
+      },
+      {
+        "count": 1,
+        "value": "80px"
+      },
+      {
+        "count": 1,
+        "value": "19px"
+      },
+      {
+        "count": 1,
+        "value": "9px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 95,
+        "value": "700"
+      },
+      {
+        "count": 87,
+        "value": "600"
+      },
+      {
+        "count": 71,
+        "value": "400"
+      },
+      {
+        "count": 26,
+        "value": "650"
+      },
+      {
+        "count": 12,
+        "value": "800"
+      },
+      {
+        "count": 8,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 272,
+        "value": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif"
+      },
+      {
+        "count": 28,
+        "value": "ui-monospace, \"SF Mono\", SFMono-Regular, \"JetBrains Mono\", Menlo, Consolas, monospace"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "1320px"
+      },
+      {
+        "count": 1,
+        "value": "672px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 75,
+        "value": "3px"
+      },
+      {
+        "count": 71,
+        "value": "14px"
+      },
+      {
+        "count": 62,
+        "value": "6px"
+      },
+      {
+        "count": 59,
+        "value": "4px"
+      },
+      {
+        "count": 21,
+        "value": "10px"
+      },
+      {
+        "count": 8,
+        "value": "5px"
+      },
+      {
+        "count": 1,
+        "value": "9999px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 66,
+        "value": "rgba(42, 39, 35, 0.05) 0px 1px 2px 0px, rgba(42, 39, 35, 0.06) 0px 4px 14px 0px"
+      },
+      {
+        "count": 10,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.06) 0px 1px 2px 0px"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.1) 1.5px 1.5px 0px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 280,
+        "value": "16px"
+      },
+      {
+        "count": 210,
+        "value": "4px"
+      },
+      {
+        "count": 208,
+        "value": "8px"
+      },
+      {
+        "count": 186,
+        "value": "6px"
+      },
+      {
+        "count": 153,
+        "value": "12px"
+      },
+      {
+        "count": 105,
+        "value": "10px"
+      },
+      {
+        "count": 54,
+        "value": "2px"
+      },
+      {
+        "count": 49,
+        "value": "4.65625px"
+      },
+      {
+        "count": 14,
+        "value": "24px"
+      },
+      {
+        "count": 13,
+        "value": "22.5312px"
+      },
+      {
+        "count": 9,
+        "value": "40px"
+      },
+      {
+        "count": 5,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "-1px"
+      },
+      {
+        "count": 1,
+        "value": "96px"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 208,
+        "value": "#2a2723"
+      },
+      {
+        "count": 71,
+        "value": "#4d4943"
+      },
+      {
+        "count": 14,
+        "value": "#6e6a62"
+      },
+      {
+        "count": 4,
+        "value": "#111111"
+      },
+      {
+        "count": 3,
+        "value": "#f7f5f0"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "PDF tools"
+    },
+    {
+      "level": 2,
+      "text": "Featured"
+    },
+    {
+      "level": 3,
+      "text": "PDF Editor"
+    },
+    {
+      "level": 3,
+      "text": "PDF Studio"
+    },
+    {
+      "level": 3,
+      "text": "Compress PDF"
+    },
+    {
+      "level": 2,
+      "text": "Popular"
+    },
+    {
+      "level": 2,
+      "text": "All PDF tools"
+    },
+    {
+      "level": 3,
+      "text": "Images to PDF"
+    },
+    {
+      "level": 3,
+      "text": "PDF Editor"
+    },
+    {
+      "level": 3,
+      "text": "PDF Studio"
+    },
+    {
+      "level": 3,
+      "text": "PDF Viewer"
+    },
+    {
+      "level": 3,
+      "text": "Compress PDF"
+    },
+    {
+      "level": 3,
+      "text": "Merge PDF"
+    },
+    {
+      "level": 3,
+      "text": "Split PDF"
+    },
+    {
+      "level": 3,
+      "text": "Extract Pages"
+    },
+    {
+      "level": 3,
+      "text": "Delete Pages"
+    },
+    {
+      "level": 3,
+      "text": "Reorder Pages"
+    },
+    {
+      "level": 3,
+      "text": "Rotate Pages"
+    },
+    {
+      "level": 3,
+      "text": "Duplicate Pages"
+    },
+    {
+      "level": 3,
+      "text": "Reverse Pages"
+    },
+    {
+      "level": 3,
+      "text": "Page Organizer"
+    },
+    {
+      "level": 3,
+      "text": "PDF Annotator"
+    },
+    {
+      "level": 3,
+      "text": "Sign PDF"
+    },
+    {
+      "level": 3,
+      "text": "PDF to Images"
+    },
+    {
+      "level": 3,
+      "text": "PDF to Text"
+    },
+    {
+      "level": 3,
+      "text": "PDF Metadata"
+    },
+    {
+      "level": 3,
+      "text": "Remove PDF Metadata"
+    },
+    {
+      "level": 3,
+      "text": "PDF Size Analyzer"
+    },
+    {
+      "level": 3,
+      "text": "Add Watermark"
+    },
+    {
+      "level": 3,
+      "text": "Add Page Numbers"
+    },
+    {
+      "level": 3,
+      "text": "Extract PDF Images"
+    },
+    {
+      "level": 3,
+      "text": "PDF Screenshot"
+    },
+    {
+      "level": 3,
+      "text": "Remove Pages by Range"
+    },
+    {
+      "level": 3,
+      "text": "Compare PDFs"
+    },
+    {
+      "level": 3,
+      "text": "Redact PDF (secure)"
+    },
+    {
+      "level": 3,
+      "text": "PDF Header & Footer"
+    },
+    {
+      "level": 3,
+      "text": "Add Date to PDF"
+    },
+    {
+      "level": 3,
+      "text": "Bates Numbering"
+    },
+    {
+      "level": 3,
+      "text": "Flatten PDF Form"
+    },
+    {
+      "level": 3,
+      "text": "PDF Structure Inspector"
+    },
+    {
+      "level": 3,
+      "text": "PDF Page Counter"
+    },
+    {
+      "level": 3,
+      "text": "PDF Page Size & Orientation"
+    },
+    {
+      "level": 3,
+      "text": "PDF Version Checker"
+    },
+    {
+      "level": 3,
+      "text": "PDF Font Inspector"
+    },
+    {
+      "level": 3,
+      "text": "PDF Attachment Extractor"
+    },
+    {
+      "level": 3,
+      "text": "PDF Color Space Inspector"
+    },
+    {
+      "level": 3,
+      "text": "Text to PDF"
+    },
+    {
+      "level": 3,
+      "text": "Markdown to PDF"
+    },
+    {
+      "level": 3,
+      "text": "Word to PDF"
+    },
+    {
+      "level": 3,
+      "text": "PowerPoint to PDF"
+    },
+    {
+      "level": 3,
+      "text": "HTML to PDF"
+    },
+    {
+      "level": 3,
+      "text": "PDF Word Counter"
+    },
+    {
+      "level": 3,
+      "text": "PDF to HTML"
+    },
+    {
+      "level": 3,
+      "text": "PDF Presentation Mode"
+    },
+    {
+      "level": 3,
+      "text": "PDF to WebP"
+    },
+    {
+      "level": 3,
+      "text": "PDF to JPG"
+    },
+    {
+      "level": 3,
+      "text": "PDF to PNG"
+    },
+    {
+      "level": 3,
+      "text": "Extract Odd or Even Pages"
+    },
+    {
+      "level": 3,
+      "text": "Unlock PDF"
+    },
+    {
+      "level": 3,
+      "text": "Protect PDF"
+    },
+    {
+      "level": 3,
+      "text": "Change PDF Password"
+    },
+    {
+      "level": 3,
+      "text": "Restrict PDF Permissions"
+    },
+    {
+      "level": 3,
+      "text": "N-up PDF (Pages per Sheet)"
+    },
+    {
+      "level": 3,
+      "text": "PDF Booklet Maker"
+    },
+    {
+      "level": 3,
+      "text": "Crop PDF"
+    },
+    {
+      "level": 3,
+      "text": "Resize PDF Pages"
+    },
+    {
+      "level": 3,
+      "text": "Add Margins to PDF"
+    },
+    {
+      "level": 3,
+      "text": "Merge Front & Back Scans"
+    },
+    {
+      "level": 3,
+      "text": "LaTeX Editor"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#f2efe8",
+          "h": 900,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 248,
+          "y": 0
+        },
+        {
+          "h": 690,
+          "pad": [
+            0,
+            12,
+            16,
+            12
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 247,
+          "y": 116
+        },
+        {
+          "gap": 4,
+          "h": 29,
+          "pad": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 223,
+          "y": 861
+        },
+        {
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              40,
+              40
+            ],
+            "w": 1182,
+            "x": 248
+          },
+          "h": 900,
+          "heading": "PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "main",
+          "w": 1192,
+          "y": 0
+        },
+        {
+          "background": "#fae7e0",
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 672,
+            "x": 329
+          },
+          "h": 286,
+          "heading": "PDF tools",
+          "pad": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1102,
+          "y": 96
+        },
+        {
+          "h": 370,
+          "heading": "Featured",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 1102,
+          "y": 430
+        },
+        {
+          "h": 212,
+          "heading": "Popular",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "section",
+          "w": 1102,
+          "y": 849
+        },
+        {
+          "h": 2760,
+          "heading": "All PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "section",
+          "w": 1102,
+          "y": 1109
+        },
+        {
+          "h": 84,
+          "pad": [
+            24,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 1102,
+          "y": 3933
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 12,
+        "h1": 80,
+        "h2": 24,
+        "h3": 21
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#f2efe8",
+          "h": 900,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 248,
+          "y": 0
+        },
+        {
+          "h": 690,
+          "pad": [
+            0,
+            12,
+            16,
+            12
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 247,
+          "y": 116
+        },
+        {
+          "gap": 4,
+          "h": 29,
+          "pad": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 223,
+          "y": 861
+        },
+        {
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              40,
+              40
+            ],
+            "w": 510,
+            "x": 248
+          },
+          "h": 900,
+          "heading": "PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "main",
+          "w": 520,
+          "y": 0
+        },
+        {
+          "background": "#fae7e0",
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 348,
+            "x": 329
+          },
+          "h": 312,
+          "heading": "PDF tools",
+          "pad": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 430,
+          "y": 96
+        },
+        {
+          "h": 457,
+          "heading": "Featured",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 430,
+          "y": 456
+        },
+        {
+          "h": 346,
+          "heading": "Popular",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 430,
+          "y": 962
+        },
+        {
+          "h": 5452,
+          "heading": "All PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 430,
+          "y": 1355
+        },
+        {
+          "h": 160,
+          "pad": [
+            24,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "nav",
+          "w": 430,
+          "y": 6872
+        }
+      ],
+      "page_h": 900,
+      "page_w": 768,
+      "type": {
+        "body": 12,
+        "h1": 80,
+        "h2": 24,
+        "h3": 21
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#fdfcf9",
+          "gap": 8,
+          "h": 56,
+          "pad": [
+            0,
+            16,
+            0,
+            16
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 780,
+          "heading": "PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 13,
+          "tag": "main",
+          "w": 390,
+          "y": 56
+        },
+        {
+          "gap": 8,
+          "h": 34,
+          "pad": [
+            0,
+            16,
+            4,
+            16
+          ],
+          "per_row": 13,
+          "tag": "nav",
+          "w": 390,
+          "y": 80
+        },
+        {
+          "background": "#fae7e0",
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 308,
+            "x": 41
+          },
+          "h": 245,
+          "heading": "PDF tools",
+          "pad": [
+            24,
+            24,
+            24,
+            24
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 358,
+          "y": 130
+        },
+        {
+          "h": 1052,
+          "heading": "Featured",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 358,
+          "y": 423
+        },
+        {
+          "h": 424,
+          "heading": "Popular",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 358,
+          "y": 1522
+        },
+        {
+          "h": 10458,
+          "heading": "All PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 358,
+          "y": 1994
+        },
+        {
+          "h": 198,
+          "pad": [
+            24,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 358,
+          "y": 12516
+        },
+        {
+          "background": "#fdfcf9",
+          "h": 64,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 5,
+          "tag": "nav",
+          "w": 390,
+          "y": 836
+        }
+      ],
+      "page_h": 900,
+      "page_w": 390,
+      "type": {
+        "body": 12,
+        "h1": 48,
+        "h2": 24,
+        "h3": 21
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://jellykit.site/pdf/#main",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "JELLYKIT"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "Home"
+    },
+    {
+      "href": "https://jellykit.site/recent/",
+      "text": "Recent"
+    },
+    {
+      "href": "https://jellykit.site/favorites/",
+      "text": "Favorites"
+    },
+    {
+      "href": "https://jellykit.site/images/",
+      "text": "Images 99"
+    },
+    {
+      "href": "https://jellykit.site/pdf/",
+      "text": "PDF 62"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-editor/",
+      "text": "PDF Editor"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-studio/",
+      "text": "PDF Studio"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-compress/",
+      "text": "Compress PDF"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-merge/",
+      "text": "Merge PDF"
+    },
+    {
+      "href": "https://jellykit.site/pdf/",
+      "text": "All 62 →"
+    },
+    {
+      "href": "https://jellykit.site/data/",
+      "text": "Data 38"
+    },
+    {
+      "href": "https://jellykit.site/developer/",
+      "text": "Developer 134"
+    },
+    {
+      "href": "https://jellykit.site/text/",
+      "text": "Text 69"
+    },
+    {
+      "href": "https://jellykit.site/design/",
+      "text": "Design 45"
+    },
+    {
+      "href": "https://jellykit.site/career/",
+      "text": "Career 1"
+    },
+    {
+      "href": "https://jellykit.site/career/",
+      "text": ""
+    },
+    {
+      "href": "https://jellykit.site/files/",
+      "text": "Files 17"
+    },
+    {
+      "href": "https://jellykit.site/utilities/",
+      "text": "Utilities 91"
+    },
+    {
+      "href": "https://jellykit.site/business/",
+      "text": "Business 32"
+    },
+    {
+      "href": "https://jellykit.site/social/",
+      "text": "Social 33"
+    },
+    {
+      "href": "https://jellykit.site/security/",
+      "text": "Security 36"
+    },
+    {
+      "href": "https://jellykit.site/media/",
+      "text": "Media 41"
+    },
+    {
+      "href": "https://buymeacoffee.com/abhinavxj",
+      "text": "Buy me a coffee"
+    },
+    {
+      "href": "https://jellykit.site/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "https://jellykit.site/privacy/",
+      "text": "Privacy"
+    },
+    {
+      "href": "https://jellykit.site/settings/",
+      "text": "Settings"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "Jellykit"
+    },
+    {
+      "href": "https://buymeacoffee.com/abhinavxj",
+      "text": "Buy me a coffee"
+    },
+    {
+      "href": "https://jellykit.site/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "Home"
+    },
+    {
+      "href": "https://jellykit.site/images/",
+      "text": "Images"
+    },
+    {
+      "href": "https://jellykit.site/pdf/",
+      "text": "PDF"
+    },
+    {
+      "href": "https://jellykit.site/data/",
+      "text": "Data"
+    },
+    {
+      "href": "https://jellykit.site/developer/",
+      "text": "Developer"
+    },
+    {
+      "href": "https://jellykit.site/text/",
+      "text": "Text"
+    },
+    {
+      "href": "https://jellykit.site/design/",
+      "text": "Design"
+    },
+    {
+      "href": "https://jellykit.site/career/",
+      "text": "Career"
+    },
+    {
+      "href": "https://jellykit.site/files/",
+      "text": "Files"
+    },
+    {
+      "href": "https://jellykit.site/utilities/",
+      "text": "Utilities"
+    },
+    {
+      "href": "https://jellykit.site/business/",
+      "text": "Business"
+    },
+    {
+      "href": "https://jellykit.site/social/",
+      "text": "Social"
+    },
+    {
+      "href": "https://jellykit.site/security/",
+      "text": "Security"
+    },
+    {
+      "href": "https://jellykit.site/media/",
+      "text": "Media"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-editor/",
+      "text": "PDF Featured SIGN HERE ✕ PDF Editor Add text, images and signatures, fill forms, organize pages and "
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-studio/",
+      "text": "PDF Featured 1 2 3 ↻ PDF Studio Organize, annotate, sign and watermark, all in one workspace Open"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-compress/",
+      "text": "PDF Featured 12.4 MB ↓ 3.2 MB Compress PDF Reduce PDF file size locally Open"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-split/",
+      "text": "Split PDF Split by ranges, every page or every N pages"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-unlock/",
+      "text": "Unlock PDF Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-to-images/",
+      "text": "PDF to Images Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-redact/",
+      "text": "Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "href": "https://jellykit.site/tools/images-to-pdf/",
+      "text": "Images to PDF Combine images into a single PDF"
+    },
+    {
+      "href": "https://jellykit.site/tools/images-to-pdf/",
+      "text": "Image Images to PDF Combine images into a single PDF"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-editor/",
+      "text": "PDF PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-studio/",
+      "text": "PDF PDF Studio Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-viewer/",
+      "text": "PDF PDF Viewer Fast, private PDF reading with zoom and search"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-compress/",
+      "text": "PDF Compress PDF Reduce PDF file size locally"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-merge/",
+      "text": "PDF Merge PDF Combine multiple PDFs in any order"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-split/",
+      "text": "PDF Split PDF Split by ranges, every page or every N pages"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-extract/",
+      "text": "PDF Extract Pages Pick pages and save them as a new PDF"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-delete-pages/",
+      "text": "PDF Delete Pages Remove unwanted pages"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-reorder/",
+      "text": "PDF Reorder Pages Drag pages into a new order"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-rotate/",
+      "text": "PDF Rotate Pages Turn individual pages or all of them"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-duplicate/",
+      "text": "PDF Duplicate Pages Copy pages within a document"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-reverse/",
+      "text": "PDF Reverse Pages Flip the page order"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-organizer/",
+      "text": "PDF Page Organizer Visual page grid for any document"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-annotate/",
+      "text": "PDF PDF Annotator Highlight, underline, draw and comment"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-sign/",
+      "text": "PDF Sign PDF Draw or type a signature and place it"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-to-images/",
+      "text": "PDF PDF to Images Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-to-text/",
+      "text": "PDF PDF to Text Extract the text layer from every page"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-inspector/",
+      "text": "PDF PDF Metadata View and edit title, author and document info"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-remove-metadata/",
+      "text": "PDF Remove PDF Metadata Strip author, software and XMP metadata"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-size-analyzer/",
+      "text": "PDF PDF Size Analyzer See what makes a PDF large: images, fonts, pages"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-watermark/",
+      "text": "PDF Add Watermark Stamp text diagonally across pages"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-page-numbers/",
+      "text": "PDF Add Page Numbers Number pages with your choice of format and position"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-images/",
+      "text": "PDF Extract PDF Images Save the images embedded inside a PDF"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-screenshot/",
+      "text": "PDF PDF Screenshot Capture a region of a page as a crisp PNG"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-delete-blank/",
+      "text": "PDF Remove Pages by Range Drop page ranges like 2-4, 9"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-compare/",
+      "text": "PDF Compare PDFs Side-by-side, overlay, blink and difference views with per-page change scores"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-redact/",
+      "text": "PDF Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-header-footer/",
+      "text": "PDF PDF Header & Footer Add file name, dates and page numbers to the top and bottom"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-add-date/",
+      "text": "PDF Add Date to PDF Stamp today’s (or any) date on every page"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-bates/",
+      "text": "PDF Bates Numbering Sequential legal numbering like ACME-000001"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-flatten/",
+      "text": "PDF Flatten PDF Form Turn filled-in form fields into fixed page content"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-structure/",
+      "text": "PDF PDF Structure Inspector Version, pages, fonts, attachments, color spaces and annotations"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-page-counter/",
+      "text": "PDF PDF Page Counter How many pages: plus paper sizes and orientation"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-page-dimensions/",
+      "text": "PDF PDF Page Size & Orientation Exact size, paper name, rotation and boxes for every page"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-version/",
+      "text": "PDF PDF Version Checker PDF version, encryption, tagging and fast web view"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-fonts/",
+      "text": "PDF PDF Font Inspector Which fonts are used, embedded or substituted"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-attachments/",
+      "text": "PDF PDF Attachment Extractor List and save files embedded inside a PDF"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-color-space/",
+      "text": "PDF PDF Color Space Inspector Image color spaces (RGB, CMYK, gray) and annotation types"
+    },
+    {
+      "href": "https://jellykit.site/tools/text-to-pdf/",
+      "text": "Text Text to PDF Turn plain text into a clean, paginated PDF"
+    },
+    {
+      "href": "https://jellykit.site/tools/markdown-to-pdf/",
+      "text": "Markdown Markdown to PDF Print Markdown as a styled PDF (any language)"
+    },
+    {
+      "href": "https://jellykit.site/tools/docx-to-pdf/",
+      "text": "Word to PDF Convert Word documents (DOCX) to PDF with selectable text"
+    },
+    {
+      "href": "https://jellykit.site/tools/pptx-to-pdf/",
+      "text": "PowerPoint to PDF Convert PowerPoint slides (PPTX) to a PDF, one slide per page"
+    },
+    {
+      "href": "https://jellykit.site/tools/html-to-pdf/",
+      "text": "HTML HTML to PDF Print sanitized HTML as a PDF via your browser"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-word-counter/",
+      "text": "PDF PDF Word Counter Words, characters, reading time and per-page counts"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-to-html/",
+      "text": "PDF PDF to HTML Convert the text layer into simple semantic HTML"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-presentation/",
+      "text": "PDF PDF Presentation Mode Full-screen slides with keyboard navigation"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-to-webp/",
+      "text": "PDF PDF to WebP Render pages as WebP images (where the browser supports it)"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-to-jpg/",
+      "text": "PDF PDF to JPG Render pages as JPEG images"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-to-png/",
+      "text": "PDF PDF to PNG Render pages as lossless PNG images"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-extract-odd-even/",
+      "text": "PDF Extract Odd or Even Pages Split out odd or even pages (e.g. for duplex scans)"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-unlock/",
+      "text": "PDF Unlock PDF Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-protect/",
+      "text": "PDF Protect PDF Encrypt a PDF with a password (AES-256)"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-change-password/",
+      "text": "PDF Change PDF Password Replace the password or permissions of a protected PDF"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-restrict/",
+      "text": "PDF Restrict PDF Permissions Block copying, editing or printing without an open password"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-n-up/",
+      "text": "PDF N-up PDF (Pages per Sheet) Put 2, 4, 6, 9 or 16 pages on each sheet to save paper"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-booklet/",
+      "text": "PDF PDF Booklet Maker Impose pages for printing and folding into a booklet"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-crop/",
+      "text": "PDF Crop PDF Trim page margins, with automatic white-space detection"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-resize/",
+      "text": "PDF Resize PDF Pages Scale pages to A4, Letter, A3, A5 or Legal"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-margins/",
+      "text": "PDF Add Margins to PDF Add white space around pages for binding or notes"
+    },
+    {
+      "href": "https://jellykit.site/tools/pdf-interleave/",
+      "text": "PDF Merge Front & Back Scans Interleave two PDFs: front 1, back 1, front 2…"
+    },
+    {
+      "href": "https://jellykit.site/tools/latex-editor/",
+      "text": "LaTeX Editor Write LaTeX and compile real PDFs in your browser with TeX Live"
+    },
+    {
+      "href": "https://jellykit.site/images/",
+      "text": "Images"
+    },
+    {
+      "href": "https://jellykit.site/data/",
+      "text": "Data"
+    },
+    {
+      "href": "https://jellykit.site/developer/",
+      "text": "Developer"
+    },
+    {
+      "href": "https://jellykit.site/text/",
+      "text": "Text"
+    },
+    {
+      "href": "https://jellykit.site/design/",
+      "text": "Design"
+    },
+    {
+      "href": "https://jellykit.site/files/",
+      "text": "Files"
+    },
+    {
+      "href": "https://jellykit.site/utilities/",
+      "text": "Utilities"
+    },
+    {
+      "href": "https://jellykit.site/business/",
+      "text": "Business"
+    },
+    {
+      "href": "https://jellykit.site/social/",
+      "text": "Social"
+    },
+    {
+      "href": "https://jellykit.site/security/",
+      "text": "Security"
+    },
+    {
+      "href": "https://jellykit.site/media/",
+      "text": "Media"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "Home"
+    },
+    {
+      "href": "https://jellykit.site/recent/",
+      "text": "Recent"
+    },
+    {
+      "href": "https://jellykit.site/settings/",
+      "text": "Settings"
+    }
+  ],
+  "meta": {
+    "description": "62 free pdf tools. Work with PDFs privately. Merge, split, organize, sign and convert. No sign-up: everything runs in your browser.",
+    "icons": [
+      "https://jellykit.site/icon.svg"
+    ],
+    "og_image": "https://jellykit.site/og.png",
+    "og_title": "PDF Tools | Free, No Upload | Jellykit",
+    "theme_color": "#f4f0e8"
+  },
+  "outline": [
+    {
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": -1,
+        "y": -1
+      },
+      "class": "sr-only focus:not-sr-only focus:fixed focus:top-2 focus:start-2 focus:z-[300] focus:rounded-md focus:border-2 focus:bord",
+      "color": "#2a2723",
+      "depth": 2,
+      "font": "14px 400",
+      "href": "https://jellykit.site/pdf/#main",
+      "tag": "a",
+      "text": "Skip to content"
+    },
+    {
+      "background": "#f2efe8",
+      "box": {
+        "h": 900,
+        "w": 248,
+        "x": 0,
+        "y": 0
+      },
+      "class": "relative z-10 flex h-full shrink-0 flex-col border-e border-[var(--edge)] bg-[var(--paper-2)] max-md:hidden w-[var(--sid",
+      "color": "#2a2723",
+      "depth": 3,
+      "display": "flex",
+      "flex": "column",
+      "font": "14px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 111,
+        "x": 16,
+        "y": 15
+      },
+      "class": "rounded-md",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "14px 400",
+      "href": "https://jellykit.site/",
+      "tag": "a",
+      "text": "JELLYKIT"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 26,
+        "x": 16,
+        "y": 15
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 32,
+        "x": 199,
+        "y": 12
+      },
+      "class": "flex size-8 items-center justify-center rounded-md border-2 border-transparent hover:border-[var(--edge)]",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 206,
+        "y": 19
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 40,
+        "w": 223,
+        "x": 12,
+        "y": 68
+      },
+      "class": "field flex h-10 w-full items-center gap-2 rounded-md px-2.5 text-[13.5px] font-semibold shadow-[var(--sh-sm)] hover:shad",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "13.5px 600",
+      "tag": "button",
+      "text": "Search everything Ctrl K"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 15,
+        "x": 23,
+        "y": 80
+      },
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "13.5px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 690,
+        "w": 247,
+        "x": 0,
+        "y": 116
+      },
+      "class": "flex min-h-0 w-full flex-1 flex-col overflow-x-hidden overflow-y-auto pb-4 px-3",
+      "color": "#2a2723",
+      "depth": 4,
+      "display": "flex",
+      "flex": "column",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 213,
+        "x": 12,
+        "y": 116
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-md border-2 text-[13.5px] font-bold transition-[background,transform] duration-[va",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 22,
+        "y": 125
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 213,
+        "x": 12,
+        "y": 154
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-md border-2 text-[13.5px] font-bold transition-[background,transform] duration-[va",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/recent/",
+      "tag": "a",
+      "text": "Recent"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 22,
+        "y": 163
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 213,
+        "x": 12,
+        "y": 192
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-md border-2 text-[13.5px] font-bold transition-[background,transform] duration-[va",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/favorites/",
+      "tag": "a",
+      "text": "Favorites"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 22,
+        "y": 201
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 213,
+        "x": 12,
+        "y": 248
+      },
+      "class": "label mt-5 mb-1.5 px-2",
+      "color": "#6e6a62",
+      "depth": 5,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "Tools"
+    },
+    {
+      "box": {
+        "h": 644,
+        "w": 213,
+        "x": 12,
+        "y": 271
+      },
+      "class": "flex flex-col gap-0.5",
+      "color": "#2a2723",
+      "depth": 5,
+      "display": "flex",
+      "flex": "column",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 273
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/images/",
+      "tag": "a",
+      "text": "Images 99"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 283
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 275
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 282
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 311
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#111111",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/pdf/",
+      "tag": "a",
+      "text": "PDF 62"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 321
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 313
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#111111",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 320
+      },
+      "color": "#111111",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 140,
+        "w": 195,
+        "x": 30,
+        "y": 349
+      },
+      "class": "anim-fade mt-1 mb-2 ms-[18px] flex flex-col border-s border-[var(--edge)] ps-2",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 186,
+        "x": 39,
+        "y": 349
+      },
+      "class": "flex h-7 items-center truncate rounded-[4px] px-2 text-[13px] font-semibold hover:underline hover:decoration-2 hover:bg-",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "13px 600",
+      "href": "https://jellykit.site/tools/pdf-editor/",
+      "tag": "a",
+      "text": "PDF Editor"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 186,
+        "x": 39,
+        "y": 377
+      },
+      "class": "flex h-7 items-center truncate rounded-[4px] px-2 text-[13px] font-semibold hover:underline hover:decoration-2 hover:bg-",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "13px 600",
+      "href": "https://jellykit.site/tools/pdf-studio/",
+      "tag": "a",
+      "text": "PDF Studio"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 186,
+        "x": 39,
+        "y": 405
+      },
+      "class": "flex h-7 items-center truncate rounded-[4px] px-2 text-[13px] font-semibold hover:underline hover:decoration-2 hover:bg-",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "13px 600",
+      "href": "https://jellykit.site/tools/pdf-compress/",
+      "tag": "a",
+      "text": "Compress PDF"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 186,
+        "x": 39,
+        "y": 433
+      },
+      "class": "flex h-7 items-center truncate rounded-[4px] px-2 text-[13px] font-semibold hover:underline hover:decoration-2 hover:bg-",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "13px 600",
+      "href": "https://jellykit.site/tools/pdf-merge/",
+      "tag": "a",
+      "text": "Merge PDF"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 186,
+        "x": 39,
+        "y": 461
+      },
+      "class": "flex h-7 items-center px-2 text-[11px] font-semibold hover:underline hover:decoration-2",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "11px 600",
+      "href": "https://jellykit.site/pdf/",
+      "tag": "a",
+      "text": "All 62 →"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 501
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/data/",
+      "tag": "a",
+      "text": "Data 38"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 511
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 503
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 510
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 539
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/developer/",
+      "tag": "a",
+      "text": "Developer 134"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 549
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 541
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 548
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 577
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/text/",
+      "tag": "a",
+      "text": "Text 69"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 587
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 579
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 586
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 615
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/design/",
+      "tag": "a",
+      "text": "Design 45"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 625
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 617
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 624
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 653
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/career/",
+      "tag": "a",
+      "text": "Career 1"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 663
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 655
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "https://jellykit.site/career/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 662
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 691
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/files/",
+      "tag": "a",
+      "text": "Files 17"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 701
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 693
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 700
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 729
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/utilities/",
+      "tag": "a",
+      "text": "Utilities 91"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 739
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 731
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 738
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 767
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/business/",
+      "tag": "a",
+      "text": "Business 32"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 777
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 769
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 776
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 805
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/social/",
+      "tag": "a",
+      "text": "Social 33"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 815
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 807
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 814
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 843
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/security/",
+      "tag": "a",
+      "text": "Security 36"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 853
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 845
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 852
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 179,
+        "x": 14,
+        "y": 881
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/media/",
+      "tag": "a",
+      "text": "Media 41"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 891
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 195,
+        "y": 883
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 202,
+        "y": 890
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#f6dc84",
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 817
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-md border border-[var(--edge)] bg-[var(--yellow)] text-[13.5px] font-bold text-[#1",
+      "color": "#111111",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "https://buymeacoffee.com/abhinavxj",
+      "tag": "a",
+      "text": "Buy me a coffee"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 21,
+        "y": 826
+      },
+      "color": "#111111",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 223,
+        "x": 12,
+        "y": 861
+      },
+      "class": "flex flex-wrap items-center gap-x-1 gap-y-0.5 pt-1 text-[12px] font-semibold text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 5,
+      "display": "flex",
+      "flex": "row",
+      "font": "12px 600",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 58,
+        "x": 12,
+        "y": 865
+      },
+      "class": "inline-flex items-center rounded-md px-1.5 py-1 transition-colors hover:bg-[var(--hover)] hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "https://jellykit.site/contact/",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 55,
+        "x": 74,
+        "y": 865
+      },
+      "class": "inline-flex items-center rounded-md px-1.5 py-1 transition-colors hover:bg-[var(--hover)] hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "https://jellykit.site/privacy/",
+      "tag": "a",
+      "text": "Privacy"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 60,
+        "x": 133,
+        "y": 865
+      },
+      "class": "inline-flex items-center rounded-md px-1.5 py-1 transition-colors hover:bg-[var(--hover)] hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "https://jellykit.site/settings/",
+      "tag": "a",
+      "text": "Settings"
+    },
+    {
+      "box": {
+        "h": 900,
+        "w": 1192,
+        "x": 248,
+        "y": 0
+      },
+      "class": "min-h-0 flex-1 overflow-hidden",
+      "color": "#2a2723",
+      "depth": 4,
+      "display": "block",
+      "font": "14px 400",
+      "id": "main",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 51,
+        "x": 288,
+        "y": 20
+      },
+      "class": "flex items-center gap-1.5 text-[11px] font-semibold hover:underline hover:decoration-2",
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "11px 600",
+      "href": "https://jellykit.site/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 288,
+        "y": 21
+      },
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "11px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 73,
+        "x": 364,
+        "y": 19
+      },
+      "class": "label",
+      "color": "#6e6a62",
+      "depth": 7,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "02 / 12 · PDF"
+    },
+    {
+      "background": "#aee3c6",
+      "box": {
+        "h": 32,
+        "w": 67,
+        "x": 1323,
+        "y": 12
+      },
+      "class": "flex h-8 items-center gap-2 rounded-md border border-[var(--edge)] bg-[var(--mint)] pe-2.5 ps-2 text-[12px] font-semibol",
+      "color": "#111111",
+      "depth": 9,
+      "font": "12px 600",
+      "tag": "button",
+      "text": "Local"
+    },
+    {
+      "background": "#fae7e0",
+      "box": {
+        "h": 286,
+        "w": 1102,
+        "x": 288,
+        "y": 96
+      },
+      "class": "card relative mt-4 overflow-hidden bg-[color-mix(in_srgb,var(--cat)_30%,var(--surface))] p-6 md:mt-0 md:p-10",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 288,
+        "w": 288,
+        "x": 1125,
+        "y": 133
+      },
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 1020,
+        "x": 329,
+        "y": 137
+      },
+      "class": "label relative flex items-center gap-2",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "02 Category"
+    },
+    {
+      "box": {
+        "h": 76,
+        "w": 1020,
+        "x": 329,
+        "y": 168
+      },
+      "class": "relative mt-3 text-[48px] leading-[0.95] font-extrabold tracking-[-0.04em] md:text-[80px]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "80px 800",
+      "tag": "h1",
+      "text": "PDF tools"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 672,
+        "x": 329,
+        "y": 260
+      },
+      "class": "relative mt-4 max-w-2xl text-[17px] leading-snug font-medium text-[var(--ink-2)] md:text-[19px]",
+      "color": "#4d4943",
+      "depth": 8,
+      "font": "19px 500",
+      "tag": "p",
+      "text": "Work with PDFs privately. Merge, split, organize, sign and convert."
+    },
+    {
+      "box": {
+        "h": 370,
+        "w": 1102,
+        "x": 288,
+        "y": 430
+      },
+      "class": "mt-12",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 99,
+        "x": 288,
+        "y": 430
+      },
+      "class": "text-[24px] leading-none font-extrabold tracking-[-0.03em]",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "24px 800",
+      "id": "featured-h",
+      "tag": "h2",
+      "text": "Featured"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 330,
+        "w": 418,
+        "x": 288,
+        "y": 470
+      },
+      "class": "card press press-lg group flex min-h-[300px] min-w-0 flex-col overflow-hidden",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-editor/",
+      "tag": "a",
+      "text": "PDF Featured SIGN HERE ✕ PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs Open"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 126,
+        "x": 434,
+        "y": 562
+      },
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 313,
+        "y": 684
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 101,
+        "x": 349,
+        "y": 681
+      },
+      "class": "text-[21px] leading-none font-extrabold tracking-[-0.025em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "21px 800",
+      "tag": "h3",
+      "text": "PDF Editor"
+    },
+    {
+      "box": {
+        "h": 39,
+        "w": 384,
+        "x": 305,
+        "y": 714
+      },
+      "class": "text-[14px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 673,
+        "y": 767
+      },
+      "color": "#2a2723",
+      "depth": 13,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 330,
+        "w": 322,
+        "x": 726,
+        "y": 470
+      },
+      "class": "card press press-lg group flex min-h-[300px] min-w-0 flex-col overflow-hidden",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-studio/",
+      "tag": "a",
+      "text": "PDF Featured 1 2 3 ↻ PDF Studio Organize, annotate, sign and watermark, all in one workspace Open"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 751,
+        "y": 684
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 107,
+        "x": 787,
+        "y": 681
+      },
+      "class": "text-[21px] leading-none font-extrabold tracking-[-0.025em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "21px 800",
+      "tag": "h3",
+      "text": "PDF Studio"
+    },
+    {
+      "box": {
+        "h": 39,
+        "w": 288,
+        "x": 743,
+        "y": 714
+      },
+      "class": "text-[14px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1015,
+        "y": 767
+      },
+      "color": "#2a2723",
+      "depth": 13,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 330,
+        "w": 322,
+        "x": 1068,
+        "y": 470
+      },
+      "class": "card press press-lg group flex min-h-[300px] min-w-0 flex-col overflow-hidden",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-compress/",
+      "tag": "a",
+      "text": "PDF Featured 12.4 MB ↓ 3.2 MB Compress PDF Reduce PDF file size locally Open"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1093,
+        "y": 703
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 144,
+        "x": 1129,
+        "y": 701
+      },
+      "class": "text-[21px] leading-none font-extrabold tracking-[-0.025em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "21px 800",
+      "tag": "h3",
+      "text": "Compress PDF"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 288,
+        "x": 1085,
+        "y": 733
+      },
+      "class": "text-[14px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Reduce PDF file size locally"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1357,
+        "y": 767
+      },
+      "color": "#2a2723",
+      "depth": 13,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 212,
+        "w": 1102,
+        "x": 288,
+        "y": 849
+      },
+      "class": "mt-12",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 84,
+        "x": 288,
+        "y": 849
+      },
+      "class": "text-[24px] leading-none font-extrabold tracking-[-0.03em]",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "24px 800",
+      "id": "popular-h",
+      "tag": "h2",
+      "text": "Popular"
+    },
+    {
+      "box": {
+        "h": 172,
+        "w": 1102,
+        "x": 288,
+        "y": 889
+      },
+      "class": "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4",
+      "color": "#2a2723",
+      "depth": 8,
+      "display": "grid",
+      "font": "14px 400",
+      "grid": "266.5px 266.5px 266.5px 266.5px",
+      "tag": "ul"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 88,
+        "w": 267,
+        "x": 288,
+        "y": 889
+      },
+      "class": "card press group flex min-h-[64px] min-w-0 items-center gap-2.5 p-2.5 pe-3 shadow-[var(--sh-sm)] hover:shadow-[var(--sh)",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-split/",
+      "tag": "a",
+      "text": "Split PDF Split by ranges, every page or every N pages"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 307,
+        "y": 925
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 88,
+        "w": 267,
+        "x": 567,
+        "y": 889
+      },
+      "class": "card press group flex min-h-[64px] min-w-0 items-center gap-2.5 p-2.5 pe-3 shadow-[var(--sh-sm)] hover:shadow-[var(--sh)",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-unlock/",
+      "tag": "a",
+      "text": "Unlock PDF Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 586,
+        "y": 925
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 88,
+        "w": 267,
+        "x": 845,
+        "y": 889
+      },
+      "class": "card press group flex min-h-[64px] min-w-0 items-center gap-2.5 p-2.5 pe-3 shadow-[var(--sh-sm)] hover:shadow-[var(--sh)",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-to-images/",
+      "tag": "a",
+      "text": "PDF to Images Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 864,
+        "y": 925
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 88,
+        "w": 267,
+        "x": 1124,
+        "y": 889
+      },
+      "class": "card press group flex min-h-[64px] min-w-0 items-center gap-2.5 p-2.5 pe-3 shadow-[var(--sh-sm)] hover:shadow-[var(--sh)",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-redact/",
+      "tag": "a",
+      "text": "Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1143,
+        "y": 925
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 72,
+        "w": 267,
+        "x": 288,
+        "y": 989
+      },
+      "class": "card press group flex min-h-[64px] min-w-0 items-center gap-2.5 p-2.5 pe-3 shadow-[var(--sh-sm)] hover:shadow-[var(--sh)",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/images-to-pdf/",
+      "tag": "a",
+      "text": "Images to PDF Combine images into a single PDF"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 307,
+        "y": 1017
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 2760,
+        "w": 1102,
+        "x": 288,
+        "y": 1109
+      },
+      "class": "mt-12",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 136,
+        "x": 288,
+        "y": 1125
+      },
+      "class": "text-[24px] leading-none font-extrabold tracking-[-0.03em]",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "24px 800",
+      "id": "all-h",
+      "tag": "h2",
+      "text": "All PDF tools"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1113,
+        "y": 1121
+      },
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 242,
+        "x": 1137,
+        "y": 1110
+      },
+      "class": "h-full min-w-0 flex-1 bg-transparent text-[14px] font-semibold placeholder:text-[var(--ink-4)] focus:outline-none",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 600",
+      "id": "cat-search",
+      "name": "",
+      "placeholder": "Filter 62 tools",
+      "tag": "input",
+      "type": "text"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 1102,
+        "x": 288,
+        "y": 1169
+      },
+      "class": "mb-3 flex flex-wrap items-center gap-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "role": "group",
+      "tag": "div",
+      "text": "Sort Recommended Popular Recently used A–Z"
+    },
+    {
+      "background": "#2a2723",
+      "box": {
+        "h": 30,
+        "w": 110,
+        "x": 325,
+        "y": 1169
+      },
+      "class": "chip chip-on",
+      "color": "#f7f5f0",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "Recommended"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 67,
+        "x": 442,
+        "y": 1169
+      },
+      "class": "chip",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "Popular"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 105,
+        "x": 517,
+        "y": 1169
+      },
+      "class": "chip",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "Recently used"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 45,
+        "x": 630,
+        "y": 1169
+      },
+      "class": "chip",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "A–Z"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 1102,
+        "x": 288,
+        "y": 1211
+      },
+      "class": "mb-5 flex flex-wrap gap-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "role": "group",
+      "tag": "div",
+      "text": "All Works with PDF 55 Works with Image 1 Works with Text 1 Works with Markdown 1 Works with HTML 1"
+    },
+    {
+      "background": "#2a2723",
+      "box": {
+        "h": 30,
+        "w": 37,
+        "x": 288,
+        "y": 1211
+      },
+      "class": "chip chip-on",
+      "color": "#f7f5f0",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "All"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 131,
+        "x": 333,
+        "y": 1211
+      },
+      "class": "chip",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "Works with PDF 55"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 138,
+        "x": 472,
+        "y": 1211
+      },
+      "class": "chip",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "Works with Image 1"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 127,
+        "x": 618,
+        "y": 1211
+      },
+      "class": "chip",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "Works with Text 1"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 164,
+        "x": 754,
+        "y": 1211
+      },
+      "class": "chip",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "Works with Markdown 1"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 137,
+        "x": 926,
+        "y": 1211
+      },
+      "class": "chip",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "12px 650",
+      "tag": "button",
+      "text": "Works with HTML 1"
+    },
+    {
+      "box": {
+        "h": 2608,
+        "w": 1102,
+        "x": 288,
+        "y": 1261
+      },
+      "class": "grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4",
+      "color": "#2a2723",
+      "depth": 8,
+      "display": "grid",
+      "font": "14px 400",
+      "grid": "263.5px 263.5px 263.5px 263.5px",
+      "tag": "ul"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 1261
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/images-to-pdf/",
+      "tag": "a",
+      "text": "Image Images to PDF Combine images into a single PDF"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 1288
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 1352
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Images to PDF"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 1374
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Combine images into a single PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 1261
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-editor/",
+      "tag": "a",
+      "text": "PDF PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 1288
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 1335
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Editor"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 1356
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 1261
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-studio/",
+      "tag": "a",
+      "text": "PDF PDF Studio Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 1288
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 1335
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Studio"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 1356
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 1261
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-viewer/",
+      "tag": "a",
+      "text": "PDF PDF Viewer Fast, private PDF reading with zoom and search"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 1288
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 1335
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Viewer"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 1356
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Fast, private PDF reading with zoom and search"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 1425
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-compress/",
+      "tag": "a",
+      "text": "PDF Compress PDF Reduce PDF file size locally"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 1452
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 1516
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Compress PDF"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 1538
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Reduce PDF file size locally"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 1425
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-merge/",
+      "tag": "a",
+      "text": "PDF Merge PDF Combine multiple PDFs in any order"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 1452
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 1516
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Merge PDF"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 1538
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Combine multiple PDFs in any order"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 1425
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-split/",
+      "tag": "a",
+      "text": "PDF Split PDF Split by ranges, every page or every N pages"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 1452
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 1499
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Split PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 1520
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Split by ranges, every page or every N pages"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 1425
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-extract/",
+      "tag": "a",
+      "text": "PDF Extract Pages Pick pages and save them as a new PDF"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 1452
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 1499
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Extract Pages"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 1520
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Pick pages and save them as a new PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 1589
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-delete-pages/",
+      "tag": "a",
+      "text": "PDF Delete Pages Remove unwanted pages"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 1616
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 1680
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Delete Pages"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 1702
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Remove unwanted pages"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 1589
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-reorder/",
+      "tag": "a",
+      "text": "PDF Reorder Pages Drag pages into a new order"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 1616
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 1680
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Reorder Pages"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 1702
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Drag pages into a new order"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 1589
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-rotate/",
+      "tag": "a",
+      "text": "PDF Rotate Pages Turn individual pages or all of them"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 1616
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 1680
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Rotate Pages"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 1702
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Turn individual pages or all of them"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 1589
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-duplicate/",
+      "tag": "a",
+      "text": "PDF Duplicate Pages Copy pages within a document"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 1616
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 1680
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Duplicate Pages"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 1702
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Copy pages within a document"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 1753
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-reverse/",
+      "tag": "a",
+      "text": "PDF Reverse Pages Flip the page order"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 1780
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 1844
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Reverse Pages"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 1866
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Flip the page order"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 1753
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-organizer/",
+      "tag": "a",
+      "text": "PDF Page Organizer Visual page grid for any document"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 1780
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 1844
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Page Organizer"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 1866
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Visual page grid for any document"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 1753
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-annotate/",
+      "tag": "a",
+      "text": "PDF PDF Annotator Highlight, underline, draw and comment"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 1780
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 1827
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Annotator"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 1848
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Highlight, underline, draw and comment"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 1753
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-sign/",
+      "tag": "a",
+      "text": "PDF Sign PDF Draw or type a signature and place it"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 1780
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 1844
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Sign PDF"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 1866
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Draw or type a signature and place it"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 1917
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-to-images/",
+      "tag": "a",
+      "text": "PDF PDF to Images Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 1944
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 1991
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF to Images"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 2012
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 1917
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-to-text/",
+      "tag": "a",
+      "text": "PDF PDF to Text Extract the text layer from every page"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 1944
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 1991
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF to Text"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 2012
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Extract the text layer from every page"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 1917
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-inspector/",
+      "tag": "a",
+      "text": "PDF PDF Metadata View and edit title, author and document info"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 1944
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 1991
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Metadata"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 2012
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "View and edit title, author and document info"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 1917
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-remove-metadata/",
+      "tag": "a",
+      "text": "PDF Remove PDF Metadata Strip author, software and XMP metadata"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 1944
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 1991
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Remove PDF Metadata"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 2012
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Strip author, software and XMP metadata"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 2081
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-size-analyzer/",
+      "tag": "a",
+      "text": "PDF PDF Size Analyzer See what makes a PDF large: images, fonts, pages"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 2108
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 2155
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Size Analyzer"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 2176
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "See what makes a PDF large: images, fonts, pages"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 2081
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-watermark/",
+      "tag": "a",
+      "text": "PDF Add Watermark Stamp text diagonally across pages"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 2108
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 2172
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Add Watermark"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 2194
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Stamp text diagonally across pages"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 2081
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-page-numbers/",
+      "tag": "a",
+      "text": "PDF Add Page Numbers Number pages with your choice of format and position"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 2108
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 2155
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Add Page Numbers"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 2176
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Number pages with your choice of format and position"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 2081
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-images/",
+      "tag": "a",
+      "text": "PDF Extract PDF Images Save the images embedded inside a PDF"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 2108
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 2155
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Extract PDF Images"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 2176
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Save the images embedded inside a PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 2245
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-screenshot/",
+      "tag": "a",
+      "text": "PDF PDF Screenshot Capture a region of a page as a crisp PNG"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 2272
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 2319
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Screenshot"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 2340
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Capture a region of a page as a crisp PNG"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 2245
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-delete-blank/",
+      "tag": "a",
+      "text": "PDF Remove Pages by Range Drop page ranges like 2-4, 9"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 2272
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 2336
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Remove Pages by Range"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 2358
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Drop page ranges like 2-4, 9"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 2245
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-compare/",
+      "tag": "a",
+      "text": "PDF Compare PDFs Side-by-side, overlay, blink and difference views with per-page change scores"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 2272
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 2319
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Compare PDFs"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 2340
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Side-by-side, overlay, blink and difference views with per-page change scores"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 2245
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-redact/",
+      "tag": "a",
+      "text": "PDF Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 2272
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 2319
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Redact PDF (secure)"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 2340
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 2409
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-header-footer/",
+      "tag": "a",
+      "text": "PDF PDF Header & Footer Add file name, dates and page numbers to the top and bottom"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 2436
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 2483
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Header & Footer"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 2504
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Add file name, dates and page numbers to the top and bottom"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 2409
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-add-date/",
+      "tag": "a",
+      "text": "PDF Add Date to PDF Stamp today’s (or any) date on every page"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 2436
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 2483
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Add Date to PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 2504
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Stamp today’s (or any) date on every page"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 2409
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-bates/",
+      "tag": "a",
+      "text": "PDF Bates Numbering Sequential legal numbering like ACME-000001"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 2436
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 2483
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Bates Numbering"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 2504
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Sequential legal numbering like ACME-000001"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 2409
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-flatten/",
+      "tag": "a",
+      "text": "PDF Flatten PDF Form Turn filled-in form fields into fixed page content"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 2436
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 2483
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Flatten PDF Form"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 2504
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Turn filled-in form fields into fixed page content"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 2573
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-structure/",
+      "tag": "a",
+      "text": "PDF PDF Structure Inspector Version, pages, fonts, attachments, color spaces and annotations"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 2600
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 2647
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Structure Inspector"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 2668
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Version, pages, fonts, attachments, color spaces and annotations"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 2573
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-page-counter/",
+      "tag": "a",
+      "text": "PDF PDF Page Counter How many pages: plus paper sizes and orientation"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 2600
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 2647
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Page Counter"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 2668
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "How many pages: plus paper sizes and orientation"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 2573
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-page-dimensions/",
+      "tag": "a",
+      "text": "PDF PDF Page Size & Orientation Exact size, paper name, rotation and boxes for every page"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 2600
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 2647
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Page Size & Orientation"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 2668
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Exact size, paper name, rotation and boxes for every page"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 2573
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-version/",
+      "tag": "a",
+      "text": "PDF PDF Version Checker PDF version, encryption, tagging and fast web view"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 2600
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 2647
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Version Checker"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 2668
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "PDF version, encryption, tagging and fast web view"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 2737
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-fonts/",
+      "tag": "a",
+      "text": "PDF PDF Font Inspector Which fonts are used, embedded or substituted"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 2764
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 2811
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Font Inspector"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 2832
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Which fonts are used, embedded or substituted"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 2737
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-attachments/",
+      "tag": "a",
+      "text": "PDF PDF Attachment Extractor List and save files embedded inside a PDF"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 2764
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 2811
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Attachment Extractor"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 2832
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "List and save files embedded inside a PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 2737
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-color-space/",
+      "tag": "a",
+      "text": "PDF PDF Color Space Inspector Image color spaces (RGB, CMYK, gray) and annotation types"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 2764
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 2811
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Color Space Inspector"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 2832
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Image color spaces (RGB, CMYK, gray) and annotation types"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 2737
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/text-to-pdf/",
+      "tag": "a",
+      "text": "Text Text to PDF Turn plain text into a clean, paginated PDF"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 2764
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 2811
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Text to PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 2832
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Turn plain text into a clean, paginated PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 2901
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/markdown-to-pdf/",
+      "tag": "a",
+      "text": "Markdown Markdown to PDF Print Markdown as a styled PDF (any language)"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 2928
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 2975
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Markdown to PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 2996
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Print Markdown as a styled PDF (any language)"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 2901
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/docx-to-pdf/",
+      "tag": "a",
+      "text": "Word to PDF Convert Word documents (DOCX) to PDF with selectable text"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 2928
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 794,
+        "y": 2918
+      },
+      "color": "#2a2723",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 2975
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Word to PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 2996
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Convert Word documents (DOCX) to PDF with selectable text"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 2901
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pptx-to-pdf/",
+      "tag": "a",
+      "text": "PowerPoint to PDF Convert PowerPoint slides (PPTX) to a PDF, one slide per page"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 2928
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1074,
+        "y": 2918
+      },
+      "color": "#2a2723",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 2975
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PowerPoint to PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 2996
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Convert PowerPoint slides (PPTX) to a PDF, one slide per page"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 2901
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/html-to-pdf/",
+      "tag": "a",
+      "text": "HTML HTML to PDF Print sanitized HTML as a PDF via your browser"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 2928
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 2975
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "HTML to PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 2996
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Print sanitized HTML as a PDF via your browser"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 3065
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-word-counter/",
+      "tag": "a",
+      "text": "PDF PDF Word Counter Words, characters, reading time and per-page counts"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 3092
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 3139
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Word Counter"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 3160
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Words, characters, reading time and per-page counts"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 3065
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-to-html/",
+      "tag": "a",
+      "text": "PDF PDF to HTML Convert the text layer into simple semantic HTML"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 3092
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 3139
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF to HTML"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 3160
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Convert the text layer into simple semantic HTML"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 3065
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-presentation/",
+      "tag": "a",
+      "text": "PDF PDF Presentation Mode Full-screen slides with keyboard navigation"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 3092
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 3139
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Presentation Mode"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 3160
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Full-screen slides with keyboard navigation"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 3065
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-to-webp/",
+      "tag": "a",
+      "text": "PDF PDF to WebP Render pages as WebP images (where the browser supports it)"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 3092
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 3139
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF to WebP"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 3160
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Render pages as WebP images (where the browser supports it)"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 3229
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-to-jpg/",
+      "tag": "a",
+      "text": "PDF PDF to JPG Render pages as JPEG images"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 3256
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 3320
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF to JPG"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 3342
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Render pages as JPEG images"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 3229
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-to-png/",
+      "tag": "a",
+      "text": "PDF PDF to PNG Render pages as lossless PNG images"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 3256
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 3303
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF to PNG"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 3324
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Render pages as lossless PNG images"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 3229
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-extract-odd-even/",
+      "tag": "a",
+      "text": "PDF Extract Odd or Even Pages Split out odd or even pages (e.g. for duplex scans)"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 3256
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 3303
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Extract Odd or Even Pages"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 3324
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Split out odd or even pages (e.g. for duplex scans)"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 3229
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-unlock/",
+      "tag": "a",
+      "text": "PDF Unlock PDF Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 3256
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 3303
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Unlock PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 3324
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 3393
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-protect/",
+      "tag": "a",
+      "text": "PDF Protect PDF Encrypt a PDF with a password (AES-256)"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 3420
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 3467
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Protect PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 3488
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Encrypt a PDF with a password (AES-256)"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 3393
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-change-password/",
+      "tag": "a",
+      "text": "PDF Change PDF Password Replace the password or permissions of a protected PDF"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 3420
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 3467
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Change PDF Password"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 3488
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Replace the password or permissions of a protected PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 3393
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-restrict/",
+      "tag": "a",
+      "text": "PDF Restrict PDF Permissions Block copying, editing or printing without an open password"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 3420
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 3467
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Restrict PDF Permissions"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 3488
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Block copying, editing or printing without an open password"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 3393
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-n-up/",
+      "tag": "a",
+      "text": "PDF N-up PDF (Pages per Sheet) Put 2, 4, 6, 9 or 16 pages on each sheet to save paper"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 3420
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 3467
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "N-up PDF (Pages per Sheet)"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 3488
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Put 2, 4, 6, 9 or 16 pages on each sheet to save paper"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 3557
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-booklet/",
+      "tag": "a",
+      "text": "PDF PDF Booklet Maker Impose pages for printing and folding into a booklet"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 3584
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 3631
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "PDF Booklet Maker"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 3652
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Impose pages for printing and folding into a booklet"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 3557
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-crop/",
+      "tag": "a",
+      "text": "PDF Crop PDF Trim page margins, with automatic white-space detection"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 3584
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 3631
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Crop PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 3652
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Trim page margins, with automatic white-space detection"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 847,
+        "y": 3557
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-resize/",
+      "tag": "a",
+      "text": "PDF Resize PDF Pages Scale pages to A4, Letter, A3, A5 or Legal"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 874,
+        "y": 3584
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 864,
+        "y": 3631
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Resize PDF Pages"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 864,
+        "y": 3652
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Scale pages to A4, Letter, A3, A5 or Legal"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 1127,
+        "y": 3557
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-margins/",
+      "tag": "a",
+      "text": "PDF Add Margins to PDF Add white space around pages for binding or notes"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1154,
+        "y": 3584
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 1144,
+        "y": 3631
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Add Margins to PDF"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 1144,
+        "y": 3652
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Add white space around pages for binding or notes"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 288,
+        "y": 3721
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/pdf-interleave/",
+      "tag": "a",
+      "text": "PDF Merge Front & Back Scans Interleave two PDFs: front 1, back 1, front 2…"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 315,
+        "y": 3748
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 305,
+        "y": 3795
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "Merge Front & Back Scans"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 305,
+        "y": 3816
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Interleave two PDFs: front 1, back 1, front 2…"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 148,
+        "w": 264,
+        "x": 568,
+        "y": 3721
+      },
+      "class": "card press group flex min-h-[148px] min-w-0 flex-col gap-3 p-4 w-full",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://jellykit.site/tools/latex-editor/",
+      "tag": "a",
+      "text": "LaTeX Editor Write LaTeX and compile real PDFs in your browser with TeX Live"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 595,
+        "y": 3748
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 794,
+        "y": 3738
+      },
+      "color": "#2a2723",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 230,
+        "x": 585,
+        "y": 3795
+      },
+      "class": "text-[16px] leading-[1.1] font-bold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "16px 700",
+      "tag": "h3",
+      "text": "LaTeX Editor"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 230,
+        "x": 585,
+        "y": 3816
+      },
+      "class": "mt-1 line-clamp-2 text-[13px] leading-snug text-secondary",
+      "color": "#4d4943",
+      "depth": 12,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Write LaTeX and compile real PDFs in your browser with TeX Live"
+    },
+    {
+      "box": {
+        "h": 84,
+        "w": 1102,
+        "x": 288,
+        "y": 3933
+      },
+      "class": "mt-16 border-t border-[var(--edge)] pt-6",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 1102,
+        "x": 288,
+        "y": 3958
+      },
+      "class": "label mb-3",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "Other categories"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 1102,
+        "x": 288,
+        "y": 3987
+      },
+      "class": "flex flex-wrap gap-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 88,
+        "x": 288,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/images/",
+      "tag": "a",
+      "text": "Images"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 299,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 73,
+        "x": 384,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/data/",
+      "tag": "a",
+      "text": "Data"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 395,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 106,
+        "x": 465,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/developer/",
+      "tag": "a",
+      "text": "Developer"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 476,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 71,
+        "x": 579,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/text/",
+      "tag": "a",
+      "text": "Text"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 590,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 87,
+        "x": 658,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/design/",
+      "tag": "a",
+      "text": "Design"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 669,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 73,
+        "x": 753,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/files/",
+      "tag": "a",
+      "text": "Files"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 764,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 90,
+        "x": 834,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/utilities/",
+      "tag": "a",
+      "text": "Utilities"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 845,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 99,
+        "x": 932,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/business/",
+      "tag": "a",
+      "text": "Business"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 943,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 82,
+        "x": 1039,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/social/",
+      "tag": "a",
+      "text": "Social"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1050,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 95,
+        "x": 1129,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/security/",
+      "tag": "a",
+      "text": "Security"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1140,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 30,
+        "w": 82,
+        "x": 1232,
+        "y": 3987
+      },
+      "class": "chip gap-2 ps-1.5",
+      "color": "#2a2723",
+      "depth": 10,
+      "font": "12px 650",
+      "href": "https://jellykit.site/media/",
+      "tag": "a",
+      "text": "Media"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1243,
+        "y": 3996
+      },
+      "color": "#111111",
+      "depth": 12,
+      "font": "12px 650",
+      "tag": "svg"
+    }
+  ],
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "text": "Skip to content JELLYKIT Search everything Ctrl K Home Recent Favorites Tools Images 99 PDF 62 PDF Editor PDF Studio Compress PDF Merge PDF All 62 → Data 38 Developer 134 Text 69 Design 45 Career 1 Files 17 Utilities 91 Business 32 Social 33 Security 36 Media 41 Buy me a coffee Contact Privacy Settings Home 02 / 12 · PDF Local 02 Category PDF tools Work with PDFs privately. Merge, split, organize, sign and convert. 62 tools Everything runs locally Featured PDF Featured SIGN HERE ✕ PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs Open PDF Featured 1 2 3 ↻ PDF Studio Organize, annotate, sign and watermark, all in one workspace Open PDF Featured 12.4 MB ↓ 3.2 MB Compress PDF Reduce PDF file size locally Open Popular Split PDF Split by ranges, every page or every N pages Unlock PDF Remove a PDF’s password or printing/copying restrictions PDF to Images Render pages to PNG or JPEG at any DPI Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten Images to PDF Combine images into a single PDF All PDF tools Sort Recommended Popular Recently used A–Z All Works with PDF 55 Works with Image 1 Works with Text 1 Works with Markdown 1 Works with HTML 1 Image Images to PDF Combine images into a single PDF PDF PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs PDF PDF Studio Organize, annotate, sign and watermark, all in one workspace PDF PDF Viewer Fast, private PDF reading with zoom and search PDF Compress PDF Reduce PDF file size locally PDF Merge PDF Combine multiple PDFs in any order PDF Split PDF Split by ranges, every page or every N pages PDF Extract Pages Pick pages and save them as a new PDF PDF Delete Pages Remove unwanted pages PDF Reorder Pages Drag pages into a new order PDF Rotate Pages Turn individual pages or all of them PDF Duplicate Pages Copy pages within a document PDF Reverse Pages Flip the page order PDF Page Organizer Visual page grid for any document PDF PDF Annotator Highlight, underline, draw and comment PDF Sign PDF Draw or type a signature and place it PDF PDF to Images Render pages to PNG or JPEG at any DPI PDF PDF to Text Extract the text layer from every page PDF PDF Metadata View and edit title, author and document info PDF Remove PDF Metadata Strip author, software and XMP metadata PDF PDF Size Analyzer See what makes a PDF large: images, fonts, pages PDF Add Watermark Stamp text diagonally across pages PDF Add Page Numbers Number pages with your choice of format and position PDF Extract PDF Images Save the images embedded inside a PDF PDF PDF Screenshot Capture a region of a page as a crisp PNG PDF Remove Pages by Range Drop page ranges like 2-4, 9 PDF Compare PDFs Side-by-side, overlay, blink and difference views with per-page change scores PDF Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten PDF PDF Header & Footer Add file name, dates and page numbers to the top and bottom PDF Add Date to PDF Stamp today’s (or any) date on every page PDF Bates Numbering Sequential legal numbering like ACME-000001 PDF Flatten PDF Form Turn filled-in form fields into fixed page content PDF PDF Structure Inspector Version, pages, fonts, attachments, color spaces and annotations PDF PDF Page Counter How many pages: plus paper sizes and orientation PDF PDF Page Size & Orientation Exact size, paper name, rotation and boxes for every page PDF PDF Version Checker PDF version, encryption, tagging and fast web view PDF PDF Font Inspector Which fonts are used, embedded or substituted PDF PDF Attachment Extractor List and save files embedded inside a PDF PDF PDF Color Space Inspector Image color spaces (RGB, CMYK, gray) and annotation types Text Text to PDF Turn plain text into a clean, paginated PDF Markdown Markdown to PDF Print Markdown as a styled PDF (any language) Word to PDF Convert Word documents (DOCX) to PDF with selectable text PowerPoint to PDF Convert PowerPoint slides (PPTX) to a PDF, one slide per page HTML HTML to PDF Print sanitized HTML as a PDF via your browser PDF PDF Word Counter Words, characters, reading time and per-page counts PDF PDF to HTML Convert the text layer into simple semantic HTML PDF PDF Presentation Mode Full-screen slides with keyboard navigation PDF PDF to WebP Render pages as WebP images (where the browser supports it) PDF PDF to JPG Render pages as JPEG images PDF PDF to PNG Render pages as lossless PNG images PDF Extract Odd or Even Pages Split out odd or even pages (e.g. for duplex scans) PDF Unlock PDF Remove a PDF’s password or printing/copying restrictions PDF Protect PDF Encrypt a PDF with a password (AES-256) PDF Change PDF Password Replace the password or permissions of a protected PDF PDF Restrict PDF Permissions Block copying, editing or printing without an open password PDF N-up PDF (Pages per Sheet) Put 2, 4, 6, 9 or 16 pages on each sheet to save paper PDF PDF Booklet Maker Impose pages for printing and folding into a booklet PDF Crop PDF Trim page margins, with automatic white-space detection PDF Resize PDF Pages Scale pages to A4, Letter, A3, A5 or Legal PDF Add Margins to PDF Add white space around pages for binding or notes PDF Merge Front & Back Scans Interleave two PDFs: front 1, back 1, front 2… LaTeX Editor Write LaTeX and compile real PDFs in your browser with TeX Live Other categories Images Data Developer Text Design Files Utilities Business Social Security Media",
+  "title": "PDF Tools | Free, No Upload | Jellykit",
+  "unreadable_stylesheets": 0,
+  "url": "https://jellykit.site/pdf/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

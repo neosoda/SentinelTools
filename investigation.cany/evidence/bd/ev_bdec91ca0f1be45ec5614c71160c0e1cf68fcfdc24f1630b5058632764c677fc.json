@@ -1,0 +1,68 @@
+{
+  "id": "ev_bdec91ca0f1be45ec5614c71160c0e1cf68fcfdc24f1630b5058632764c677fc",
+  "subject": {
+    "kind": "website",
+    "name": "https://jellykit.site/"
+  },
+  "operation": "web_page_states_capture",
+  "params": {
+    "max_states": 4,
+    "width": 390
+  },
+  "result": {
+    "folder": "C:\\PROJETS\\JELLY\\capture\\states-390",
+    "found": 2,
+    "states": [
+      {
+        "changed": [
+          "expanded",
+          "dialog appeared"
+        ],
+        "file": "state-1.png",
+        "index": 0,
+        "kind": "menu",
+        "label": "Local",
+        "sha256": "37612cc3ab384ec57cac1ed8e24e5c7600eba5b7869e672b2ffdfb6379240c38"
+      },
+      {
+        "changed": [
+          "expanded",
+          "dialog appeared"
+        ],
+        "file": "state-2.png",
+        "index": 1,
+        "kind": "dialog",
+        "label": "Language: EN",
+        "sha256": "0a7acf57db3ceb799368ceb0a21eb2cc70bdc549e2e542b566d4575fa8a48308"
+      }
+    ],
+    "url": "https://jellykit.site/"
+  },
+  "summary": "Opened 2 of 2 control(s) on https://jellykit.site/; 2 pictured in C:\\PROJETS\\JELLY\\capture\\states-390.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "first_controls",
+      "message": "Only the first controls found are opened, one at a time; menus inside menus and hover-only menus are not."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://jellykit.site/"
+    }
+  ],
+  "links": []
+}

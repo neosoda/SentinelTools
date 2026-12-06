@@ -1,0 +1,2737 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 1,
+      "main": 1,
+      "navigation": 2
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "http://127.0.0.1:61634/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2"
+    ],
+    "images": [],
+    "inline_scripts": 7,
+    "requests": [
+      {
+        "bytes": 77328,
+        "type": "link",
+        "url": "http://127.0.0.1:61634/_next/static/css/b1eb4055ee02dd54.css"
+      },
+      {
+        "bytes": 3824,
+        "type": "link",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/webpack-da6970e4b43ef61b.js"
+      },
+      {
+        "bytes": 174720,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/255-0e5ac6cd71b0e266.js"
+      },
+      {
+        "bytes": 173319,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/4bd1b696-c023c6e3521b1417.js"
+      },
+      {
+        "bytes": 857,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/main-app-1a84a78b4f45ee3d.js"
+      },
+      {
+        "bytes": 8837,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/619-ba102abea3e3d0e4.js"
+      },
+      {
+        "bytes": 9674,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/901-cb3f169127b11ecd.js"
+      },
+      {
+        "bytes": 105585,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/420-76839117fd378a22.js"
+      },
+      {
+        "bytes": 34352,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/app/layout-d1d7df89bcb4ba9e.js"
+      },
+      {
+        "bytes": 8820,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/app/favorites/page-9e431099cc7a996d.js"
+      },
+      {
+        "bytes": 48556,
+        "type": "css",
+        "url": "http://127.0.0.1:61634/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2"
+      },
+      {
+        "bytes": 3973,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/index.txt"
+      },
+      {
+        "bytes": 4297,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/recent/index.txt"
+      },
+      {
+        "bytes": 22215,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/images/index.txt"
+      },
+      {
+        "bytes": 15302,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/pdf/index.txt"
+      },
+      {
+        "bytes": 11266,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/data/index.txt"
+      },
+      {
+        "bytes": 10661,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/456-41d27267371fff1a.js"
+      },
+      {
+        "bytes": 36386,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/app/page-bce6842140a50993.js"
+      },
+      {
+        "bytes": 29533,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/developer/index.txt"
+      },
+      {
+        "bytes": 11591,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/app/recent/page-9074f741967e9425.js"
+      },
+      {
+        "bytes": 16478,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/text/index.txt"
+      },
+      {
+        "bytes": 8343,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/app/%5Bcategory%5D/page-59f3fb744e17484b.js"
+      },
+      {
+        "bytes": 13185,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/design/index.txt"
+      },
+      {
+        "bytes": 6971,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/career/index.txt"
+      },
+      {
+        "bytes": 7663,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/files/index.txt"
+      },
+      {
+        "bytes": 21673,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/utilities/index.txt"
+      },
+      {
+        "bytes": 10721,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/business/index.txt"
+      },
+      {
+        "bytes": 11191,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/social/index.txt"
+      },
+      {
+        "bytes": 11733,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/security/index.txt"
+      },
+      {
+        "bytes": 11928,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/media/index.txt"
+      },
+      {
+        "bytes": 4255,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/contact/index.txt"
+      },
+      {
+        "bytes": 10920,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/privacy/index.txt"
+      },
+      {
+        "bytes": 4259,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/settings/index.txt"
+      },
+      {
+        "bytes": 4830,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/tools/photo-editor/index.txt"
+      },
+      {
+        "bytes": 4884,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/tools/screenshot-studio/index.txt"
+      },
+      {
+        "bytes": 6323,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/app/contact/page-7a8e06568d1b3bbd.js"
+      },
+      {
+        "bytes": 4846,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/tools/image-compress/index.txt"
+      },
+      {
+        "bytes": 483,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/app/privacy/page-dcb63960ce286348.js"
+      },
+      {
+        "bytes": 4868,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/tools/pdf-editor/index.txt"
+      },
+      {
+        "bytes": 11051,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/app/settings/page-7aa78493e67a4550.js"
+      },
+      {
+        "bytes": 4838,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/tools/pdf-studio/index.txt"
+      },
+      {
+        "bytes": 264110,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/d3ac728e-bd65fc2219db16ea.js"
+      },
+      {
+        "bytes": 652239,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/353-de9fe9a19067d8af.js"
+      },
+      {
+        "bytes": 222248,
+        "type": "script",
+        "url": "http://127.0.0.1:61634/_next/static/chunks/app/tools/%5Bslug%5D/page-c559b366c12b90d8.js"
+      },
+      {
+        "bytes": 4786,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/tools/pdf-compress/index.txt"
+      },
+      {
+        "bytes": 4780,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/tools/pdf-merge/index.txt"
+      },
+      {
+        "bytes": 4828,
+        "type": "fetch",
+        "url": "http://127.0.0.1:61634/tools/csv-studio/index.txt"
+      }
+    ],
+    "scripts": [
+      "http://127.0.0.1:61634/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "http://127.0.0.1:61634/_next/static/chunks/255-0e5ac6cd71b0e266.js",
+      "http://127.0.0.1:61634/_next/static/chunks/main-app-1a84a78b4f45ee3d.js",
+      "http://127.0.0.1:61634/_next/static/chunks/619-ba102abea3e3d0e4.js",
+      "http://127.0.0.1:61634/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "http://127.0.0.1:61634/_next/static/chunks/webpack-da6970e4b43ef61b.js"
+    ],
+    "stylesheets": [
+      "http://127.0.0.1:61634/_next/static/css/b1eb4055ee02dd54.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 2,
+      "px": 640,
+      "query": "min-width 640px"
+    },
+    {
+      "count": 2,
+      "px": 768,
+      "query": "min-width 768px"
+    },
+    {
+      "count": 2,
+      "px": 1024,
+      "query": "min-width 1024px"
+    },
+    {
+      "count": 1,
+      "px": 1280,
+      "query": "min-width 1280px"
+    },
+    {
+      "count": 1,
+      "px": 1536,
+      "query": "min-width 1536px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 13,
+        "value": "#fdfcf9"
+      },
+      {
+        "count": 5,
+        "value": "#f3b1a8"
+      },
+      {
+        "count": 4,
+        "value": "#a9b5ef"
+      },
+      {
+        "count": 3,
+        "value": "#f7f5f0"
+      },
+      {
+        "count": 3,
+        "value": "#f6dc84"
+      },
+      {
+        "count": 2,
+        "value": "#d6ecaa"
+      },
+      {
+        "count": 2,
+        "value": "#aee3c6"
+      },
+      {
+        "count": 1,
+        "value": "#f2efe8"
+      },
+      {
+        "count": 1,
+        "value": "#2a2723"
+      },
+      {
+        "count": 1,
+        "value": "#d2c9f0"
+      },
+      {
+        "count": 1,
+        "value": "#f2c0d6"
+      },
+      {
+        "count": 1,
+        "value": "#93c5fd"
+      },
+      {
+        "count": 1,
+        "value": "#f4c79a"
+      },
+      {
+        "count": 1,
+        "value": "#e0c7aa"
+      },
+      {
+        "count": 1,
+        "value": "#f1b3cb"
+      },
+      {
+        "count": 1,
+        "value": "#a8dde3"
+      }
+    ],
+    "css_variables": {
+      "--accent": "#3554f5",
+      "--accent-fg": "#fff",
+      "--acid": "#d6ecaa",
+      "--active": "#1111111a",
+      "--blue": "#a9b5ef",
+      "--bw": "1px",
+      "--cat": "var(--yellow)",
+      "--cat-soft": "color-mix(in srgb,var(--cat) 22%,transparent)",
+      "--cat-tint": "color-mix(in srgb,var(--cat) 14%,var(--surface))",
+      "--color-black": "#000",
+      "--color-white": "#fff",
+      "--container-2xl": "42rem",
+      "--container-lg": "32rem",
+      "--container-md": "28rem",
+      "--container-sm": "24rem",
+      "--container-xl": "36rem",
+      "--container-xs": "20rem",
+      "--coral": "#f3b1a8",
+      "--cyan": "#a8dde3",
+      "--danger": "#d4291b",
+      "--danger-soft": "#d4291b1a",
+      "--default-font-family": "var(--font-sans)",
+      "--default-mono-font-family": "var(--font-mono)",
+      "--default-transition-duration": ".15s",
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+      "--dur": ".18s",
+      "--dur-fast": ".12s",
+      "--dur-slow": ".24s",
+      "--ease": "cubic-bezier(.2,.8,.2,1)",
+      "--edge": "#2a272321",
+      "--edge-strong": "#2a27233d",
+      "--field": "#fff",
+      "--focus": "#3554f5",
+      "--font-display": "\"Inter Variable\",\"Helvetica Neue\",Arial,system-ui,sans-serif",
+      "--font-mono": "ui-monospace,\"SF Mono\",SFMono-Regular,\"JetBrains Mono\",Menlo,Consolas,monospace",
+      "--font-sans": "\"Inter Variable\",\"Helvetica Neue\",Arial,system-ui,sans-serif",
+      "--font-serif": "ui-serif,Georgia,Cambria,\"Times New Roman\",Times,serif",
+      "--font-weight-black": "900",
+      "--font-weight-bold": "700",
+      "--font-weight-extrabold": "800",
+      "--font-weight-medium": "500",
+      "--font-weight-semibold": "600",
+      "--header-height": "56px",
+      "--hover": "#2a27230a",
+      "--ink": "#2a2723",
+      "--ink-2": "#4d4943",
+      "--ink-3": "#6e6a62",
+      "--ink-4": "#9e998f",
+      "--ink-rgb": "42 39 35",
+      "--lavender": "#d2c9f0",
+      "--leading-relaxed": "1.625",
+      "--leading-snug": "1.375",
+      "--leading-tight": "1.25",
+      "--line-mid": "#2a272329",
+      "--line-soft": "#2a272314",
+      "--magenta": "#e2b1ec",
+      "--mint": "#aee3c6",
+      "--on-cat": "#111",
+      "--orange": "#f4c79a",
+      "--paper": "#f7f5f0",
+      "--paper-2": "#f2efe8",
+      "--pink": "#f2c0d6",
+      "--r": "10px",
+      "--r-lg": "14px",
+      "--r-sm": "6px",
+      "--radius-md": ".375rem",
+      "--rose": "#f1b3cb",
+      "--sh": "0 1px 2px #2a27230d,0 4px 14px #2a27230f",
+      "--sh-lg": "0 2px 4px #2a27230d,0 12px 28px #2a272314",
+      "--sh-sm": "0 1px 2px #2a27230f",
+      "--sh-xl": "0 4px 8px #2a27230f,0 20px 44px #2a27231a",
+      "--shadow-color": "#2a27231a",
+      "--sidebar-width": "248px",
+      "--spacing": ".25rem",
+      "--success": "#12804a",
+      "--success-soft": "#12804a1f",
+      "--surface": "#fdfcf9",
+      "--surface-2": "#efebe3",
+      "--syn-comment": "#77736a",
+      "--syn-fn": "#00707f",
+      "--syn-key": "#2f4fe0",
+      "--syn-keyword": "#9b21b8",
+      "--syn-number": "#b04a00",
+      "--syn-string": "#17733a",
+      "--tan": "#e0c7aa",
+      "--text-xs": ".75rem",
+      "--text-xs--line-height": "calc(1 / .75)",
+      "--tracking-tight": "-.025em",
+      "--tracking-wider": ".05em",
+      "--warning": "#9a6500",
+      "--warning-soft": "#9a65001f",
+      "--yellow": "#f6dc84"
+    },
+    "font_faces": [
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "KaTeX_AMS",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Caligraphic",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Caligraphic",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Fraktur",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Fraktur",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Main",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Main",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Main",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Main",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Math",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Math",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_SansSerif",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_SansSerif",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_SansSerif",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Script",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Size1",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Size2",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Size3",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Size4",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Typewriter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 16,
+        "value": "13.5px"
+      },
+      {
+        "count": 13,
+        "value": "11px"
+      },
+      {
+        "count": 10,
+        "value": "12.5px"
+      },
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "11.5px"
+      },
+      {
+        "count": 1,
+        "value": "80px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "14.5px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 19,
+        "value": "600"
+      },
+      {
+        "count": 19,
+        "value": "700"
+      },
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 11,
+        "value": "800"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 59,
+        "value": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif"
+      },
+      {
+        "count": 2,
+        "value": "ui-monospace, \"SF Mono\", SFMono-Regular, \"JetBrains Mono\", Menlo, Consolas, monospace"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "1180px"
+      },
+      {
+        "count": 1,
+        "value": "672px"
+      },
+      {
+        "count": 1,
+        "value": "512px"
+      },
+      {
+        "count": 1,
+        "value": "680px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 26,
+        "value": "4px"
+      },
+      {
+        "count": 19,
+        "value": "6px"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "7px"
+      },
+      {
+        "count": 2,
+        "value": "3px"
+      },
+      {
+        "count": 1,
+        "value": "5px"
+      },
+      {
+        "count": 1,
+        "value": "9999px"
+      },
+      {
+        "count": 1,
+        "value": "8px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 8,
+        "value": "rgba(42, 39, 35, 0.05) 0px 1px 2px 0px, rgba(42, 39, 35, 0.06) 0px 4px 14px 0px"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.06) 0px 1px 2px 0px"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.1) 1px 1px 0px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 44,
+        "value": "10px"
+      },
+      {
+        "count": 35,
+        "value": "16px"
+      },
+      {
+        "count": 33,
+        "value": "2px"
+      },
+      {
+        "count": 24,
+        "value": "8px"
+      },
+      {
+        "count": 18,
+        "value": "14px"
+      },
+      {
+        "count": 18,
+        "value": "4px"
+      },
+      {
+        "count": 17,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "40px"
+      },
+      {
+        "count": 4,
+        "value": "36px"
+      },
+      {
+        "count": 3,
+        "value": "6px"
+      },
+      {
+        "count": 2,
+        "value": "-1px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 28,
+        "value": "#2a2723"
+      },
+      {
+        "count": 26,
+        "value": "#6e6a62"
+      },
+      {
+        "count": 4,
+        "value": "#4d4943"
+      },
+      {
+        "count": 2,
+        "value": "#111111"
+      },
+      {
+        "count": 1,
+        "value": "#f7f5f0"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Your tools"
+    },
+    {
+      "level": 2,
+      "text": "No favorites yet"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#f2efe8",
+          "h": 900,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 248,
+          "y": 0
+        },
+        {
+          "h": 705,
+          "pad": [
+            0,
+            12,
+            16,
+            12
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 247,
+          "y": 102
+        },
+        {
+          "column": {
+            "max_w": 1180,
+            "pad": [
+              40,
+              40
+            ],
+            "w": 1180,
+            "x": 251
+          },
+          "h": 844,
+          "heading": "Your tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 1192,
+          "y": 56
+        },
+        {
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 672,
+            "x": 291
+          },
+          "h": 172,
+          "heading": "Your tools",
+          "pad": [
+            0,
+            0,
+            24,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 672,
+          "y": 96
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 13,
+        "h1": 80,
+        "h2": 22,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#f2efe8",
+          "h": 900,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 248,
+          "y": 0
+        },
+        {
+          "h": 705,
+          "pad": [
+            0,
+            12,
+            16,
+            12
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 247,
+          "y": 102
+        },
+        {
+          "column": {
+            "max_w": 1180,
+            "pad": [
+              40,
+              40
+            ],
+            "w": 513,
+            "x": 248
+          },
+          "h": 844,
+          "heading": "Your tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 520,
+          "y": 56
+        },
+        {
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 433,
+            "x": 288
+          },
+          "h": 172,
+          "heading": "Your tools",
+          "pad": [
+            0,
+            0,
+            24,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 433,
+          "y": 96
+        }
+      ],
+      "page_h": 900,
+      "page_w": 768,
+      "type": {
+        "body": 13,
+        "h1": 80,
+        "h2": 22,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#fdfcf9",
+          "gap": 8,
+          "h": 56,
+          "pad": [
+            0,
+            16,
+            0,
+            16
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1180,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 383,
+            "x": 0
+          },
+          "h": 780,
+          "heading": "Your tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 390,
+          "y": 56
+        },
+        {
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 351,
+            "x": 16
+          },
+          "h": 139,
+          "heading": "Your tools",
+          "pad": [
+            0,
+            0,
+            24,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 351,
+          "y": 88
+        },
+        {
+          "background": "#fdfcf9",
+          "h": 64,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 5,
+          "tag": "nav",
+          "w": 390,
+          "y": 836
+        }
+      ],
+      "page_h": 900,
+      "page_w": 390,
+      "type": {
+        "body": 15,
+        "h1": 52,
+        "h2": 22,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://127.0.0.1:61634/favorites/#main",
+      "text": "Skip to content"
+    },
+    {
+      "href": "http://127.0.0.1:61634/",
+      "text": "LOCALKIT"
+    },
+    {
+      "href": "http://127.0.0.1:61634/",
+      "text": "Home"
+    },
+    {
+      "href": "http://127.0.0.1:61634/recent/",
+      "text": "Recent"
+    },
+    {
+      "href": "http://127.0.0.1:61634/favorites/",
+      "text": "Favorites"
+    },
+    {
+      "href": "http://127.0.0.1:61634/images/",
+      "text": "Images"
+    },
+    {
+      "href": "http://127.0.0.1:61634/pdf/",
+      "text": "PDF"
+    },
+    {
+      "href": "http://127.0.0.1:61634/data/",
+      "text": "Data"
+    },
+    {
+      "href": "http://127.0.0.1:61634/developer/",
+      "text": "Developer"
+    },
+    {
+      "href": "http://127.0.0.1:61634/text/",
+      "text": "Text"
+    },
+    {
+      "href": "http://127.0.0.1:61634/design/",
+      "text": "Design"
+    },
+    {
+      "href": "http://127.0.0.1:61634/career/",
+      "text": "Career"
+    },
+    {
+      "href": "http://127.0.0.1:61634/files/",
+      "text": "Files"
+    },
+    {
+      "href": "http://127.0.0.1:61634/utilities/",
+      "text": "Utilities"
+    },
+    {
+      "href": "http://127.0.0.1:61634/business/",
+      "text": "Business"
+    },
+    {
+      "href": "http://127.0.0.1:61634/social/",
+      "text": "Social"
+    },
+    {
+      "href": "http://127.0.0.1:61634/security/",
+      "text": "Security"
+    },
+    {
+      "href": "http://127.0.0.1:61634/media/",
+      "text": "Media"
+    },
+    {
+      "href": "http://127.0.0.1:61634/contact/",
+      "text": "Buy me a coffee"
+    },
+    {
+      "href": "http://127.0.0.1:61634/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "http://127.0.0.1:61634/privacy/",
+      "text": "Privacy"
+    },
+    {
+      "href": "http://127.0.0.1:61634/settings/",
+      "text": "Settings"
+    },
+    {
+      "href": "http://127.0.0.1:61634/",
+      "text": "LOCALKIT"
+    },
+    {
+      "href": "http://127.0.0.1:61634/contact/",
+      "text": "Buy me a coffee"
+    },
+    {
+      "href": "http://127.0.0.1:61634/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "http://127.0.0.1:61634/tools/photo-editor/",
+      "text": "Photo Editor Crop, adjust, filter, annotate and layer photos"
+    },
+    {
+      "href": "http://127.0.0.1:61634/tools/screenshot-studio/",
+      "text": "Screenshot Studio Frame screenshots with backgrounds, shadows and annotations"
+    },
+    {
+      "href": "http://127.0.0.1:61634/tools/image-compress/",
+      "text": "Image Compressor Make images smaller with a live quality preview"
+    },
+    {
+      "href": "http://127.0.0.1:61634/tools/pdf-editor/",
+      "text": "PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "href": "http://127.0.0.1:61634/tools/pdf-studio/",
+      "text": "PDF Studio Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "href": "http://127.0.0.1:61634/tools/pdf-compress/",
+      "text": "Compress PDF Reduce PDF file size locally"
+    },
+    {
+      "href": "http://127.0.0.1:61634/tools/pdf-merge/",
+      "text": "Merge PDF Combine multiple PDFs in any order"
+    },
+    {
+      "href": "http://127.0.0.1:61634/tools/csv-studio/",
+      "text": "CSV Studio Explore, profile, clean, chart and export tabular data"
+    },
+    {
+      "href": "http://127.0.0.1:61634/",
+      "text": "Home"
+    },
+    {
+      "href": "http://127.0.0.1:61634/images/",
+      "text": "Browse"
+    },
+    {
+      "href": "http://127.0.0.1:61634/recent/",
+      "text": "Recent"
+    },
+    {
+      "href": "http://127.0.0.1:61634/settings/",
+      "text": "Settings"
+    }
+  ],
+  "meta": {
+    "description": "548 free online tools for PDFs, images, video, design, code, data and more. No sign-up, no upload: everything runs in your browser.",
+    "icons": [],
+    "og_image": "",
+    "og_title": "",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": -1,
+        "y": -1
+      },
+      "class": "sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-[var(--ink)] focus:p",
+      "color": "#2a2723",
+      "depth": 3,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/favorites/#main",
+      "tag": "a",
+      "text": "Skip to content"
+    },
+    {
+      "background": "#f2efe8",
+      "box": {
+        "h": 900,
+        "w": 248,
+        "x": 0,
+        "y": 0
+      },
+      "class": "relative z-10 hidden h-full shrink-0 flex-col border-e border-[var(--edge)] bg-[var(--paper-2)] transition-[width] durat",
+      "color": "#2a2723",
+      "depth": 3,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 116,
+        "x": 14,
+        "y": 14
+      },
+      "class": "flex items-center gap-2.5 overflow-hidden",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/",
+      "tag": "a",
+      "text": "LOCALKIT"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 14,
+        "y": 14
+      },
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 14
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[5px] border border-transparent text-[var(--ink-3)] hover:borde",
+      "color": "#6e6a62",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 211,
+        "y": 20
+      },
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 56
+      },
+      "class": "flex w-full items-center rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] shadow-[var(--sh-sm)] tra",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Search everything Ctrl K"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 23,
+        "y": 66
+      },
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 705,
+        "w": 247,
+        "x": 0,
+        "y": 102
+      },
+      "class": "flex min-h-0 w-full flex-1 flex-col overflow-x-hidden overflow-y-auto px-3 pb-4",
+      "color": "#2a2723",
+      "depth": 4,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 102
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-[var(--r-sm)] px-2.5 text-[13.5px] font-bold transition-colors text-[var(--ink)] h",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 22,
+        "y": 112
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 140
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-[var(--r-sm)] px-2.5 text-[13.5px] font-bold transition-colors text-[var(--ink)] h",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/recent/",
+      "tag": "a",
+      "text": "Recent"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 22,
+        "y": 150
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#2a2723",
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 178
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-[var(--r-sm)] px-2.5 text-[13.5px] font-bold transition-colors bg-[var(--ink)] tex",
+      "color": "#f7f5f0",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/favorites/",
+      "tag": "a",
+      "text": "Favorites"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 22,
+        "y": 188
+      },
+      "color": "#f7f5f0",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 257
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/images/",
+      "tag": "a",
+      "text": "Images"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 269
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 261
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 268
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 295
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/pdf/",
+      "tag": "a",
+      "text": "PDF"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 307
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 299
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 306
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 333
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/data/",
+      "tag": "a",
+      "text": "Data"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 345
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 337
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 344
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 170,
+        "x": 12,
+        "y": 371
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/developer/",
+      "tag": "a",
+      "text": "Developer"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 383
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 375
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 382
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 409
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/text/",
+      "tag": "a",
+      "text": "Text"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 421
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 413
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 420
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 447
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/design/",
+      "tag": "a",
+      "text": "Design"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 459
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 451
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 458
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 184,
+        "x": 12,
+        "y": 485
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/career/",
+      "tag": "a",
+      "text": "Career"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 497
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 489
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 496
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 523
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/files/",
+      "tag": "a",
+      "text": "Files"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 535
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 527
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 534
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 561
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/utilities/",
+      "tag": "a",
+      "text": "Utilities"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 573
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 565
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 572
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 599
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/business/",
+      "tag": "a",
+      "text": "Business"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 611
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 603
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 610
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 637
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/social/",
+      "tag": "a",
+      "text": "Social"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 649
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 641
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 648
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 675
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/security/",
+      "tag": "a",
+      "text": "Security"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 687
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 679
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 686
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 177,
+        "x": 12,
+        "y": 713
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:61634/media/",
+      "tag": "a",
+      "text": "Media"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 24,
+        "y": 725
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 207,
+        "y": 717
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 214,
+        "y": 724
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#f6dc84",
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 820
+      },
+      "class": "press flex h-9 w-full items-center justify-center gap-2 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--yell",
+      "color": "#111111",
+      "depth": 5,
+      "font": "13px 800",
+      "href": "http://127.0.0.1:61634/contact/",
+      "tag": "a",
+      "text": "Buy me a coffee"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 60,
+        "y": 830
+      },
+      "color": "#111111",
+      "depth": 6,
+      "font": "13px 800",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 223,
+        "x": 12,
+        "y": 866
+      },
+      "class": "mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-0.5 pt-1 text-[12px] font-semibold text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 5,
+      "display": "flex",
+      "flex": "row",
+      "font": "12px 600",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 46,
+        "x": 12,
+        "y": 870
+      },
+      "class": "hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:61634/contact/",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 43,
+        "x": 70,
+        "y": 870
+      },
+      "class": "hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:61634/privacy/",
+      "tag": "a",
+      "text": "Privacy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 48,
+        "x": 125,
+        "y": 870
+      },
+      "class": "hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:61634/settings/",
+      "tag": "a",
+      "text": "Settings"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 113,
+        "x": 272,
+        "y": 18
+      },
+      "class": "text-[13px] font-semibold text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 5,
+      "font": "13px 600",
+      "tag": "p",
+      "text": "Library · Favorites"
+    },
+    {
+      "background": "#aee3c6",
+      "box": {
+        "h": 32,
+        "w": 73,
+        "x": 1343,
+        "y": 12
+      },
+      "class": "inline-flex h-8 items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--mint)] px-3 text-[12.5p",
+      "color": "#111111",
+      "depth": 7,
+      "font": "12.5px 700",
+      "tag": "button",
+      "text": "Local"
+    },
+    {
+      "box": {
+        "h": 844,
+        "w": 1192,
+        "x": 248,
+        "y": 56
+      },
+      "class": "min-h-0 flex-1 overflow-y-auto overflow-x-hidden",
+      "color": "#2a2723",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "id": "main",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 172,
+        "w": 672,
+        "x": 291,
+        "y": 96
+      },
+      "class": "max-w-[672px] border-b border-[var(--edge)] pb-6",
+      "color": "#2a2723",
+      "depth": 6,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 76,
+        "w": 672,
+        "x": 291,
+        "y": 96
+      },
+      "class": "text-[52px] leading-[0.95] font-extrabold tracking-[-0.04em] md:text-[80px]",
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "80px 800",
+      "tag": "h1",
+      "text": "Your tools"
+    },
+    {
+      "box": {
+        "h": 55,
+        "w": 672,
+        "x": 291,
+        "y": 188
+      },
+      "class": "mt-4 text-[15px] leading-relaxed text-[var(--ink-2)] md:text-[17px]",
+      "color": "#4d4943",
+      "depth": 7,
+      "font": "17px 400",
+      "tag": "p",
+      "text": "Star any tool to pin it here and to the top of search. Favorites are stored in this browser."
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 340,
+        "y": 349
+      },
+      "color": "#111111",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 1026,
+        "x": 328,
+        "y": 397
+      },
+      "class": "mt-4 text-[22px] font-extrabold tracking-[-0.02em]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "22px 800",
+      "tag": "h2",
+      "text": "No favorites yet"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 512,
+        "x": 328,
+        "y": 438
+      },
+      "class": "mt-2 max-w-[512px] text-[14.5px] leading-relaxed text-[var(--ink-2)]",
+      "color": "#4d4943",
+      "depth": 8,
+      "font": "14.5px 400",
+      "tag": "p",
+      "text": "Open a tool and tap the ☆ next to its name. Some good places to start:"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 91,
+        "w": 334,
+        "x": 328,
+        "y": 486
+      },
+      "class": "card card-interactive flex items-start gap-3.5 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/tools/photo-editor/",
+      "tag": "a",
+      "text": "Photo Editor Crop, adjust, filter, annotate and layer photos"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 354,
+        "y": 514
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 250,
+        "x": 395,
+        "y": 526
+      },
+      "class": "mt-0.5 text-[12.5px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12.5px 400",
+      "tag": "p",
+      "text": "Crop, adjust, filter, annotate and layer photos"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 91,
+        "w": 334,
+        "x": 674,
+        "y": 486
+      },
+      "class": "card card-interactive flex items-start gap-3.5 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/tools/screenshot-studio/",
+      "tag": "a",
+      "text": "Screenshot Studio Frame screenshots with backgrounds, shadows and annotations"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 700,
+        "y": 514
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 250,
+        "x": 741,
+        "y": 526
+      },
+      "class": "mt-0.5 text-[12.5px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12.5px 400",
+      "tag": "p",
+      "text": "Frame screenshots with backgrounds, shadows and annotations"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 91,
+        "w": 334,
+        "x": 328,
+        "y": 589
+      },
+      "class": "card card-interactive flex items-start gap-3.5 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/tools/image-compress/",
+      "tag": "a",
+      "text": "Image Compressor Make images smaller with a live quality preview"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 354,
+        "y": 617
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 250,
+        "x": 395,
+        "y": 629
+      },
+      "class": "mt-0.5 text-[12.5px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12.5px 400",
+      "tag": "p",
+      "text": "Make images smaller with a live quality preview"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 91,
+        "w": 334,
+        "x": 674,
+        "y": 589
+      },
+      "class": "card card-interactive flex items-start gap-3.5 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/tools/pdf-editor/",
+      "tag": "a",
+      "text": "PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 700,
+        "y": 617
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 250,
+        "x": 741,
+        "y": 629
+      },
+      "class": "mt-0.5 text-[12.5px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12.5px 400",
+      "tag": "p",
+      "text": "Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 91,
+        "w": 334,
+        "x": 328,
+        "y": 693
+      },
+      "class": "card card-interactive flex items-start gap-3.5 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/tools/pdf-studio/",
+      "tag": "a",
+      "text": "PDF Studio Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 354,
+        "y": 721
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 250,
+        "x": 395,
+        "y": 733
+      },
+      "class": "mt-0.5 text-[12.5px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12.5px 400",
+      "tag": "p",
+      "text": "Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 91,
+        "w": 334,
+        "x": 674,
+        "y": 693
+      },
+      "class": "card card-interactive flex items-start gap-3.5 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/tools/pdf-compress/",
+      "tag": "a",
+      "text": "Compress PDF Reduce PDF file size locally"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 700,
+        "y": 721
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 163,
+        "x": 741,
+        "y": 733
+      },
+      "class": "mt-0.5 text-[12.5px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12.5px 400",
+      "tag": "p",
+      "text": "Reduce PDF file size locally"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 91,
+        "w": 334,
+        "x": 328,
+        "y": 796
+      },
+      "class": "card card-interactive flex items-start gap-3.5 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/tools/pdf-merge/",
+      "tag": "a",
+      "text": "Merge PDF Combine multiple PDFs in any order"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 354,
+        "y": 824
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 211,
+        "x": 395,
+        "y": 836
+      },
+      "class": "mt-0.5 text-[12.5px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12.5px 400",
+      "tag": "p",
+      "text": "Combine multiple PDFs in any order"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 91,
+        "w": 334,
+        "x": 674,
+        "y": 796
+      },
+      "class": "card card-interactive flex items-start gap-3.5 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:61634/tools/csv-studio/",
+      "tag": "a",
+      "text": "CSV Studio Explore, profile, clean, chart and export tabular data"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 700,
+        "y": 824
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 250,
+        "x": 741,
+        "y": 836
+      },
+      "class": "mt-0.5 text-[12.5px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12.5px 400",
+      "tag": "p",
+      "text": "Explore, profile, clean, chart and export tabular data"
+    }
+  ],
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "text": "Skip to content LOCALKIT Search everything Ctrl K Home Recent Favorites Tools Images 99 PDF 62 Data 38 Developer 134 Text 69 Design 45 Career 1 Files 17 Utilities 91 Business 32 Social 33 Security 36 Media 41 Buy me a coffee Contact Privacy Settings Library · Favorites Local Your tools Star any tool to pin it here and to the top of search. Favorites are stored in this browser. No favorites yet Open a tool and tap the ☆ next to its name. Some good places to start: Photo Editor Crop, adjust, filter, annotate and layer photos Screenshot Studio Frame screenshots with backgrounds, shadows and annotations Image Compressor Make images smaller with a live quality preview PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs PDF Studio Organize, annotate, sign and watermark, all in one workspace Compress PDF Reduce PDF file size locally Merge PDF Combine multiple PDFs in any order CSV Studio Explore, profile, clean, chart and export tabular data",
+  "title": "LocalKit: 540+ Free Online Tools, No Upload",
+  "unreadable_stylesheets": 0,
+  "url": "http://127.0.0.1:61634/favorites/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

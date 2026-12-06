@@ -1,0 +1,27 @@
+{
+  "states": [
+    {
+      "changed": [
+        "expanded",
+        "dialog appeared"
+      ],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "dialog",
+      "label": "Local",
+      "sha256": "471fc120b0b76e6221aa39bee537c2bdc76b1c25abfd80384c2919bba2d143fd"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-2.png",
+      "index": 1,
+      "kind": "dialog",
+      "label": "EN",
+      "sha256": "250b0bfaf4546ddec626451605d2d6c297df01d14a3c914de37eef991fedafef"
+    }
+  ],
+  "url": "http://127.0.0.1:61634/",
+  "width": 390
+}

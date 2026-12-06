@@ -1,0 +1,61 @@
+{
+  "id": "ev_e5774af2a1740295881cb7fc8b0204951e7a513ba6f5fac29e83a373f3e8184a",
+  "subject": {
+    "kind": "website",
+    "name": "https://jellykit.site/recent/"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "https://jellykit.site/recent/",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.108",
+    "facts": {
+      "elements": 381,
+      "forms": 0,
+      "height": 900,
+      "images": 0,
+      "lang": "en",
+      "links": 30,
+      "ready": "complete",
+      "title": "Recent | Jellykit",
+      "url": "https://jellykit.site/recent/",
+      "width": 1440
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "title": "Recent | Jellykit",
+    "url": "https://jellykit.site/recent/"
+  },
+  "summary": "Opened https://jellykit.site/recent/: \"Recent | Jellykit\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://jellykit.site/recent/"
+    }
+  ],
+  "links": []
+}

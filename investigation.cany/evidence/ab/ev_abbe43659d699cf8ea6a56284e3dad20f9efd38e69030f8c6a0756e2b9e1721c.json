@@ -1,0 +1,68 @@
+{
+  "id": "ev_abbe43659d699cf8ea6a56284e3dad20f9efd38e69030f8c6a0756e2b9e1721c",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:54842/"
+  },
+  "operation": "web_page_states_capture",
+  "params": {
+    "max_states": 8,
+    "width": 390
+  },
+  "result": {
+    "folder": "C:\\PROJETS\\JELLY\\checks\\round-2\\states-390",
+    "found": 2,
+    "states": [
+      {
+        "changed": [
+          "expanded",
+          "dialog appeared"
+        ],
+        "file": "state-1.png",
+        "index": 0,
+        "kind": "menu",
+        "label": "Local",
+        "sha256": "81bd47ff003b3c271150f96e26655f755620c131f6e66b85ad022a8a09ce4b1b"
+      },
+      {
+        "changed": [
+          "expanded",
+          "dialog appeared"
+        ],
+        "file": "state-2.png",
+        "index": 1,
+        "kind": "dialog",
+        "label": "Language: EN",
+        "sha256": "78a9f76888e5653ca7794d990ada2fa7eac8c41e9927fa6cb06cd90bf1b19c46"
+      }
+    ],
+    "url": "http://127.0.0.1:54842/"
+  },
+  "summary": "Opened 2 of 2 control(s) on http://127.0.0.1:54842/; 2 pictured in C:\\PROJETS\\JELLY\\checks\\round-2\\states-390.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "first_controls",
+      "message": "Only the first controls found are opened, one at a time; menus inside menus and hover-only menus are not."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:54842/"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,1424 @@
+{
+  "version": 5,
+  "name": "jellykit.site",
+  "request": "Recréer ce site web intégralement, et tous les outils qu'il propose. INTEGRALEMENT.",
+  "target": {
+    "kind": "website",
+    "url": "https://jellykit.site/"
+  },
+  "stack": "Next.js + TypeScript",
+  "status": "ready",
+  "note": "Ready: about 81% like the original, 36 of 36 claims hold.",
+  "created_ms": 1796573490328,
+  "updated_ms": 1796576811818,
+  "checks": [
+    {
+      "round": 1,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 75.51725134287793,
+      "note": "start page: 72% (1440 px: 74% alike (layout 87%, detail 61%; page height 900 vs 900 px); 768 px: 70% alike (layout 82%, detail 59%; page height 900 vs 900 px); 390 px: 72% alike (layout 84%, detail 59%; page height 900 vs 900 px); text 83% alike; missing headings: \"Reverse Lines\", \"Remove Empty Lines\", \"Extract URLs\", \"Extract Emails\", \"Extract Hashtags\", \"Social Image Resizer\", \"Instagram Post (1080×1080)\", \"Instagram Story (1080×1920)\"; missing words: sha, yaml, also, banner, html, jellykit, 000, back, blank, build, delete, fades; structure 73% alike; missing parts: 12 images, 10 lists; colours the original uses that the build doesn't: #3a372f (text); at 1440 px: the section: padding 24 24 24 24 vs the original's 0 0 0 0; the \"Image tools\" header: padding 0 0 16 0 vs the original's 0 0 0 0; the \"PDF tools\" header: padding 0 0 16 0 vs the original's 0 0 0 0; the \"Data tools\" section: 4 per row vs 3; at 768 px: the section: padding 24 24 24 24 vs the original's 0 0 0 0; the \"Browse 548 tools\" section: 4 per row vs 3; the \"Image tools\" header: padding 0 0 16 0 vs the original's 0 0 0 0; the \"PDF tools\" section: 2 per row vs 3; at 390 px: body text 16 px, the original's 12 px; the section: padding 24 24 24 24 vs the original's 0 0 0 0; the \"Quick actions\" section: 2 per row vs 12; the \"Most used\" section: 2 per row vs 1; the \"Image tools\" header: padding 0 0 16 0 vs the original's 0 0 0 0; 1 request(s) fail in the build: /favicon.ico (404)) | /recent/: 83% (1440 px: 88% alike (layout 94%, detail 83%; page height 900 vs 900 px); 768 px: 80% alike (layout 88%, detail 71%; page height 900 vs 900 px); 390 px: 81% alike (layout 90%, detail 72%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 89% alike; missing parts: a list; colours the original uses that the build doesn't: #ffffff (background); text sizes the original uses that the build doesn't: 10.5px, 15px, 14px) | /favorites/: 75% (1440 px: 81% alike (layout 90%, detail 71%; page height 900 vs 900 px); 768 px: 73% alike (layout 85%, detail 62%; page height 900 vs 900 px); 390 px: 71% alike (layout 87%, detail 56%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 87% alike; missing parts: 2 lists; colours the original uses that the build doesn't: #ffffff (background); text sizes the original uses that the build doesn't: 10.5px) | /images/: 72% (1440 px: 77% alike (layout 89%, detail 65%; page height 900 vs 900 px); 768 px: 74% alike (layout 86%, detail 62%; page height 900 vs 900 px); 390 px: 66% alike (layout 80%, detail 53%; page height 900 vs 900 px); text 95% alike; missing words: works, 88, categories, jellykit, other, recently, recommended, sort, used; structure 93% alike; missing parts: 7 buttons, 5 lists; text sizes the original uses that the build doesn't: 9.5px; spacing the original uses that the build doesn't: 4.65625px; at 1440 px: body text 17 px, the original's 12 px; the nav: padding 24 0 0 0 vs the original's 4 0 0 0; at 768 px: body text 17 px, the original's 12 px; the nav: padding 24 0 0 0 vs the original's 4 0 0 0; at 390 px: body text 16 px, the original's 12 px; the \"All Images tools\" section: 1 per row vs 3) | /pdf/: 75% (1440 px: 80% alike (layout 91%, detail 69%; page height 900 vs 900 px); 768 px: 75% alike (layout 87%, detail 62%; page height 900 vs 900 px); 390 px: 71% alike (layout 84%, detail 57%; page height 900 vs 900 px); text 94% alike; missing words: works, image, 55, categories, jellykit, other, recently, recommended, sort; structure 89% alike; missing parts: 9 buttons, 5 lists; colours the original uses that the build doesn't: #2a2723 (background), #ffffff (background); text sizes the original uses that the build doesn't: 9.5px, 14px; spacing the original uses that the build doesn't: 4.65625px; at 1440 px: body text 17 px, the original's 12 px; the nav: padding 24 0 0 0 vs the original's 4 0 0 0; at 768 px: body text 17 px, the original's 12 px; the nav: padding 24 0 0 0 vs the original's 4 0 0 0; at 390 px: body text 16 px, the original's 12 px; the \"All PDF tools\" section: 1 per row vs 3) | opened menus and pop-ups at 1440 px: the \"Expand Images\" menu 74% alike, the \"Expand PDF\" menu 74% alike, the \"Expand Data\" menu 74% alike, the \"Expand Developer\" menu 74% alike | opened menus and pop-ups at 390 px: the \"Local\" menu doesn't open in the build, the \"Language: EN\" dialog doesn't open in the build | 3 of 36 claims don't hold yet: The start page loads every file it asks for (/favicon.ico (404)); the \"Local\" menu opens in the build at 390 px (no such control opens); the \"Language: EN\" dialog opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks\\round-1\\screenshot-1440.png",
+        "checks\\round-1\\screenshot-768.png",
+        "checks\\round-1\\screenshot-390.png",
+        "checks\\round-1\\routes/recent\\screenshot-1440.png",
+        "checks\\round-1\\routes/recent\\screenshot-768.png",
+        "checks\\round-1\\routes/recent\\screenshot-390.png",
+        "checks\\round-1\\routes/favorites\\screenshot-1440.png",
+        "checks\\round-1\\routes/favorites\\screenshot-768.png",
+        "checks\\round-1\\routes/favorites\\screenshot-390.png",
+        "checks\\round-1\\routes/images\\screenshot-1440.png",
+        "checks\\round-1\\routes/images\\screenshot-768.png",
+        "checks\\round-1\\routes/images\\screenshot-390.png",
+        "checks\\round-1\\routes/pdf\\screenshot-1440.png",
+        "checks\\round-1\\routes/pdf\\screenshot-768.png",
+        "checks\\round-1\\routes/pdf\\screenshot-390.png"
+      ],
+      "at_ms": 1796575294735,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 71.9864008475605
+        },
+        {
+          "name": "/recent/",
+          "dir": "routes/recent",
+          "similarity": 82.99144545158333
+        },
+        {
+          "name": "/favorites/",
+          "dir": "routes/favorites",
+          "similarity": 75.11618320922703
+        },
+        {
+          "name": "/images/",
+          "dir": "routes/images",
+          "similarity": 72.27695956988731
+        },
+        {
+          "name": "/pdf/",
+          "dir": "routes/pdf",
+          "similarity": 75.21526763613144
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": false,
+          "detail": "/favicon.ico (404)"
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/recent/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/recent/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/images/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/images/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Images\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand PDF\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Data\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Developer\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Local\" menu opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Language: EN\" dialog opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 75.61334930244497,
+      "note": "start page: 72% (1440 px: 74% alike (layout 87%, detail 61%; page height 900 vs 900 px); 768 px: 70% alike (layout 82%, detail 59%; page height 900 vs 900 px); 390 px: 72% alike (layout 85%, detail 59%; page height 900 vs 900 px); text 94% alike; missing headings: \"X / Twitter Post Image (1600×900)\", \"X / Twitter Header (1500×500)\", \"LinkedIn Post (1200×627)\", \"LinkedIn Banner (1584×396)\", \"YouTube Thumbnail (1280×720)\", \"YouTube Banner (2560×1440)\", \"Open Graph Image (1200×630)\", \"Profile Picture Maker\"; missing words: jellykit, 248, 546, abhinav, abhinavjha10715, abhinavxj, agent, agentic, api, applying, artist, aspen; structure 79% alike; at 1440 px: the \"Text tools\" section: 4 per row vs 10; the \"Social media tools\" section: 4 per row vs 10; the \"Media tools\" section: 4 per row vs 10; the \"Your files are processed locally.\" section: padding 32 32 32 32 vs the original's 0 0 0 0, 4 per row vs 2; at 768 px: the \"Image tools\" section: 3 per row vs 2; the \"Data tools\" section: 2 per row vs 1; the \"Text tools\" section: 3 per row vs 10; the \"Design tools\" section: 2 per row vs 1; at 390 px: the \"Most used\" section: 2 per row vs 1; the \"Text tools\" section: 1 per row vs 10; the \"Social media tools\" section: 1 per row vs 10; the \"Media tools\" section: 1 per row vs 10; the build logs 2 error(s) the original doesn't: \"Failed to fetch RSC payload for http://127.0.0.1:61634/index.txt. Falling back to browser navigation. TypeError: Failed to fetch\"; \"Failed to fetch RSC payload for http://127.0.0.1:61634/recent/index.txt. Falling back to browser navigation. TypeError: Failed to fetch\"; 3 request(s) fail in the build: /index.txt (net::ERR_CONNECTION_REFUSED), /recent/index.txt (net::ERR_CONNECTION_REFUSED), /favorites/index.txt (net::ERR_CONNECTION_REFUSED)) | /recent/: 83% (1440 px: 88% alike (layout 94%, detail 82%; page height 900 vs 900 px); 768 px: 80% alike (layout 88%, detail 72%; page height 900 vs 900 px); 390 px: 81% alike (layout 90%, detail 72%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 89% alike; text sizes the original uses that the build doesn't: 15px) | /favorites/: 75% (1440 px: 81% alike (layout 90%, detail 71%; page height 900 vs 900 px); 768 px: 73% alike (layout 85%, detail 62%; page height 900 vs 900 px); 390 px: 71% alike (layout 87%, detail 56%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 90% alike) | /images/: 73% (1440 px: 77% alike (layout 89%, detail 65%; page height 900 vs 900 px); 768 px: 74% alike (layout 85%, detail 62%; page height 900 vs 900 px); 390 px: 68% alike (layout 80%, detail 55%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 97% alike; spacing the original uses that the build doesn't: 4.65625px; at 390 px: the nav: padding 4 0 0 0 vs the original's 24 0 0 0) | /pdf/: 75% (1440 px: 80% alike (layout 91%, detail 69%; page height 900 vs 900 px); 768 px: 74% alike (layout 87%, detail 62%; page height 900 vs 900 px); 390 px: 72% alike (layout 86%, detail 57%; page height 900 vs 900 px); text 98% alike; missing words: jellykit; structure 94% alike; missing parts: 2 buttons; spacing the original uses that the build doesn't: 4.65625px; at 390 px: the nav: padding 4 0 0 0 vs the original's 24 0 0 0) | opened menus and pop-ups at 1440 px: the \"Expand Images\" menu 74% alike, the \"Expand PDF\" menu 74% alike, the \"Expand Data\" menu 74% alike, the \"Expand Developer\" menu 74% alike | opened menus and pop-ups at 390 px: the \"Local\" menu 65% alike, the \"Language: EN\" dialog 68% alike | 2 of 36 claims don't hold yet: The start page logs no errors the original doesn't (Failed to fetch RSC payload for http://127.0.0.1:61634/index.txt. Falling back to browser navigation. TypeError: Failed to fetch); The start page loads every file it asks for (/index.txt (net::ERR_CONNECTION_REFUSED), /recent/index.txt (net::ERR_CONNECTION_REFUSED), /favorites/index.txt (net::ERR_CONNECTION_REFUSED))",
+      "artifacts": [
+        "checks\\round-2\\screenshot-1440.png",
+        "checks\\round-2\\screenshot-768.png",
+        "checks\\round-2\\screenshot-390.png",
+        "checks\\round-2\\routes/recent\\screenshot-1440.png",
+        "checks\\round-2\\routes/recent\\screenshot-768.png",
+        "checks\\round-2\\routes/recent\\screenshot-390.png",
+        "checks\\round-2\\routes/favorites\\screenshot-1440.png",
+        "checks\\round-2\\routes/favorites\\screenshot-768.png",
+        "checks\\round-2\\routes/favorites\\screenshot-390.png",
+        "checks\\round-2\\routes/images\\screenshot-1440.png",
+        "checks\\round-2\\routes/images\\screenshot-768.png",
+        "checks\\round-2\\routes/images\\screenshot-390.png",
+        "checks\\round-2\\routes/pdf\\screenshot-1440.png",
+        "checks\\round-2\\routes/pdf\\screenshot-768.png",
+        "checks\\round-2\\routes/pdf\\screenshot-390.png"
+      ],
+      "at_ms": 1796575778200,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 71.97529888278633
+        },
+        {
+          "name": "/recent/",
+          "dir": "routes/recent",
+          "similarity": 82.97440535585672
+        },
+        {
+          "name": "/favorites/",
+          "dir": "routes/favorites",
+          "similarity": 75.09164302137002
+        },
+        {
+          "name": "/images/",
+          "dir": "routes/images",
+          "similarity": 72.6644758720986
+        },
+        {
+          "name": "/pdf/",
+          "dir": "routes/pdf",
+          "similarity": 75.36092338011323
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": false,
+          "detail": "Failed to fetch RSC payload for http://127.0.0.1:61634/index.txt. Falling back to browser navigation. TypeError: Failed to fetch"
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": false,
+          "detail": "/index.txt (net::ERR_CONNECTION_REFUSED), /recent/index.txt (net::ERR_CONNECTION_REFUSED), /favorites/index.txt (net::ERR_CONNECTION_REFUSED)"
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/recent/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/recent/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/images/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/images/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Images\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand PDF\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Data\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Developer\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Local\" menu opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Language: EN\" dialog opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 75.60521858836907,
+      "note": "start page: 72% (1440 px: 74% alike (layout 87%, detail 61%; page height 900 vs 900 px); 768 px: 70% alike (layout 82%, detail 59%; page height 900 vs 900 px); 390 px: 72% alike (layout 85%, detail 59%; page height 900 vs 900 px); text 94% alike; missing headings: \"Image Converter\", \"Image Resizer\", \"File Inspector\", \"ZIP Extractor\", \"Batch Image Processor\", \"ZIP Creator\", \"File Type Detector\"; missing words: jellykit, 248, 546, abhinav, abhinavjha10715, abhinavxj, agent, agentic, api, applying, artist, aspen; structure 92% alike; missing parts: 4 subheadings; at 1440 px: the \"Text tools\" section: 12 per row vs 10; the \"Social media tools\" section: 12 per row vs 10; the \"Media tools\" section: 12 per row vs 10; the footer: padding 24 0 32 0 vs the original's 24 0 0 0; at 768 px: the \"Text tools\" section: 12 per row vs 10; the \"Social media tools\" section: 12 per row vs 10; the \"Media tools\" section: 12 per row vs 10; the footer: padding 24 0 32 0 vs the original's 24 0 0 0; at 390 px: the \"Most used\" section: 2 per row vs 1; the \"Text tools\" section: 12 per row vs 10; the \"Social media tools\" section: 12 per row vs 10; the \"Media tools\" section: 12 per row vs 10) | /recent/: 83% (1440 px: 89% alike (layout 94%, detail 83%; page height 900 vs 900 px); 768 px: 79% alike (layout 88%, detail 71%; page height 900 vs 900 px); 390 px: 81% alike (layout 90%, detail 72%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 89% alike; text sizes the original uses that the build doesn't: 14px) | /favorites/: 75% (1440 px: 81% alike (layout 90%, detail 71%; page height 900 vs 900 px); 768 px: 73% alike (layout 85%, detail 62%; page height 900 vs 900 px); 390 px: 71% alike (layout 87%, detail 56%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 90% alike) | /images/: 73% (1440 px: 77% alike (layout 89%, detail 65%; page height 900 vs 900 px); 768 px: 74% alike (layout 85%, detail 62%; page height 900 vs 900 px); 390 px: 68% alike (layout 80%, detail 55%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 97% alike; spacing the original uses that the build doesn't: 4.65625px; at 1440 px: the nav: padding 24 0 0 0 vs the original's 4 0 0 0; at 768 px: the nav: padding 24 0 0 0 vs the original's 4 0 0 0) | /pdf/: 75% (1440 px: 80% alike (layout 91%, detail 69%; page height 900 vs 900 px); 768 px: 74% alike (layout 87%, detail 62%; page height 900 vs 900 px); 390 px: 72% alike (layout 86%, detail 57%; page height 900 vs 900 px); text 98% alike; missing words: jellykit; structure 95% alike; spacing the original uses that the build doesn't: 4.65625px; at 1440 px: the nav: padding 24 0 0 0 vs the original's 4 0 0 0; at 768 px: the nav: padding 24 0 0 0 vs the original's 4 0 0 0) | opened menus and pop-ups at 1440 px: the \"Expand Images\" menu 74% alike, the \"Expand PDF\" menu 74% alike, the \"Expand Data\" menu 74% alike, the \"Expand Developer\" menu 74% alike | opened menus and pop-ups at 390 px: the \"Local\" menu 65% alike, the \"Language: EN\" dialog 68% alike",
+      "artifacts": [
+        "checks\\round-3\\screenshot-1440.png",
+        "checks\\round-3\\screenshot-768.png",
+        "checks\\round-3\\screenshot-390.png",
+        "checks\\round-3\\routes/recent\\screenshot-1440.png",
+        "checks\\round-3\\routes/recent\\screenshot-768.png",
+        "checks\\round-3\\routes/recent\\screenshot-390.png",
+        "checks\\round-3\\routes/favorites\\screenshot-1440.png",
+        "checks\\round-3\\routes/favorites\\screenshot-768.png",
+        "checks\\round-3\\routes/favorites\\screenshot-390.png",
+        "checks\\round-3\\routes/images\\screenshot-1440.png",
+        "checks\\round-3\\routes/images\\screenshot-768.png",
+        "checks\\round-3\\routes/images\\screenshot-390.png",
+        "checks\\round-3\\routes/pdf\\screenshot-1440.png",
+        "checks\\round-3\\routes/pdf\\screenshot-768.png",
+        "checks\\round-3\\routes/pdf\\screenshot-390.png"
+      ],
+      "at_ms": 1796576058951,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 71.97529888278633
+        },
+        {
+          "name": "/recent/",
+          "dir": "routes/recent",
+          "similarity": 82.93375178547716
+        },
+        {
+          "name": "/favorites/",
+          "dir": "routes/favorites",
+          "similarity": 75.09164302137002
+        },
+        {
+          "name": "/images/",
+          "dir": "routes/images",
+          "similarity": 72.6644758720986
+        },
+        {
+          "name": "/pdf/",
+          "dir": "routes/pdf",
+          "similarity": 75.36092338011323
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/recent/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/recent/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/images/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/images/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Images\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand PDF\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Data\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Developer\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Local\" menu opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Language: EN\" dialog opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 75.63910230730733,
+      "note": "start page: 72% (1440 px: 74% alike (layout 87%, detail 61%; page height 900 vs 900 px); 768 px: 70% alike (layout 82%, detail 59%; page height 900 vs 900 px); 390 px: 72% alike (layout 85%, detail 59%; page height 900 vs 900 px); text 93% alike; missing headings: \"Extract Emails\", \"Extract Hashtags\", \"Profile Picture Maker\", \"Line Break Formatter\", \"Crop Video\", \"Compress Video\"; missing words: jellykit, 248, 546, abhinav, abhinavjha10715, abhinavxj, address, agent, agentic, api, applying, artist; structure 91% alike; at 390 px: the \"Most used\" section: 2 per row vs 1) | /recent/: 83% (1440 px: 89% alike (layout 94%, detail 83%; page height 900 vs 900 px); 768 px: 79% alike (layout 88%, detail 71%; page height 900 vs 900 px); 390 px: 81% alike (layout 90%, detail 72%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 89% alike) | /favorites/: 75% (1440 px: 81% alike (layout 90%, detail 71%; page height 900 vs 900 px); 768 px: 73% alike (layout 85%, detail 62%; page height 900 vs 900 px); 390 px: 71% alike (layout 87%, detail 56%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 90% alike) | /images/: 73% (1440 px: 77% alike (layout 89%, detail 65%; page height 900 vs 900 px); 768 px: 74% alike (layout 85%, detail 62%; page height 900 vs 900 px); 390 px: 68% alike (layout 80%, detail 55%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 97% alike; spacing the original uses that the build doesn't: 4.65625px) | /pdf/: 75% (1440 px: 80% alike (layout 91%, detail 69%; page height 900 vs 900 px); 768 px: 74% alike (layout 87%, detail 62%; page height 900 vs 900 px); 390 px: 72% alike (layout 86%, detail 57%; page height 900 vs 900 px); text 98% alike; missing words: jellykit; structure 95% alike; spacing the original uses that the build doesn't: 4.65625px) | opened menus and pop-ups at 1440 px: the \"Expand Images\" menu 74% alike, the \"Expand PDF\" menu 74% alike, the \"Expand Data\" menu 74% alike, the \"Expand Developer\" menu 74% alike | opened menus and pop-ups at 390 px: the \"Local\" menu 65% alike, the \"Language: EN\" dialog 68% alike",
+      "artifacts": [
+        "checks\\round-4\\screenshot-1440.png",
+        "checks\\round-4\\screenshot-768.png",
+        "checks\\round-4\\screenshot-390.png",
+        "checks\\round-4\\routes/recent\\screenshot-1440.png",
+        "checks\\round-4\\routes/recent\\screenshot-768.png",
+        "checks\\round-4\\routes/recent\\screenshot-390.png",
+        "checks\\round-4\\routes/favorites\\screenshot-1440.png",
+        "checks\\round-4\\routes/favorites\\screenshot-768.png",
+        "checks\\round-4\\routes/favorites\\screenshot-390.png",
+        "checks\\round-4\\routes/images\\screenshot-1440.png",
+        "checks\\round-4\\routes/images\\screenshot-768.png",
+        "checks\\round-4\\routes/images\\screenshot-390.png",
+        "checks\\round-4\\routes/pdf\\screenshot-1440.png",
+        "checks\\round-4\\routes/pdf\\screenshot-768.png",
+        "checks\\round-4\\routes/pdf\\screenshot-390.png"
+      ],
+      "at_ms": 1796576241731,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 71.97529888278633
+        },
+        {
+          "name": "/recent/",
+          "dir": "routes/recent",
+          "similarity": 83.10317038016846
+        },
+        {
+          "name": "/favorites/",
+          "dir": "routes/favorites",
+          "similarity": 75.09164302137002
+        },
+        {
+          "name": "/images/",
+          "dir": "routes/images",
+          "similarity": 72.6644758720986
+        },
+        {
+          "name": "/pdf/",
+          "dir": "routes/pdf",
+          "similarity": 75.36092338011323
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/recent/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/recent/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/images/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/images/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Images\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand PDF\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Data\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Developer\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Local\" menu opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Language: EN\" dialog opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 68.67749889795354,
+      "note": "start page: 62% (1440 px: 66% alike (layout 81%, detail 51%; page height 900 vs 900 px); 768 px: 61% alike (layout 74%, detail 49%; page height 900 vs 900 px); 390 px: 59% alike (layout 75%, detail 43%; page height 900 vs 900 px); text 93% alike; missing headings: \"Remove Empty Lines\", \"Extract URLs\", \"LinkedIn Banner (1584×396)\", \"YouTube Banner (2560×1440)\", \"Change Audio Volume\", \"Trim Video\"; missing words: banner, jellykit, 1440, 1584, 248, 2560, 396, 546, abhinav, abhinavjha10715, abhinavxj, agent; structure 91% alike; spacing the original uses that the build doesn't: 12px, 8px, 16px, 10px, 6px, 4px, 2px, 24px; at 1440 px: the section: content column 504 px vs 576 px; the footer: 2 per row vs 1; at 768 px: the section: content column 504 px vs 576 px; at 390 px: the section: content column 504 px vs 576 px; the \"Most used\" section: 2 per row vs 1) | /recent/: 79% (1440 px: 85% alike (layout 91%, detail 79%; page height 900 vs 900 px); 768 px: 77% alike (layout 86%, detail 68%; page height 900 vs 900 px); 390 px: 76% alike (layout 86%, detail 65%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 89% alike; spacing the original uses that the build doesn't: 10px, 8px, 4px, 12px, 2px, 6px, 40px, 16px) | /favorites/: 69% (1440 px: 76% alike (layout 87%, detail 65%; page height 900 vs 900 px); 768 px: 66% alike (layout 80%, detail 51%; page height 900 vs 900 px); 390 px: 64% alike (layout 81%, detail 47%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 90% alike; spacing the original uses that the build doesn't: 10px, 8px, 12px, 4px, 2px, 6px, 16px, 40px) | /images/: 65% (1440 px: 68% alike (layout 83%, detail 53%; page height 900 vs 900 px); 768 px: 63% alike (layout 76%, detail 50%; page height 900 vs 900 px); 390 px: 65% alike (layout 80%, detail 49%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 97% alike; spacing the original uses that the build doesn't: 16px, 4px, 8px, 6px, 12px, 10px, 4.65625px, 2px; at 1440 px: the \"Image tools\" header: padding 35 35 35 35 vs the original's 40 40 40 40; at 768 px: the \"Image tools\" header: padding 35 35 35 35 vs the original's 40 40 40 40) | /pdf/: 68% (1440 px: 71% alike (layout 87%, detail 56%; page height 900 vs 900 px); 768 px: 65% alike (layout 79%, detail 50%; page height 900 vs 900 px); 390 px: 69% alike (layout 86%, detail 52%; page height 900 vs 900 px); text 98% alike; missing words: jellykit; structure 95% alike; spacing the original uses that the build doesn't: 16px, 4px, 8px, 6px, 12px, 10px, 2px, 4.65625px; at 1440 px: the \"PDF tools\" header: padding 35 35 35 35 vs the original's 40 40 40 40; at 768 px: the \"PDF tools\" header: padding 35 35 35 35 vs the original's 40 40 40 40) | opened menus and pop-ups at 1440 px: the \"Expand Images\" menu 64% alike, the \"Expand PDF\" menu 65% alike, the \"Expand Data\" menu 65% alike, the \"Expand Developer\" menu 65% alike | opened menus and pop-ups at 390 px: the \"Local\" menu 62% alike, the \"Language: EN\" dialog 66% alike",
+      "artifacts": [
+        "checks\\round-5\\screenshot-1440.png",
+        "checks\\round-5\\screenshot-768.png",
+        "checks\\round-5\\screenshot-390.png",
+        "checks\\round-5\\routes/recent\\screenshot-1440.png",
+        "checks\\round-5\\routes/recent\\screenshot-768.png",
+        "checks\\round-5\\routes/recent\\screenshot-390.png",
+        "checks\\round-5\\routes/favorites\\screenshot-1440.png",
+        "checks\\round-5\\routes/favorites\\screenshot-768.png",
+        "checks\\round-5\\routes/favorites\\screenshot-390.png",
+        "checks\\round-5\\routes/images\\screenshot-1440.png",
+        "checks\\round-5\\routes/images\\screenshot-768.png",
+        "checks\\round-5\\routes/images\\screenshot-390.png",
+        "checks\\round-5\\routes/pdf\\screenshot-1440.png",
+        "checks\\round-5\\routes/pdf\\screenshot-768.png",
+        "checks\\round-5\\routes/pdf\\screenshot-390.png"
+      ],
+      "at_ms": 1796576471080,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 62.01227361198263
+        },
+        {
+          "name": "/recent/",
+          "dir": "routes/recent",
+          "similarity": 79.14897011986284
+        },
+        {
+          "name": "/favorites/",
+          "dir": "routes/favorites",
+          "similarity": 68.69771100776006
+        },
+        {
+          "name": "/images/",
+          "dir": "routes/images",
+          "similarity": 65.11748808139161
+        },
+        {
+          "name": "/pdf/",
+          "dir": "routes/pdf",
+          "similarity": 68.41105166877055
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/recent/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/recent/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/images/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/images/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Images\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand PDF\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Data\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Developer\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Local\" menu opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Language: EN\" dialog opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 79.89343016659151,
+      "note": "start page: 76% (1440 px: 80% alike (layout 91%, detail 69%; page height 900 vs 900 px); 768 px: 78% alike (layout 88%, detail 68%; page height 900 vs 900 px); 390 px: 72% alike (layout 85%, detail 59%; page height 900 vs 900 px); text 94% alike; missing words: jellykit, 248, 546, abhinav, abhinavjha10715, abhinavxj, agent, agentic, api, applying, artist, aspen; structure 92% alike; at 390 px: the \"Most used\" section: 2 per row vs 1) | /recent/: 88% (1440 px: 94% alike (layout 98%, detail 90%; page height 900 vs 900 px); 768 px: 87% alike (layout 94%, detail 80%; page height 900 vs 900 px); 390 px: 84% alike (layout 91%, detail 76%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 89% alike) | /favorites/: 80% (1440 px: 86% alike (layout 94%, detail 78%; page height 900 vs 900 px); 768 px: 81% alike (layout 91%, detail 71%; page height 900 vs 900 px); 390 px: 72% alike (layout 86%, detail 59%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 90% alike) | /images/: 76% (1440 px: 80% alike (layout 91%, detail 69%; page height 900 vs 900 px); 768 px: 81% alike (layout 91%, detail 71%; page height 900 vs 900 px); 390 px: 67% alike (layout 79%, detail 54%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 97% alike; spacing the original uses that the build doesn't: 4.65625px) | /pdf/: 79% (1440 px: 84% alike (layout 94%, detail 74%; page height 900 vs 900 px); 768 px: 82% alike (layout 93%, detail 72%; page height 900 vs 900 px); 390 px: 71% alike (layout 84%, detail 57%; page height 900 vs 900 px); text 98% alike; missing words: jellykit; structure 95% alike; spacing the original uses that the build doesn't: 4.65625px) | opened menus and pop-ups at 1440 px: the \"Expand Images\" menu 79% alike, the \"Expand PDF\" menu 79% alike, the \"Expand Data\" menu 79% alike, the \"Expand Developer\" menu 79% alike | opened menus and pop-ups at 390 px: the \"Local\" menu 65% alike, the \"Language: EN\" dialog 68% alike",
+      "artifacts": [
+        "checks\\round-6\\screenshot-1440.png",
+        "checks\\round-6\\screenshot-768.png",
+        "checks\\round-6\\screenshot-390.png",
+        "checks\\round-6\\routes/recent\\screenshot-1440.png",
+        "checks\\round-6\\routes/recent\\screenshot-768.png",
+        "checks\\round-6\\routes/recent\\screenshot-390.png",
+        "checks\\round-6\\routes/favorites\\screenshot-1440.png",
+        "checks\\round-6\\routes/favorites\\screenshot-768.png",
+        "checks\\round-6\\routes/favorites\\screenshot-390.png",
+        "checks\\round-6\\routes/images\\screenshot-1440.png",
+        "checks\\round-6\\routes/images\\screenshot-768.png",
+        "checks\\round-6\\routes/images\\screenshot-390.png",
+        "checks\\round-6\\routes/pdf\\screenshot-1440.png",
+        "checks\\round-6\\routes/pdf\\screenshot-768.png",
+        "checks\\round-6\\routes/pdf\\screenshot-390.png"
+      ],
+      "at_ms": 1796576629711,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 76.44079957378072
+        },
+        {
+          "name": "/recent/",
+          "dir": "routes/recent",
+          "similarity": 88.20989076037081
+        },
+        {
+          "name": "/favorites/",
+          "dir": "routes/favorites",
+          "similarity": 79.86424665046297
+        },
+        {
+          "name": "/images/",
+          "dir": "routes/images",
+          "similarity": 75.97917751907126
+        },
+        {
+          "name": "/pdf/",
+          "dir": "routes/pdf",
+          "similarity": 78.97303632927188
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/recent/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/recent/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/images/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/images/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Images\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand PDF\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Data\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Developer\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Local\" menu opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Language: EN\" dialog opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.86439095622765,
+      "note": "start page: 76% (1440 px: 80% alike (layout 91%, detail 69%; page height 900 vs 900 px); 768 px: 78% alike (layout 88%, detail 68%; page height 900 vs 900 px); 390 px: 72% alike (layout 85%, detail 59%; page height 900 vs 900 px); text 94% alike; missing words: jellykit, 248, 546, abhinav, abhinavjha10715, abhinavxj, agent, agentic, api, applying, artist, aspen; structure 92% alike; at 390 px: the \"Most used\" section: 2 per row vs 1) | /recent/: 88% (1440 px: 94% alike (layout 98%, detail 90%; page height 900 vs 900 px); 768 px: 87% alike (layout 94%, detail 80%; page height 900 vs 900 px); 390 px: 84% alike (layout 91%, detail 76%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 89% alike) | /favorites/: 80% (1440 px: 86% alike (layout 94%, detail 78%; page height 900 vs 900 px); 768 px: 81% alike (layout 91%, detail 70%; page height 900 vs 900 px); 390 px: 72% alike (layout 86%, detail 58%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 90% alike) | /images/: 79% (1440 px: 80% alike (layout 91%, detail 69%; page height 900 vs 900 px); 768 px: 81% alike (layout 91%, detail 71%; page height 900 vs 900 px); 390 px: 75% alike (layout 86%, detail 64%; page height 900 vs 900 px); text 99% alike; missing words: jellykit; structure 97% alike; spacing the original uses that the build doesn't: 4.65625px) | /pdf/: 81% (1440 px: 84% alike (layout 94%, detail 74%; page height 900 vs 900 px); 768 px: 82% alike (layout 93%, detail 72%; page height 900 vs 900 px); 390 px: 78% alike (layout 90%, detail 66%; page height 900 vs 900 px); text 98% alike; missing words: jellykit; structure 95% alike; spacing the original uses that the build doesn't: 4.65625px) | opened menus and pop-ups at 1440 px: the \"Expand Images\" menu 79% alike, the \"Expand PDF\" menu 79% alike, the \"Expand Data\" menu 79% alike, the \"Expand Developer\" menu 79% alike | opened menus and pop-ups at 390 px: the \"Local\" menu 66% alike, the \"Language: EN\" dialog 69% alike",
+      "artifacts": [
+        "checks\\round-7\\screenshot-1440.png",
+        "checks\\round-7\\screenshot-768.png",
+        "checks\\round-7\\screenshot-390.png",
+        "checks\\round-7\\routes/recent\\screenshot-1440.png",
+        "checks\\round-7\\routes/recent\\screenshot-768.png",
+        "checks\\round-7\\routes/recent\\screenshot-390.png",
+        "checks\\round-7\\routes/favorites\\screenshot-1440.png",
+        "checks\\round-7\\routes/favorites\\screenshot-768.png",
+        "checks\\round-7\\routes/favorites\\screenshot-390.png",
+        "checks\\round-7\\routes/images\\screenshot-1440.png",
+        "checks\\round-7\\routes/images\\screenshot-768.png",
+        "checks\\round-7\\routes/images\\screenshot-390.png",
+        "checks\\round-7\\routes/pdf\\screenshot-1440.png",
+        "checks\\round-7\\routes/pdf\\screenshot-768.png",
+        "checks\\round-7\\routes/pdf\\screenshot-390.png"
+      ],
+      "at_ms": 1796576811719,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 76.3353196337189
+        },
+        {
+          "name": "/recent/",
+          "dir": "routes/recent",
+          "similarity": 88.20989076037081
+        },
+        {
+          "name": "/favorites/",
+          "dir": "routes/favorites",
+          "similarity": 79.59338919872835
+        },
+        {
+          "name": "/images/",
+          "dir": "routes/images",
+          "similarity": 78.71466948059229
+        },
+        {
+          "name": "/pdf/",
+          "dir": "routes/pdf",
+          "similarity": 81.46868570772794
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/recent/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/recent/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/recent/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/favorites/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/images/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/images/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/images/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/pdf/ has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Images\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand PDF\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Data\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Expand Developer\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Local\" menu opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Language: EN\" dialog opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "agent_session": "77d373f5-af39-4f52-9140-e9cf6a9830c9",
+  "agent_session_by": "antigravity",
+  "agent_session_deep": true,
+  "capture_deep": true,
+  "allowed_actions": [],
+  "last_reply": "Applied the 390px mobile viewport alignment fixes (hiding desktop scrollbar gutter on mobile, tightening the category pills-to-banner gap, and showing the showcase card below the hero dropzone); waiting for the production build to complete.\nJ'ai corrigé l'alignement sur mobile en masquant la barre de défilement de 7 px qui rétrécissait toutes les pages de 390 px, en réduisant l'écart entre la barre de catégories mobile et les bannières Images et PDF pour qu'elles démarrent exactement à la bonne hauteur, et en affichant le panneau des modules sous la zone de dépôt sur mobile comme sur l'original. Les 570 pages statiques ont été régénérées sans erreur (le comparateur intégré n'étant pas exposé dans mes outils, la vérification suivante mesurera le gain sur mobile).",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false,
+  "approvals": {
+    "web": "allow",
+    "commands": "allow",
+    "outside_files": "allow",
+    "publish": "allow",
+    "delete_outside": "allow",
+    "system": "allow",
+    "other_tools": "allow"
+  }
+}

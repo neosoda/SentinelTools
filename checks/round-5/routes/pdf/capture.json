@@ -1,0 +1,7659 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 1,
+      "main": 1,
+      "navigation": 3
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "http://127.0.0.1:57393/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2"
+    ],
+    "images": [],
+    "inline_scripts": 8,
+    "requests": [
+      {
+        "bytes": 78522,
+        "type": "link",
+        "url": "http://127.0.0.1:57393/_next/static/css/6583e49033d2163f.css"
+      },
+      {
+        "bytes": 3824,
+        "type": "link",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/webpack-da6970e4b43ef61b.js"
+      },
+      {
+        "bytes": 173319,
+        "type": "script",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/4bd1b696-c023c6e3521b1417.js"
+      },
+      {
+        "bytes": 174720,
+        "type": "script",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/255-0e5ac6cd71b0e266.js"
+      },
+      {
+        "bytes": 857,
+        "type": "script",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/main-app-1a84a78b4f45ee3d.js"
+      },
+      {
+        "bytes": 8837,
+        "type": "script",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/619-ba102abea3e3d0e4.js"
+      },
+      {
+        "bytes": 9674,
+        "type": "script",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/901-cb3f169127b11ecd.js"
+      },
+      {
+        "bytes": 109909,
+        "type": "script",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/700-601740f0977c8a84.js"
+      },
+      {
+        "bytes": 30576,
+        "type": "script",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/app/layout-4ebd3eb7badaa0f0.js"
+      },
+      {
+        "bytes": 10661,
+        "type": "script",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/456-41d27267371fff1a.js"
+      },
+      {
+        "bytes": 12105,
+        "type": "script",
+        "url": "http://127.0.0.1:57393/_next/static/chunks/app/%5Bcategory%5D/page-9302739d27cc8b45.js"
+      },
+      {
+        "bytes": 48556,
+        "type": "css",
+        "url": "http://127.0.0.1:57393/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2"
+      }
+    ],
+    "scripts": [
+      "http://127.0.0.1:57393/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "http://127.0.0.1:57393/_next/static/chunks/255-0e5ac6cd71b0e266.js",
+      "http://127.0.0.1:57393/_next/static/chunks/main-app-1a84a78b4f45ee3d.js",
+      "http://127.0.0.1:57393/_next/static/chunks/619-ba102abea3e3d0e4.js",
+      "http://127.0.0.1:57393/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "http://127.0.0.1:57393/_next/static/chunks/webpack-da6970e4b43ef61b.js"
+    ],
+    "stylesheets": [
+      "http://127.0.0.1:57393/_next/static/css/6583e49033d2163f.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 2,
+      "px": 640,
+      "query": "min-width 640px"
+    },
+    {
+      "count": 2,
+      "px": 768,
+      "query": "min-width 768px"
+    },
+    {
+      "count": 2,
+      "px": 1024,
+      "query": "min-width 1024px"
+    },
+    {
+      "count": 1,
+      "px": 1280,
+      "query": "min-width 1280px"
+    },
+    {
+      "count": 1,
+      "px": 1536,
+      "query": "min-width 1536px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 93,
+        "value": "#fdfcf9"
+      },
+      {
+        "count": 73,
+        "value": "#f3b1a8"
+      },
+      {
+        "count": 72,
+        "value": "#ffffff"
+      },
+      {
+        "count": 4,
+        "value": "#2a272321"
+      },
+      {
+        "count": 3,
+        "value": "#f7f5f0"
+      },
+      {
+        "count": 3,
+        "value": "#aee3c6"
+      },
+      {
+        "count": 3,
+        "value": "#2a2723"
+      },
+      {
+        "count": 3,
+        "value": "#fbefeb"
+      },
+      {
+        "count": 2,
+        "value": "#f6dc84"
+      },
+      {
+        "count": 1,
+        "value": "#f2efe8"
+      },
+      {
+        "count": 1,
+        "value": "#a9b5ef"
+      },
+      {
+        "count": 1,
+        "value": "#d6ecaa"
+      },
+      {
+        "count": 1,
+        "value": "#d2c9f0"
+      },
+      {
+        "count": 1,
+        "value": "#f2c0d6"
+      },
+      {
+        "count": 1,
+        "value": "#93c5fd"
+      },
+      {
+        "count": 1,
+        "value": "#f4c79a"
+      }
+    ],
+    "css_variables": {
+      "--accent": "#3554f5",
+      "--accent-fg": "#fff",
+      "--acid": "#d6ecaa",
+      "--active": "#1111111a",
+      "--blue": "#a9b5ef",
+      "--bw": "1px",
+      "--cat": "var(--yellow)",
+      "--cat-soft": "color-mix(in srgb,var(--cat) 22%,transparent)",
+      "--cat-tint": "color-mix(in srgb,var(--cat) 14%,var(--surface))",
+      "--color-black": "#000",
+      "--color-white": "#fff",
+      "--container-2xl": "42rem",
+      "--container-lg": "32rem",
+      "--container-md": "28rem",
+      "--container-sm": "24rem",
+      "--container-xl": "36rem",
+      "--container-xs": "20rem",
+      "--coral": "#f3b1a8",
+      "--cyan": "#a8dde3",
+      "--danger": "#d4291b",
+      "--danger-soft": "#d4291b1a",
+      "--default-font-family": "var(--font-sans)",
+      "--default-mono-font-family": "var(--font-mono)",
+      "--default-transition-duration": ".15s",
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+      "--dur": ".18s",
+      "--dur-fast": ".12s",
+      "--dur-slow": ".24s",
+      "--ease": "cubic-bezier(.2,.8,.2,1)",
+      "--edge": "#2a272321",
+      "--edge-strong": "#2a27233d",
+      "--field": "#fff",
+      "--focus": "#3554f5",
+      "--font-display": "\"Inter Variable\",\"Helvetica Neue\",Arial,system-ui,sans-serif",
+      "--font-mono": "ui-monospace,\"SF Mono\",SFMono-Regular,\"JetBrains Mono\",Menlo,Consolas,monospace",
+      "--font-sans": "\"Inter Variable\",\"Helvetica Neue\",Arial,system-ui,sans-serif",
+      "--font-serif": "ui-serif,Georgia,Cambria,\"Times New Roman\",Times,serif",
+      "--font-weight-black": "900",
+      "--font-weight-bold": "700",
+      "--font-weight-extrabold": "800",
+      "--font-weight-medium": "500",
+      "--font-weight-semibold": "600",
+      "--header-height": "56px",
+      "--hover": "#2a27230a",
+      "--ink": "#2a2723",
+      "--ink-2": "#4d4943",
+      "--ink-3": "#6e6a62",
+      "--ink-4": "#9e998f",
+      "--ink-rgb": "42 39 35",
+      "--lavender": "#d2c9f0",
+      "--leading-relaxed": "1.625",
+      "--leading-snug": "1.375",
+      "--leading-tight": "1.25",
+      "--line-mid": "#2a272329",
+      "--line-soft": "#2a272314",
+      "--magenta": "#e2b1ec",
+      "--mint": "#aee3c6",
+      "--on-cat": "#111",
+      "--orange": "#f4c79a",
+      "--paper": "#f7f5f0",
+      "--paper-2": "#f2efe8",
+      "--pink": "#f2c0d6",
+      "--r": "10px",
+      "--r-lg": "14px",
+      "--r-sm": "6px",
+      "--radius-md": ".375rem",
+      "--rose": "#f1b3cb",
+      "--sh": "0 1px 2px #2a27230d,0 4px 14px #2a27230f",
+      "--sh-lg": "0 2px 4px #2a27230d,0 12px 28px #2a272314",
+      "--sh-sm": "0 1px 2px #2a27230f",
+      "--sh-xl": "0 4px 8px #2a27230f,0 20px 44px #2a27231a",
+      "--shadow-color": "#2a27231a",
+      "--sidebar-width": "248px",
+      "--spacing": ".25rem",
+      "--success": "#12804a",
+      "--success-soft": "#12804a1f",
+      "--surface": "#fdfcf9",
+      "--surface-2": "#efebe3",
+      "--syn-comment": "#77736a",
+      "--syn-fn": "#00707f",
+      "--syn-key": "#2f4fe0",
+      "--syn-keyword": "#9b21b8",
+      "--syn-number": "#b04a00",
+      "--syn-string": "#17733a",
+      "--tan": "#e0c7aa",
+      "--text-xs": ".75rem",
+      "--text-xs--line-height": "calc(1 / .75)",
+      "--tracking-tight": "-.025em",
+      "--tracking-wide": ".025em",
+      "--tracking-wider": ".05em",
+      "--warning": "#9a6500",
+      "--warning-soft": "#9a65001f",
+      "--yellow": "#f6dc84"
+    },
+    "font_faces": [
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "KaTeX_AMS",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Caligraphic",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Caligraphic",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Fraktur",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Fraktur",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Main",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Main",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Main",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Main",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Math",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_Math",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_SansSerif",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "KaTeX_SansSerif",
+        "status": "unloaded",
+        "style": "italic",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_SansSerif",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Script",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Size1",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Size2",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Size3",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Size4",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "KaTeX_Typewriter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 99,
+        "value": "12px"
+      },
+      {
+        "count": 68,
+        "value": "14px"
+      },
+      {
+        "count": 62,
+        "value": "9.5px"
+      },
+      {
+        "count": 17,
+        "value": "13.5px"
+      },
+      {
+        "count": 15,
+        "value": "11px"
+      },
+      {
+        "count": 13,
+        "value": "10.5px"
+      },
+      {
+        "count": 7,
+        "value": "11.5px"
+      },
+      {
+        "count": 7,
+        "value": "13px"
+      },
+      {
+        "count": 6,
+        "value": "12.5px"
+      },
+      {
+        "count": 5,
+        "value": "10px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "21px"
+      },
+      {
+        "count": 3,
+        "value": "9px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "80px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 130,
+        "value": "700"
+      },
+      {
+        "count": 78,
+        "value": "800"
+      },
+      {
+        "count": 72,
+        "value": "400"
+      },
+      {
+        "count": 32,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 225,
+        "value": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif"
+      },
+      {
+        "count": 88,
+        "value": "ui-monospace, \"SF Mono\", SFMono-Regular, \"JetBrains Mono\", Menlo, Consolas, monospace"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "1320px"
+      },
+      {
+        "count": 1,
+        "value": "672px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 71,
+        "value": "14px"
+      },
+      {
+        "count": 64,
+        "value": "3px"
+      },
+      {
+        "count": 63,
+        "value": "5px"
+      },
+      {
+        "count": 49,
+        "value": "6px"
+      },
+      {
+        "count": 34,
+        "value": "4px"
+      },
+      {
+        "count": 6,
+        "value": "3.5px"
+      },
+      {
+        "count": 2,
+        "value": "5.25px"
+      },
+      {
+        "count": 2,
+        "value": "9999px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 70,
+        "value": "rgba(42, 39, 35, 0.05) 0px 1px 2px 0px, rgba(42, 39, 35, 0.06) 0px 4px 14px 0px"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.06) 0px 1px 2px 0px"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.1) 1px 1px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.05) 0px 1px 2px 0px, rgba(42, 39, 35, 0.06) 0px 4px 14px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 319,
+        "value": "5.25px"
+      },
+      {
+        "count": 308,
+        "value": "14px"
+      },
+      {
+        "count": 165,
+        "value": "7px"
+      },
+      {
+        "count": 124,
+        "value": "1px"
+      },
+      {
+        "count": 77,
+        "value": "3.5px"
+      },
+      {
+        "count": 76,
+        "value": "8.75px"
+      },
+      {
+        "count": 74,
+        "value": "10.5px"
+      },
+      {
+        "count": 35,
+        "value": "1.75px"
+      },
+      {
+        "count": 8,
+        "value": "35px"
+      },
+      {
+        "count": 5,
+        "value": "17.5px"
+      },
+      {
+        "count": 4,
+        "value": "42px"
+      },
+      {
+        "count": 2,
+        "value": "-1px"
+      },
+      {
+        "count": 2,
+        "value": "21px"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 164,
+        "value": "#6e6a62"
+      },
+      {
+        "count": 102,
+        "value": "#2a2723"
+      },
+      {
+        "count": 38,
+        "value": "#4d4943"
+      },
+      {
+        "count": 4,
+        "value": "#111111"
+      },
+      {
+        "count": 3,
+        "value": "#f7f5f0"
+      },
+      {
+        "count": 1,
+        "value": "#111010bf"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "PDF tools"
+    },
+    {
+      "level": 2,
+      "text": "Featured"
+    },
+    {
+      "level": 3,
+      "text": "PDF Editor"
+    },
+    {
+      "level": 3,
+      "text": "PDF Studio"
+    },
+    {
+      "level": 3,
+      "text": "Compress PDF"
+    },
+    {
+      "level": 2,
+      "text": "Popular"
+    },
+    {
+      "level": 3,
+      "text": "Split PDF"
+    },
+    {
+      "level": 3,
+      "text": "Unlock PDF"
+    },
+    {
+      "level": 3,
+      "text": "PDF to Images"
+    },
+    {
+      "level": 3,
+      "text": "Redact PDF (secure)"
+    },
+    {
+      "level": 3,
+      "text": "Images to PDF"
+    },
+    {
+      "level": 2,
+      "text": "All PDF tools"
+    },
+    {
+      "level": 3,
+      "text": "PDF Editor"
+    },
+    {
+      "level": 3,
+      "text": "PDF Studio"
+    },
+    {
+      "level": 3,
+      "text": "Compress PDF"
+    },
+    {
+      "level": 3,
+      "text": "Split PDF"
+    },
+    {
+      "level": 3,
+      "text": "Unlock PDF"
+    },
+    {
+      "level": 3,
+      "text": "PDF to Images"
+    },
+    {
+      "level": 3,
+      "text": "Redact PDF (secure)"
+    },
+    {
+      "level": 3,
+      "text": "Images to PDF"
+    },
+    {
+      "level": 3,
+      "text": "PDF Viewer"
+    },
+    {
+      "level": 3,
+      "text": "Merge PDF"
+    },
+    {
+      "level": 3,
+      "text": "Extract Pages"
+    },
+    {
+      "level": 3,
+      "text": "Delete Pages"
+    },
+    {
+      "level": 3,
+      "text": "Reorder Pages"
+    },
+    {
+      "level": 3,
+      "text": "Rotate Pages"
+    },
+    {
+      "level": 3,
+      "text": "Duplicate Pages"
+    },
+    {
+      "level": 3,
+      "text": "Reverse Pages"
+    },
+    {
+      "level": 3,
+      "text": "Page Organizer"
+    },
+    {
+      "level": 3,
+      "text": "PDF Annotator"
+    },
+    {
+      "level": 3,
+      "text": "Sign PDF"
+    },
+    {
+      "level": 3,
+      "text": "PDF to Text"
+    },
+    {
+      "level": 3,
+      "text": "PDF Metadata"
+    },
+    {
+      "level": 3,
+      "text": "Remove PDF Metadata"
+    },
+    {
+      "level": 3,
+      "text": "PDF Size Analyzer"
+    },
+    {
+      "level": 3,
+      "text": "Add Watermark"
+    },
+    {
+      "level": 3,
+      "text": "Add Page Numbers"
+    },
+    {
+      "level": 3,
+      "text": "Extract PDF Images"
+    },
+    {
+      "level": 3,
+      "text": "PDF Screenshot"
+    },
+    {
+      "level": 3,
+      "text": "Remove Pages by Range"
+    },
+    {
+      "level": 3,
+      "text": "Compare PDFs"
+    },
+    {
+      "level": 3,
+      "text": "PDF Header & Footer"
+    },
+    {
+      "level": 3,
+      "text": "Add Date to PDF"
+    },
+    {
+      "level": 3,
+      "text": "Bates Numbering"
+    },
+    {
+      "level": 3,
+      "text": "Flatten PDF Form"
+    },
+    {
+      "level": 3,
+      "text": "PDF Structure Inspector"
+    },
+    {
+      "level": 3,
+      "text": "PDF Page Counter"
+    },
+    {
+      "level": 3,
+      "text": "PDF Page Size & Orientation"
+    },
+    {
+      "level": 3,
+      "text": "PDF Version Checker"
+    },
+    {
+      "level": 3,
+      "text": "PDF Font Inspector"
+    },
+    {
+      "level": 3,
+      "text": "PDF Attachment Extractor"
+    },
+    {
+      "level": 3,
+      "text": "PDF Color Space Inspector"
+    },
+    {
+      "level": 3,
+      "text": "Text to PDF"
+    },
+    {
+      "level": 3,
+      "text": "Markdown to PDF"
+    },
+    {
+      "level": 3,
+      "text": "Word to PDF"
+    },
+    {
+      "level": 3,
+      "text": "PowerPoint to PDF"
+    },
+    {
+      "level": 3,
+      "text": "HTML to PDF"
+    },
+    {
+      "level": 3,
+      "text": "PDF Word Counter"
+    },
+    {
+      "level": 3,
+      "text": "PDF to HTML"
+    },
+    {
+      "level": 3,
+      "text": "PDF Presentation Mode"
+    },
+    {
+      "level": 3,
+      "text": "PDF to WebP"
+    },
+    {
+      "level": 3,
+      "text": "PDF to JPG"
+    },
+    {
+      "level": 3,
+      "text": "PDF to PNG"
+    },
+    {
+      "level": 3,
+      "text": "Extract Odd or Even Pages"
+    },
+    {
+      "level": 3,
+      "text": "Protect PDF"
+    },
+    {
+      "level": 3,
+      "text": "Change PDF Password"
+    },
+    {
+      "level": 3,
+      "text": "Restrict PDF Permissions"
+    },
+    {
+      "level": 3,
+      "text": "N-up PDF (Pages per Sheet)"
+    },
+    {
+      "level": 3,
+      "text": "PDF Booklet Maker"
+    },
+    {
+      "level": 3,
+      "text": "Crop PDF"
+    },
+    {
+      "level": 3,
+      "text": "Resize PDF Pages"
+    },
+    {
+      "level": 3,
+      "text": "Add Margins to PDF"
+    },
+    {
+      "level": 3,
+      "text": "Merge Front & Back Scans"
+    },
+    {
+      "level": 3,
+      "text": "LaTeX Editor"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#f2efe8",
+          "h": 900,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 248,
+          "y": 0
+        },
+        {
+          "h": 715,
+          "pad": [
+            0,
+            11,
+            14,
+            11
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 247,
+          "y": 102
+        },
+        {
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              35,
+              35
+            ],
+            "w": 1185,
+            "x": 248
+          },
+          "h": 851,
+          "heading": "PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "main",
+          "w": 1192,
+          "y": 49
+        },
+        {
+          "background": "#fae7e0",
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 672,
+            "x": 319
+          },
+          "h": 264,
+          "heading": "PDF tools",
+          "pad": [
+            35,
+            35,
+            35,
+            35
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1115,
+          "y": 84
+        },
+        {
+          "h": 347,
+          "heading": "Featured",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 1115,
+          "y": 390
+        },
+        {
+          "h": 204,
+          "heading": "Popular",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "section",
+          "w": 1115,
+          "y": 779
+        },
+        {
+          "h": 2080,
+          "heading": "All PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "section",
+          "w": 1115,
+          "y": 1024
+        },
+        {
+          "h": 34,
+          "pad": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 1115,
+          "y": 3192
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 12,
+        "h1": 80,
+        "h2": 24,
+        "h3": 21
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#f2efe8",
+          "h": 900,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 248,
+          "y": 0
+        },
+        {
+          "h": 715,
+          "pad": [
+            0,
+            11,
+            14,
+            11
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 247,
+          "y": 102
+        },
+        {
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              35,
+              35
+            ],
+            "w": 513,
+            "x": 248
+          },
+          "h": 851,
+          "heading": "PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "main",
+          "w": 520,
+          "y": 49
+        },
+        {
+          "background": "#fae7e0",
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 371,
+            "x": 319
+          },
+          "h": 292,
+          "heading": "PDF tools",
+          "pad": [
+            35,
+            35,
+            35,
+            35
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 443,
+          "y": 84
+        },
+        {
+          "h": 432,
+          "heading": "Featured",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 443,
+          "y": 418
+        },
+        {
+          "h": 316,
+          "heading": "Popular",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 443,
+          "y": 891
+        },
+        {
+          "h": 3393,
+          "heading": "All PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 443,
+          "y": 1250
+        },
+        {
+          "h": 109,
+          "pad": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "nav",
+          "w": 443,
+          "y": 4730
+        }
+      ],
+      "page_h": 900,
+      "page_w": 768,
+      "type": {
+        "body": 12,
+        "h1": 80,
+        "h2": 24,
+        "h3": 21
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#fdfcf9",
+          "gap": 7,
+          "h": 49,
+          "pad": [
+            0,
+            14,
+            0,
+            14
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              14,
+              14
+            ],
+            "w": 383,
+            "x": 0
+          },
+          "h": 795,
+          "heading": "PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 13,
+          "tag": "main",
+          "w": 390,
+          "y": 49
+        },
+        {
+          "gap": 7,
+          "h": 42,
+          "pad": [
+            0,
+            14,
+            4,
+            14
+          ],
+          "per_row": 13,
+          "tag": "nav",
+          "w": 383,
+          "y": 70
+        },
+        {
+          "background": "#fae7e0",
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 311,
+            "x": 36
+          },
+          "h": 224,
+          "heading": "PDF tools",
+          "pad": [
+            21,
+            21,
+            21,
+            21
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 355,
+          "y": 154
+        },
+        {
+          "h": 974,
+          "heading": "Featured",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 355,
+          "y": 419
+        },
+        {
+          "h": 459,
+          "heading": "Popular",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 355,
+          "y": 1435
+        },
+        {
+          "h": 7301,
+          "heading": "All PDF tools",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 355,
+          "y": 1936
+        },
+        {
+          "h": 127,
+          "pad": [
+            21,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "nav",
+          "w": 355,
+          "y": 9324
+        },
+        {
+          "background": "#fdfcf9",
+          "h": 56,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 5,
+          "tag": "nav",
+          "w": 390,
+          "y": 844
+        }
+      ],
+      "page_h": 900,
+      "page_w": 390,
+      "type": {
+        "body": 12,
+        "h1": 48,
+        "h2": 24,
+        "h3": 21
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://127.0.0.1:57393/pdf/#main",
+      "text": "Skip to content"
+    },
+    {
+      "href": "http://127.0.0.1:57393/",
+      "text": "LOCALKIT"
+    },
+    {
+      "href": "http://127.0.0.1:57393/",
+      "text": "Home"
+    },
+    {
+      "href": "http://127.0.0.1:57393/recent/",
+      "text": "Recent"
+    },
+    {
+      "href": "http://127.0.0.1:57393/favorites/",
+      "text": "Favorites"
+    },
+    {
+      "href": "http://127.0.0.1:57393/images/",
+      "text": "Images"
+    },
+    {
+      "href": "http://127.0.0.1:57393/pdf/",
+      "text": "PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-editor/",
+      "text": "PDF Editor"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-studio/",
+      "text": "PDF Studio"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-compress/",
+      "text": "Compress PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-merge/",
+      "text": "Merge PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/pdf/",
+      "text": "All 62 →"
+    },
+    {
+      "href": "http://127.0.0.1:57393/data/",
+      "text": "Data"
+    },
+    {
+      "href": "http://127.0.0.1:57393/developer/",
+      "text": "Developer"
+    },
+    {
+      "href": "http://127.0.0.1:57393/text/",
+      "text": "Text"
+    },
+    {
+      "href": "http://127.0.0.1:57393/design/",
+      "text": "Design"
+    },
+    {
+      "href": "http://127.0.0.1:57393/career/",
+      "text": "Career"
+    },
+    {
+      "href": "http://127.0.0.1:57393/files/",
+      "text": "Files"
+    },
+    {
+      "href": "http://127.0.0.1:57393/utilities/",
+      "text": "Utilities"
+    },
+    {
+      "href": "http://127.0.0.1:57393/business/",
+      "text": "Business"
+    },
+    {
+      "href": "http://127.0.0.1:57393/social/",
+      "text": "Social"
+    },
+    {
+      "href": "http://127.0.0.1:57393/security/",
+      "text": "Security"
+    },
+    {
+      "href": "http://127.0.0.1:57393/media/",
+      "text": "Media"
+    },
+    {
+      "href": "http://127.0.0.1:57393/contact/",
+      "text": "Buy me a coffee"
+    },
+    {
+      "href": "http://127.0.0.1:57393/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "http://127.0.0.1:57393/privacy/",
+      "text": "Privacy"
+    },
+    {
+      "href": "http://127.0.0.1:57393/settings/",
+      "text": "Settings"
+    },
+    {
+      "href": "http://127.0.0.1:57393/",
+      "text": "LOCALKIT"
+    },
+    {
+      "href": "http://127.0.0.1:57393/contact/",
+      "text": "Buy me a coffee"
+    },
+    {
+      "href": "http://127.0.0.1:57393/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "http://127.0.0.1:57393/",
+      "text": "Home"
+    },
+    {
+      "href": "http://127.0.0.1:57393/images/",
+      "text": "Images"
+    },
+    {
+      "href": "http://127.0.0.1:57393/pdf/",
+      "text": "PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/data/",
+      "text": "Data"
+    },
+    {
+      "href": "http://127.0.0.1:57393/developer/",
+      "text": "Developer"
+    },
+    {
+      "href": "http://127.0.0.1:57393/text/",
+      "text": "Text"
+    },
+    {
+      "href": "http://127.0.0.1:57393/design/",
+      "text": "Design"
+    },
+    {
+      "href": "http://127.0.0.1:57393/career/",
+      "text": "Career"
+    },
+    {
+      "href": "http://127.0.0.1:57393/files/",
+      "text": "Files"
+    },
+    {
+      "href": "http://127.0.0.1:57393/utilities/",
+      "text": "Utilities"
+    },
+    {
+      "href": "http://127.0.0.1:57393/business/",
+      "text": "Business"
+    },
+    {
+      "href": "http://127.0.0.1:57393/social/",
+      "text": "Social"
+    },
+    {
+      "href": "http://127.0.0.1:57393/security/",
+      "text": "Security"
+    },
+    {
+      "href": "http://127.0.0.1:57393/media/",
+      "text": "Media"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-editor/",
+      "text": "PDF Featured SIGN HERE × PDF Editor Add text, images and signatures, fill forms, organize pages and "
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-studio/",
+      "text": "PDF Featured 1 2 3 ↻ PDF Studio Organize, annotate, sign and watermark, all in one workspace Open →"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-compress/",
+      "text": "PDF Featured 12.4 MB ↓ 3.2 MB Compress PDF Reduce PDF file size locally Open →"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-split/",
+      "text": "Split PDF Split by ranges, every page or every N pages"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-unlock/",
+      "text": "Unlock PDF Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-to-images/",
+      "text": "PDF to Images Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-redact/",
+      "text": "Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/images-to-pdf/",
+      "text": "Images to PDF Combine images into a single PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-editor/",
+      "text": "PDF PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-studio/",
+      "text": "PDF PDF Studio Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-compress/",
+      "text": "PDF Compress PDF Reduce PDF file size locally"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-split/",
+      "text": "PDF Split PDF Split by ranges, every page or every N pages"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-unlock/",
+      "text": "PDF Unlock PDF Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-to-images/",
+      "text": "PDF PDF to Images Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-redact/",
+      "text": "PDF Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/images-to-pdf/",
+      "text": "PDF Images to PDF Combine images into a single PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-viewer/",
+      "text": "PDF PDF Viewer Fast, private PDF reading with zoom and search"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-merge/",
+      "text": "PDF Merge PDF Combine multiple PDFs in any order"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-extract/",
+      "text": "PDF Extract Pages Pick pages and save them as a new PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-delete-pages/",
+      "text": "PDF Delete Pages Remove unwanted pages"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-reorder/",
+      "text": "PDF Reorder Pages Drag pages into a new order"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-rotate/",
+      "text": "PDF Rotate Pages Turn individual pages or all of them"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-duplicate/",
+      "text": "PDF Duplicate Pages Copy pages within a document"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-reverse/",
+      "text": "PDF Reverse Pages Flip the page order"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-organizer/",
+      "text": "PDF Page Organizer Visual page grid for any document"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-annotate/",
+      "text": "PDF PDF Annotator Highlight, underline, draw and comment"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-sign/",
+      "text": "PDF Sign PDF Draw or type a signature and place it"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-to-text/",
+      "text": "PDF PDF to Text Extract the text layer from every page"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-inspector/",
+      "text": "PDF PDF Metadata View and edit title, author and document info"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-remove-metadata/",
+      "text": "PDF Remove PDF Metadata Strip author, software and XMP metadata"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-size-analyzer/",
+      "text": "PDF PDF Size Analyzer See what makes a PDF large: images, fonts, pages"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-watermark/",
+      "text": "PDF Add Watermark Stamp text diagonally across pages"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-page-numbers/",
+      "text": "PDF Add Page Numbers Number pages with your choice of format and position"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-images/",
+      "text": "PDF Extract PDF Images Save the images embedded inside a PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-screenshot/",
+      "text": "PDF PDF Screenshot Capture a region of a page as a crisp PNG"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-delete-blank/",
+      "text": "PDF Remove Pages by Range Drop page ranges like 2-4, 9"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-compare/",
+      "text": "PDF Compare PDFs Side-by-side, overlay, blink and difference views with per-page change scores"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-header-footer/",
+      "text": "PDF PDF Header & Footer Add file name, dates and page numbers to the top and bottom"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-add-date/",
+      "text": "PDF Add Date to PDF Stamp today’s (or any) date on every page"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-bates/",
+      "text": "PDF Bates Numbering Sequential legal numbering like ACME-000001"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-flatten/",
+      "text": "PDF Flatten PDF Form Turn filled-in form fields into fixed page content"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-structure/",
+      "text": "PDF PDF Structure Inspector Version, pages, fonts, attachments, color spaces and annotations"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-page-counter/",
+      "text": "PDF PDF Page Counter How many pages: plus paper sizes and orientation"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-page-dimensions/",
+      "text": "PDF PDF Page Size & Orientation Exact size, paper name, rotation and boxes for every page"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-version/",
+      "text": "PDF PDF Version Checker version, encryption, tagging and fast web view"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-fonts/",
+      "text": "PDF PDF Font Inspector Which fonts are used, embedded or substituted"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-attachments/",
+      "text": "PDF PDF Attachment Extractor List and save files embedded inside a PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-color-space/",
+      "text": "PDF PDF Color Space Inspector color spaces (RGB, CMYK, gray) and annotation types"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/text-to-pdf/",
+      "text": "PDF Text to PDF Turn plain text into a clean, paginated PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/markdown-to-pdf/",
+      "text": "PDF Markdown to PDF Print Markdown as a styled PDF (any language)"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/docx-to-pdf/",
+      "text": "PDF Word to PDF Convert Word documents (DOCX) to PDF with selectable text"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pptx-to-pdf/",
+      "text": "PDF PowerPoint to PDF Convert PowerPoint slides (PPTX) to a PDF, one slide per page"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/html-to-pdf/",
+      "text": "PDF HTML to PDF Print sanitized HTML as a PDF via your browser"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-word-counter/",
+      "text": "PDF PDF Word Counter Words, characters, reading time and per-page counts"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-to-html/",
+      "text": "PDF PDF to HTML Convert the text layer into simple semantic HTML"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-presentation/",
+      "text": "PDF PDF Presentation Mode Full-screen slides with keyboard navigation"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-to-webp/",
+      "text": "PDF PDF to WebP Render pages as WebP images (where the browser supports it)"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-to-jpg/",
+      "text": "PDF PDF to JPG Render pages as JPEG images"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-to-png/",
+      "text": "PDF PDF to PNG Render pages as lossless PNG images"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-extract-odd-even/",
+      "text": "PDF Extract Odd or Even Pages Split out odd or even pages (e.g. for duplex scans)"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-protect/",
+      "text": "PDF Protect PDF Encrypt a PDF with a password (AES-256)"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-change-password/",
+      "text": "PDF Change PDF Password Replace the password or permissions of a protected PDF"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-restrict/",
+      "text": "PDF Restrict PDF Permissions Block copying, editing or printing without an open password"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-n-up/",
+      "text": "PDF N-up PDF (Pages per Sheet) Put 2, 4, 6, 9 or 16 pages on each sheet to save paper"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-booklet/",
+      "text": "PDF PDF Booklet Maker Impose pages for printing and folding into a booklet"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-crop/",
+      "text": "PDF Crop PDF Trim page margins, with automatic white-space detection"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-resize/",
+      "text": "PDF Resize PDF Pages Scale pages to A4, Letter, A3, A5 or Legal"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-margins/",
+      "text": "PDF Add Margins to PDF Add white space around pages for binding or notes"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/pdf-interleave/",
+      "text": "PDF Merge Front & Back Scans Interleave two PDFs: front 1, back 1, front 2…"
+    },
+    {
+      "href": "http://127.0.0.1:57393/tools/latex-editor/",
+      "text": "PDF LaTeX Editor Write LaTeX and compile real PDFs in your browser with TeX Live"
+    },
+    {
+      "href": "http://127.0.0.1:57393/images/",
+      "text": "Images 99"
+    },
+    {
+      "href": "http://127.0.0.1:57393/data/",
+      "text": "Data 38"
+    },
+    {
+      "href": "http://127.0.0.1:57393/developer/",
+      "text": "Developer 134"
+    },
+    {
+      "href": "http://127.0.0.1:57393/text/",
+      "text": "Text 69"
+    },
+    {
+      "href": "http://127.0.0.1:57393/design/",
+      "text": "Design 45"
+    },
+    {
+      "href": "http://127.0.0.1:57393/files/",
+      "text": "Files 17"
+    },
+    {
+      "href": "http://127.0.0.1:57393/utilities/",
+      "text": "Utilities 91"
+    },
+    {
+      "href": "http://127.0.0.1:57393/business/",
+      "text": "Business 32"
+    },
+    {
+      "href": "http://127.0.0.1:57393/social/",
+      "text": "Social 33"
+    },
+    {
+      "href": "http://127.0.0.1:57393/security/",
+      "text": "Security 36"
+    },
+    {
+      "href": "http://127.0.0.1:57393/media/",
+      "text": "Media 41"
+    },
+    {
+      "href": "http://127.0.0.1:57393/",
+      "text": "Home"
+    },
+    {
+      "href": "http://127.0.0.1:57393/images/",
+      "text": "Browse"
+    },
+    {
+      "href": "http://127.0.0.1:57393/recent/",
+      "text": "Recent"
+    },
+    {
+      "href": "http://127.0.0.1:57393/settings/",
+      "text": "Settings"
+    }
+  ],
+  "meta": {
+    "description": "62 free pdf tools. Work with PDFs privately. Merge, split, organize, sign and convert. Everything runs in your browser.",
+    "icons": [
+      "http://127.0.0.1:57393/favicon.ico",
+      "http://127.0.0.1:57393/icon.svg"
+    ],
+    "og_image": "",
+    "og_title": "",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": -1,
+        "y": -1
+      },
+      "class": "sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-[var(--ink)] focus:p",
+      "color": "#2a2723",
+      "depth": 3,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/pdf/#main",
+      "tag": "a",
+      "text": "Skip to content"
+    },
+    {
+      "background": "#f2efe8",
+      "box": {
+        "h": 900,
+        "w": 248,
+        "x": 0,
+        "y": 0
+      },
+      "class": "relative z-10 hidden h-full shrink-0 flex-col border-e border-[var(--edge)] bg-[var(--paper-2)] transition-[width] durat",
+      "color": "#2a2723",
+      "depth": 3,
+      "display": "flex",
+      "flex": "column",
+      "font": "14px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 113,
+        "x": 14,
+        "y": 12
+      },
+      "class": "flex items-center gap-2.5 overflow-hidden",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/",
+      "tag": "a",
+      "text": "LOCALKIT"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 26,
+        "x": 14,
+        "y": 12
+      },
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 11
+      },
+      "class": "flex size-8 shrink-0 items-center justify-center rounded-md border-2 border-transparent text-[var(--ink)] hover:border-[",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 210,
+        "y": 16
+      },
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 35,
+        "w": 226,
+        "x": 11,
+        "y": 60
+      },
+      "class": "flex h-10 w-full items-center rounded-md border border-[var(--edge)] bg-white shadow-[var(--sh-sm)] transition-colors ho",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Search everything Ctrl K"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 20,
+        "y": 70
+      },
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 715,
+        "w": 247,
+        "x": 0,
+        "y": 102
+      },
+      "class": "flex min-h-0 w-full flex-1 flex-col overflow-x-hidden overflow-y-auto px-3 pb-4",
+      "color": "#2a2723",
+      "depth": 4,
+      "display": "flex",
+      "flex": "column",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 98,
+        "w": 219,
+        "x": 11,
+        "y": 102
+      },
+      "class": "space-y-0.5",
+      "color": "#2a2723",
+      "depth": 5,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 219,
+        "x": 11,
+        "y": 102
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-[var(--r-sm)] px-2.5 text-[13.5px] font-bold transition-colors text-[var(--ink)] h",
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 19,
+        "y": 110
+      },
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 219,
+        "x": 11,
+        "y": 135
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-[var(--r-sm)] px-2.5 text-[13.5px] font-bold transition-colors text-[var(--ink)] h",
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/recent/",
+      "tag": "a",
+      "text": "Recent"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 19,
+        "y": 144
+      },
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 219,
+        "x": 11,
+        "y": 168
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-[var(--r-sm)] px-2.5 text-[13.5px] font-bold transition-colors text-[var(--ink)] h",
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/favorites/",
+      "tag": "a",
+      "text": "Favorites"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 19,
+        "y": 177
+      },
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 574,
+        "w": 219,
+        "x": 11,
+        "y": 240
+      },
+      "class": "space-y-0.5",
+      "color": "#2a2723",
+      "depth": 5,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 240
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/images/",
+      "tag": "a",
+      "text": "Images"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 250
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 243
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 249
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 175,
+        "x": 12,
+        "y": 274
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#111111",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/pdf/",
+      "tag": "a",
+      "text": "PDF"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 22,
+        "y": 283
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 204,
+        "y": 276
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[#111] hover:bg-black/10",
+      "color": "#111111",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 210,
+        "y": 282
+      },
+      "color": "#111111",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 139,
+        "w": 205,
+        "x": 25,
+        "y": 308
+      },
+      "class": "my-1 ms-4 border-s border-[var(--edge)] ps-3 py-0.5 space-y-0.5",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 194,
+        "x": 36,
+        "y": 310
+      },
+      "class": "block truncate rounded-[4px] px-2 py-1 text-[12.5px] font-semibold transition-colors text-[var(--ink-2)] hover:bg-[var(-",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12.5px 600",
+      "href": "http://127.0.0.1:57393/tools/pdf-editor/",
+      "tag": "a",
+      "text": "PDF Editor"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 194,
+        "x": 36,
+        "y": 337
+      },
+      "class": "block truncate rounded-[4px] px-2 py-1 text-[12.5px] font-semibold transition-colors text-[var(--ink-2)] hover:bg-[var(-",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12.5px 600",
+      "href": "http://127.0.0.1:57393/tools/pdf-studio/",
+      "tag": "a",
+      "text": "PDF Studio"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 194,
+        "x": 36,
+        "y": 365
+      },
+      "class": "block truncate rounded-[4px] px-2 py-1 text-[12.5px] font-semibold transition-colors text-[var(--ink-2)] hover:bg-[var(-",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12.5px 600",
+      "href": "http://127.0.0.1:57393/tools/pdf-compress/",
+      "tag": "a",
+      "text": "Compress PDF"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 194,
+        "x": 36,
+        "y": 392
+      },
+      "class": "block truncate rounded-[4px] px-2 py-1 text-[12.5px] font-semibold transition-colors text-[var(--ink-2)] hover:bg-[var(-",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12.5px 600",
+      "href": "http://127.0.0.1:57393/tools/pdf-merge/",
+      "tag": "a",
+      "text": "Merge PDF"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 194,
+        "x": 36,
+        "y": 420
+      },
+      "class": "block rounded-[4px] px-2 py-1 text-[12px] font-bold text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/pdf/",
+      "tag": "a",
+      "text": "All 62 →"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 450
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/data/",
+      "tag": "a",
+      "text": "Data"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 460
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 453
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 459
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 170,
+        "x": 11,
+        "y": 483
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/developer/",
+      "tag": "a",
+      "text": "Developer"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 494
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 487
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 493
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 516
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/text/",
+      "tag": "a",
+      "text": "Text"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 527
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 520
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 526
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 550
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/design/",
+      "tag": "a",
+      "text": "Design"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 560
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 553
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 559
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 184,
+        "x": 11,
+        "y": 583
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/career/",
+      "tag": "a",
+      "text": "Career"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 593
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 586
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 592
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 616
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/files/",
+      "tag": "a",
+      "text": "Files"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 627
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 620
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 626
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 649
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/utilities/",
+      "tag": "a",
+      "text": "Utilities"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 660
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 653
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 659
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 683
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/business/",
+      "tag": "a",
+      "text": "Business"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 693
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 686
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 692
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 716
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/social/",
+      "tag": "a",
+      "text": "Social"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 726
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 719
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 725
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 749
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/security/",
+      "tag": "a",
+      "text": "Security"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 760
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 753
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 759
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 177,
+        "x": 11,
+        "y": 782
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ps-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "http://127.0.0.1:57393/media/",
+      "tag": "a",
+      "text": "Media"
+    },
+    {
+      "box": {
+        "h": 11,
+        "w": 11,
+        "x": 21,
+        "y": 793
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 25,
+        "x": 205,
+        "y": 786
+      },
+      "class": "flex size-7 shrink-0 items-center justify-center rounded-[4px] text-[var(--ink-3)] hover:bg-[var(--hover)] hover:text-[v",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 211,
+        "y": 792
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#f6dc84",
+      "box": {
+        "h": 32,
+        "w": 226,
+        "x": 11,
+        "y": 828
+      },
+      "class": "press flex h-9 w-full items-center justify-center gap-2 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--yell",
+      "color": "#111111",
+      "depth": 5,
+      "font": "13px 800",
+      "href": "http://127.0.0.1:57393/contact/",
+      "tag": "a",
+      "text": "Buy me a coffee"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 62,
+        "y": 837
+      },
+      "color": "#111111",
+      "depth": 6,
+      "font": "13px 800",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 226,
+        "x": 11,
+        "y": 868
+      },
+      "class": "mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-0.5 pt-1 text-[12px] font-semibold text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 5,
+      "display": "flex",
+      "flex": "row",
+      "font": "12px 600",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 46,
+        "x": 11,
+        "y": 872
+      },
+      "class": "hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:57393/contact/",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 43,
+        "x": 67,
+        "y": 872
+      },
+      "class": "hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:57393/privacy/",
+      "tag": "a",
+      "text": "Privacy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 48,
+        "x": 121,
+        "y": 872
+      },
+      "class": "hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:57393/settings/",
+      "tag": "a",
+      "text": "Settings"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 146,
+        "x": 269,
+        "y": 15
+      },
+      "class": "flex items-center gap-3 text-[12px] font-semibold",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "Home 02 / 12 · PDF"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 52,
+        "x": 269,
+        "y": 15
+      },
+      "class": "inline-flex items-center gap-1.5 text-[var(--ink)] hover:opacity-75",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:57393/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 269,
+        "y": 18
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#aee3c6",
+      "box": {
+        "h": 28,
+        "w": 66,
+        "x": 1353,
+        "y": 10
+      },
+      "class": "inline-flex h-8 items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--mint)] px-3 text-[12px]",
+      "color": "#111111",
+      "depth": 7,
+      "font": "12px 600",
+      "tag": "button",
+      "text": "Local"
+    },
+    {
+      "box": {
+        "h": 851,
+        "w": 1192,
+        "x": 248,
+        "y": 49
+      },
+      "class": "min-h-0 flex-1 overflow-y-auto overflow-x-hidden",
+      "color": "#2a2723",
+      "depth": 4,
+      "display": "block",
+      "font": "14px 400",
+      "id": "main",
+      "tag": "main"
+    },
+    {
+      "background": "#fae7e0",
+      "box": {
+        "h": 264,
+        "w": 1115,
+        "x": 283,
+        "y": 84
+      },
+      "class": "relative overflow-hidden rounded-[var(--r-lg)] border border-[var(--edge)] p-6 md:p-10 shadow-[var(--sh)]",
+      "color": "#2a2723",
+      "depth": 6,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 224,
+        "w": 224,
+        "x": 1187,
+        "y": 104
+      },
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 672,
+        "x": 319,
+        "y": 120
+      },
+      "class": "flex items-center gap-2 text-[12px] font-bold text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 8,
+      "font": "12px 700",
+      "tag": "p",
+      "text": "02 Category"
+    },
+    {
+      "box": {
+        "h": 76,
+        "w": 672,
+        "x": 319,
+        "y": 153
+      },
+      "class": "mt-3 text-[48px] leading-[0.95] font-extrabold tracking-[-0.04em] text-[var(--ink)] md:text-[80px]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "80px 800",
+      "tag": "h1",
+      "text": "PDF tools"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 672,
+        "x": 319,
+        "y": 239
+      },
+      "class": "mt-3 text-[14px] leading-relaxed text-[var(--ink-2)] md:text-[17px]",
+      "color": "#4d4943",
+      "depth": 8,
+      "font": "17px 400",
+      "tag": "p",
+      "text": "Work with PDFs privately. Merge, split, organize, sign and convert."
+    },
+    {
+      "box": {
+        "h": 347,
+        "w": 1115,
+        "x": 283,
+        "y": 390
+      },
+      "color": "#2a2723",
+      "depth": 6,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 100,
+        "x": 283,
+        "y": 390
+      },
+      "class": "text-[24px] leading-none font-extrabold tracking-[-0.03em]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "24px 800",
+      "id": "cat-featured",
+      "tag": "h2",
+      "text": "Featured"
+    },
+    {
+      "box": {
+        "h": 309,
+        "w": 1115,
+        "x": 283,
+        "y": 428
+      },
+      "class": "grid grid-cols-1 gap-4 md:grid-cols-3",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "grid",
+      "font": "14px 400",
+      "grid": "362.328px 362.328px 362.344px",
+      "tag": "ul"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 309,
+        "w": 362,
+        "x": 283,
+        "y": 428
+      },
+      "class": "card card-interactive flex h-full flex-col overflow-hidden",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-editor/",
+      "tag": "a",
+      "text": "PDF Featured SIGN HERE × PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs Open →"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 117,
+        "x": 406,
+        "y": 508
+      },
+      "color": "#2a2723",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 305,
+        "y": 623
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 103,
+        "x": 335,
+        "y": 614
+      },
+      "class": "text-[21px] font-extrabold tracking-[-0.02em] text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "21px 800",
+      "tag": "h3",
+      "text": "PDF Editor"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 332,
+        "x": 298,
+        "y": 652
+      },
+      "class": "mt-2 text-[13px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 309,
+        "w": 362,
+        "x": 659,
+        "y": 428
+      },
+      "class": "card card-interactive flex h-full flex-col overflow-hidden",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-studio/",
+      "tag": "a",
+      "text": "PDF Featured 1 2 3 ↻ PDF Studio Organize, annotate, sign and watermark, all in one workspace Open →"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 681,
+        "y": 623
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 109,
+        "x": 711,
+        "y": 614
+      },
+      "class": "text-[21px] font-extrabold tracking-[-0.02em] text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "21px 800",
+      "tag": "h3",
+      "text": "PDF Studio"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 332,
+        "x": 674,
+        "y": 652
+      },
+      "class": "mt-2 text-[13px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 309,
+        "w": 362,
+        "x": 1036,
+        "y": 428
+      },
+      "class": "card card-interactive flex h-full flex-col overflow-hidden",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-compress/",
+      "tag": "a",
+      "text": "PDF Featured 12.4 MB ↓ 3.2 MB Compress PDF Reduce PDF file size locally Open →"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1058,
+        "y": 623
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 147,
+        "x": 1087,
+        "y": 614
+      },
+      "class": "text-[21px] font-extrabold tracking-[-0.02em] text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "21px 800",
+      "tag": "h3",
+      "text": "Compress PDF"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 332,
+        "x": 1051,
+        "y": 652
+      },
+      "class": "mt-2 text-[13px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Reduce PDF file size locally"
+    },
+    {
+      "box": {
+        "h": 204,
+        "w": 1115,
+        "x": 283,
+        "y": 779
+      },
+      "color": "#2a2723",
+      "depth": 6,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 87,
+        "x": 283,
+        "y": 779
+      },
+      "class": "text-[24px] leading-none font-extrabold tracking-[-0.03em]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "24px 800",
+      "id": "cat-popular",
+      "tag": "h2",
+      "text": "Popular"
+    },
+    {
+      "box": {
+        "h": 166,
+        "w": 1115,
+        "x": 283,
+        "y": 817
+      },
+      "class": "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "grid",
+      "font": "14px 400",
+      "grid": "270.875px 270.875px 270.875px 270.875px",
+      "tag": "ul"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 86,
+        "w": 271,
+        "x": 283,
+        "y": 817
+      },
+      "class": "card card-interactive flex h-full items-start gap-3 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-split/",
+      "tag": "a",
+      "text": "Split PDF Split by ranges, every page or every N pages"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 305,
+        "y": 840
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 202,
+        "x": 337,
+        "y": 832
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 11,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Split PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 202,
+        "x": 337,
+        "y": 854
+      },
+      "class": "mt-0.5 line-clamp-2 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Split by ranges, every page or every N pages"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 86,
+        "w": 271,
+        "x": 564,
+        "y": 817
+      },
+      "class": "card card-interactive flex h-full items-start gap-3 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-unlock/",
+      "tag": "a",
+      "text": "Unlock PDF Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 586,
+        "y": 840
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 202,
+        "x": 618,
+        "y": 832
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 11,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Unlock PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 202,
+        "x": 618,
+        "y": 854
+      },
+      "class": "mt-0.5 line-clamp-2 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 86,
+        "w": 271,
+        "x": 846,
+        "y": 817
+      },
+      "class": "card card-interactive flex h-full items-start gap-3 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-to-images/",
+      "tag": "a",
+      "text": "PDF to Images Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 868,
+        "y": 840
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 202,
+        "x": 899,
+        "y": 832
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 11,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF to Images"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 202,
+        "x": 899,
+        "y": 854
+      },
+      "class": "mt-0.5 line-clamp-2 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 86,
+        "w": 271,
+        "x": 1127,
+        "y": 817
+      },
+      "class": "card card-interactive flex h-full items-start gap-3 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-redact/",
+      "tag": "a",
+      "text": "Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1149,
+        "y": 840
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 202,
+        "x": 1181,
+        "y": 832
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 11,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Redact PDF (secure)"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 202,
+        "x": 1181,
+        "y": 854
+      },
+      "class": "mt-0.5 line-clamp-2 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 69,
+        "w": 271,
+        "x": 283,
+        "y": 913
+      },
+      "class": "card card-interactive flex h-full items-start gap-3 p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/images-to-pdf/",
+      "tag": "a",
+      "text": "Images to PDF Combine images into a single PDF"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 305,
+        "y": 937
+      },
+      "color": "#111111",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 193,
+        "x": 337,
+        "y": 928
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 11,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Images to PDF"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 193,
+        "x": 337,
+        "y": 951
+      },
+      "class": "mt-0.5 line-clamp-2 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Combine images into a single PDF"
+    },
+    {
+      "box": {
+        "h": 2080,
+        "w": 1115,
+        "x": 283,
+        "y": 1024
+      },
+      "class": "space-y-4",
+      "color": "#2a2723",
+      "depth": 6,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 139,
+        "x": 283,
+        "y": 1029
+      },
+      "class": "text-[24px] leading-none font-extrabold tracking-[-0.03em]",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "24px 800",
+      "id": "cat-all",
+      "tag": "h2",
+      "text": "All PDF tools"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1185,
+        "y": 1034
+      },
+      "color": "#6e6a62",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 33,
+        "w": 224,
+        "x": 1174,
+        "y": 1024
+      },
+      "class": "jk-input w-full py-1.5 pl-8 pr-3 text-[12.5px]",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "13.5px 400",
+      "name": "",
+      "placeholder": "Filter 62 pdf tools...",
+      "tag": "input",
+      "type": "text"
+    },
+    {
+      "background": "#2a2723",
+      "box": {
+        "h": 27,
+        "w": 108,
+        "x": 318,
+        "y": 1071
+      },
+      "class": "rounded-[var(--r-sm)] border border-[var(--edge)] px-2.5 py-1 text-[12px] font-bold transition-colors bg-[#2a2723] text-",
+      "color": "#f7f5f0",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "Recommended"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 27,
+        "w": 65,
+        "x": 431,
+        "y": 1071
+      },
+      "class": "rounded-[var(--r-sm)] border border-[var(--edge)] px-2.5 py-1 text-[12px] font-bold transition-colors bg-[var(--surface)",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "Popular"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 27,
+        "w": 103,
+        "x": 501,
+        "y": 1071
+      },
+      "class": "rounded-[var(--r-sm)] border border-[var(--edge)] px-2.5 py-1 text-[12px] font-bold transition-colors bg-[var(--surface)",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "Recently used"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 27,
+        "w": 42,
+        "x": 609,
+        "y": 1071
+      },
+      "class": "rounded-[var(--r-sm)] border border-[var(--edge)] px-2.5 py-1 text-[12px] font-bold transition-colors bg-[var(--surface)",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "A–Z"
+    },
+    {
+      "background": "#2a2723",
+      "box": {
+        "h": 27,
+        "w": 58,
+        "x": 673,
+        "y": 1071
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] px-2.5 py-1 text-[12px] font-bold tra",
+      "color": "#f7f5f0",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "All 62"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 27,
+        "w": 137,
+        "x": 737,
+        "y": 1071
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] px-2.5 py-1 text-[12px] font-bold tra",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "Works with PDF 55"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 27,
+        "w": 144,
+        "x": 879,
+        "y": 1071
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] px-2.5 py-1 text-[12px] font-bold tra",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "Works with Image 4"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 27,
+        "w": 134,
+        "x": 1029,
+        "y": 1071
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] px-2.5 py-1 text-[12px] font-bold tra",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "Works with Text 2"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 27,
+        "w": 143,
+        "x": 1168,
+        "y": 1071
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] px-2.5 py-1 text-[12px] font-bold tra",
+      "color": "#4d4943",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "Works with HTML 2"
+    },
+    {
+      "box": {
+        "h": 1993,
+        "w": 1115,
+        "x": 283,
+        "y": 1112
+      },
+      "class": "grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "grid",
+      "font": "14px 400",
+      "grid": "270.875px 270.875px 270.875px 270.875px",
+      "tag": "ul"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 1112
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-editor/",
+      "tag": "a",
+      "text": "PDF PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 1159
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 72,
+        "x": 326,
+        "y": 1154
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Editor"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 1181
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Add text, images and signatures, fill forms, organize pages and redact PDFs"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 1112
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-studio/",
+      "tag": "a",
+      "text": "PDF PDF Studio Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 1159
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 76,
+        "x": 607,
+        "y": 1154
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Studio"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 579,
+        "y": 1181
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Organize, annotate, sign and watermark, all in one workspace"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 1112
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-compress/",
+      "tag": "a",
+      "text": "PDF Compress PDF Reduce PDF file size locally"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 1159
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 101,
+        "x": 889,
+        "y": 1154
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Compress PDF"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 861,
+        "y": 1181
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Reduce PDF file size locally"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 1112
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-split/",
+      "tag": "a",
+      "text": "PDF Split PDF Split by ranges, every page or every N pages"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 1159
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 62,
+        "x": 1170,
+        "y": 1154
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Split PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 1142,
+        "y": 1181
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Split by ranges, every page or every N pages"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 1239
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-unlock/",
+      "tag": "a",
+      "text": "PDF Unlock PDF Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 1286
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 79,
+        "x": 326,
+        "y": 1282
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Unlock PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 1308
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Remove a PDF’s password or printing/copying restrictions"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 1239
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-to-images/",
+      "tag": "a",
+      "text": "PDF PDF to Images Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 1286
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 98,
+        "x": 607,
+        "y": 1282
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF to Images"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 579,
+        "y": 1308
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Render pages to PNG or JPEG at any DPI"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 1239
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-redact/",
+      "tag": "a",
+      "text": "PDF Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 1286
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 140,
+        "x": 889,
+        "y": 1282
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Redact PDF (secure)"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 861,
+        "y": 1308
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Black out text so it’s truly removed, search or draw, then flatten"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 1239
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/images-to-pdf/",
+      "tag": "a",
+      "text": "PDF Images to PDF Combine images into a single PDF"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 1286
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 98,
+        "x": 1170,
+        "y": 1282
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Images to PDF"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 1142,
+        "y": 1308
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Combine images into a single PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 1366
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-viewer/",
+      "tag": "a",
+      "text": "PDF PDF Viewer Fast, private PDF reading with zoom and search"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 1413
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 80,
+        "x": 326,
+        "y": 1409
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Viewer"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 1435
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Fast, private PDF reading with zoom and search"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 1366
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-merge/",
+      "tag": "a",
+      "text": "PDF Merge PDF Combine multiple PDFs in any order"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 1413
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 75,
+        "x": 607,
+        "y": 1409
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Merge PDF"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 579,
+        "y": 1435
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Combine multiple PDFs in any order"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 1366
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-extract/",
+      "tag": "a",
+      "text": "PDF Extract Pages Pick pages and save them as a new PDF"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 1413
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 95,
+        "x": 889,
+        "y": 1409
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Extract Pages"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 861,
+        "y": 1435
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Pick pages and save them as a new PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 1366
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-delete-pages/",
+      "tag": "a",
+      "text": "PDF Delete Pages Remove unwanted pages"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 1413
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 90,
+        "x": 1170,
+        "y": 1409
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Delete Pages"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 1142,
+        "y": 1435
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Remove unwanted pages"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 100,
+        "w": 271,
+        "x": 283,
+        "y": 1494
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-reorder/",
+      "tag": "a",
+      "text": "PDF Reorder Pages Drag pages into a new order"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 1541
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 100,
+        "x": 326,
+        "y": 1536
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Reorder Pages"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 298,
+        "y": 1562
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Drag pages into a new order"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 100,
+        "w": 271,
+        "x": 564,
+        "y": 1494
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-rotate/",
+      "tag": "a",
+      "text": "PDF Rotate Pages Turn individual pages or all of them"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 1541
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 91,
+        "x": 607,
+        "y": 1536
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Rotate Pages"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 579,
+        "y": 1562
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Turn individual pages or all of them"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 100,
+        "w": 271,
+        "x": 846,
+        "y": 1494
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-duplicate/",
+      "tag": "a",
+      "text": "PDF Duplicate Pages Copy pages within a document"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 1541
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 112,
+        "x": 889,
+        "y": 1536
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Duplicate Pages"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 861,
+        "y": 1562
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Copy pages within a document"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 100,
+        "w": 271,
+        "x": 1127,
+        "y": 1494
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-reverse/",
+      "tag": "a",
+      "text": "PDF Reverse Pages Flip the page order"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 1541
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 102,
+        "x": 1170,
+        "y": 1536
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Reverse Pages"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 1142,
+        "y": 1562
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Flip the page order"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 100,
+        "w": 271,
+        "x": 283,
+        "y": 1604
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-organizer/",
+      "tag": "a",
+      "text": "PDF Page Organizer Visual page grid for any document"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 1651
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 106,
+        "x": 326,
+        "y": 1647
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Page Organizer"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 298,
+        "y": 1673
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Visual page grid for any document"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 100,
+        "w": 271,
+        "x": 564,
+        "y": 1604
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-annotate/",
+      "tag": "a",
+      "text": "PDF PDF Annotator Highlight, underline, draw and comment"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 1651
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 101,
+        "x": 607,
+        "y": 1647
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Annotator"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 579,
+        "y": 1673
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Highlight, underline, draw and comment"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 100,
+        "w": 271,
+        "x": 846,
+        "y": 1604
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-sign/",
+      "tag": "a",
+      "text": "PDF Sign PDF Draw or type a signature and place it"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 1651
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 62,
+        "x": 889,
+        "y": 1647
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Sign PDF"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 861,
+        "y": 1673
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Draw or type a signature and place it"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 100,
+        "w": 271,
+        "x": 1127,
+        "y": 1604
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-to-text/",
+      "tag": "a",
+      "text": "PDF PDF to Text Extract the text layer from every page"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 1651
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 78,
+        "x": 1170,
+        "y": 1647
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF to Text"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 1142,
+        "y": 1673
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Extract the text layer from every page"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 1715
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-inspector/",
+      "tag": "a",
+      "text": "PDF PDF Metadata View and edit title, author and document info"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 1762
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 97,
+        "x": 326,
+        "y": 1758
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Metadata"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 1784
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "View and edit title, author and document info"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 1715
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-remove-metadata/",
+      "tag": "a",
+      "text": "PDF Remove PDF Metadata Strip author, software and XMP metadata"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 1762
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 155,
+        "x": 607,
+        "y": 1758
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Remove PDF Metadata"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 579,
+        "y": 1784
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Strip author, software and XMP metadata"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 1715
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-size-analyzer/",
+      "tag": "a",
+      "text": "PDF PDF Size Analyzer See what makes a PDF large: images, fonts, pages"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 1762
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 126,
+        "x": 889,
+        "y": 1758
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Size Analyzer"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 861,
+        "y": 1784
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "See what makes a PDF large: images, fonts, pages"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 1715
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-watermark/",
+      "tag": "a",
+      "text": "PDF Add Watermark Stamp text diagonally across pages"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 1762
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 109,
+        "x": 1170,
+        "y": 1758
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Add Watermark"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 1142,
+        "y": 1784
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Stamp text diagonally across pages"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 1842
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-page-numbers/",
+      "tag": "a",
+      "text": "PDF Add Page Numbers Number pages with your choice of format and position"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 1889
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 133,
+        "x": 326,
+        "y": 1885
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Add Page Numbers"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 1911
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Number pages with your choice of format and position"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 1842
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-images/",
+      "tag": "a",
+      "text": "PDF Extract PDF Images Save the images embedded inside a PDF"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 1889
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 134,
+        "x": 607,
+        "y": 1885
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Extract PDF Images"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 579,
+        "y": 1911
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Save the images embedded inside a PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 1842
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-screenshot/",
+      "tag": "a",
+      "text": "PDF PDF Screenshot Capture a region of a page as a crisp PNG"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 1889
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 110,
+        "x": 889,
+        "y": 1885
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Screenshot"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 861,
+        "y": 1911
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Capture a region of a page as a crisp PNG"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 1842
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-delete-blank/",
+      "tag": "a",
+      "text": "PDF Remove Pages by Range Drop page ranges like 2-4, 9"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 1889
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 168,
+        "x": 1170,
+        "y": 1885
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Remove Pages by Range"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 1142,
+        "y": 1911
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Drop page ranges like 2-4, 9"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 1970
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-compare/",
+      "tag": "a",
+      "text": "PDF Compare PDFs Side-by-side, overlay, blink and difference views with per-page change scores"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 2017
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 102,
+        "x": 326,
+        "y": 2012
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Compare PDFs"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 2038
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Side-by-side, overlay, blink and difference views with per-page change scores"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 1970
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-header-footer/",
+      "tag": "a",
+      "text": "PDF PDF Header & Footer Add file name, dates and page numbers to the top and bottom"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 2017
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 141,
+        "x": 607,
+        "y": 2012
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Header & Footer"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 579,
+        "y": 2038
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Add file name, dates and page numbers to the top and bottom"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 1970
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-add-date/",
+      "tag": "a",
+      "text": "PDF Add Date to PDF Stamp today’s (or any) date on every page"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 2017
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 111,
+        "x": 889,
+        "y": 2012
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Add Date to PDF"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 861,
+        "y": 2038
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Stamp today’s (or any) date on every page"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 1970
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-bates/",
+      "tag": "a",
+      "text": "PDF Bates Numbering Sequential legal numbering like ACME-000001"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 2017
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 120,
+        "x": 1170,
+        "y": 2012
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Bates Numbering"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 1142,
+        "y": 2038
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Sequential legal numbering like ACME-000001"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 2097
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-flatten/",
+      "tag": "a",
+      "text": "PDF Flatten PDF Form Turn filled-in form fields into fixed page content"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 2144
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 117,
+        "x": 326,
+        "y": 2139
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Flatten PDF Form"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 2166
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Turn filled-in form fields into fixed page content"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 2097
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-structure/",
+      "tag": "a",
+      "text": "PDF PDF Structure Inspector Version, pages, fonts, attachments, color spaces and annotations"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 2144
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 166,
+        "x": 607,
+        "y": 2139
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Structure Inspector"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 579,
+        "y": 2166
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Version, pages, fonts, attachments, color spaces and annotations"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 2097
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-page-counter/",
+      "tag": "a",
+      "text": "PDF PDF Page Counter How many pages: plus paper sizes and orientation"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 2144
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 124,
+        "x": 889,
+        "y": 2139
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Page Counter"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 861,
+        "y": 2166
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "How many pages: plus paper sizes and orientation"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 2097
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-page-dimensions/",
+      "tag": "a",
+      "text": "PDF PDF Page Size & Orientation Exact size, paper name, rotation and boxes for every page"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 2144
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 192,
+        "x": 1170,
+        "y": 2139
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Page Size & Orientation"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 1142,
+        "y": 2166
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Exact size, paper name, rotation and boxes for every page"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 2224
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-version/",
+      "tag": "a",
+      "text": "PDF PDF Version Checker version, encryption, tagging and fast web view"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 2271
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 146,
+        "x": 326,
+        "y": 2267
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Version Checker"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 2293
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "version, encryption, tagging and fast web view"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 2224
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-fonts/",
+      "tag": "a",
+      "text": "PDF PDF Font Inspector Which fonts are used, embedded or substituted"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 2271
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 131,
+        "x": 607,
+        "y": 2267
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Font Inspector"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 579,
+        "y": 2293
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Which fonts are used, embedded or substituted"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 2224
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-attachments/",
+      "tag": "a",
+      "text": "PDF PDF Attachment Extractor List and save files embedded inside a PDF"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 2271
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 180,
+        "x": 889,
+        "y": 2267
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Attachment Extractor"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 861,
+        "y": 2293
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "List and save files embedded inside a PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 2224
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-color-space/",
+      "tag": "a",
+      "text": "PDF PDF Color Space Inspector color spaces (RGB, CMYK, gray) and annotation types"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 2271
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 184,
+        "x": 1170,
+        "y": 2267
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Color Space Inspector"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 1142,
+        "y": 2293
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "color spaces (RGB, CMYK, gray) and annotation types"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 2351
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/text-to-pdf/",
+      "tag": "a",
+      "text": "PDF Text to PDF Turn plain text into a clean, paginated PDF"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 2398
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 78,
+        "x": 326,
+        "y": 2394
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Text to PDF"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 298,
+        "y": 2420
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Turn plain text into a clean, paginated PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 2351
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/markdown-to-pdf/",
+      "tag": "a",
+      "text": "PDF Markdown to PDF Print Markdown as a styled PDF (any language)"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 2398
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 121,
+        "x": 607,
+        "y": 2394
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Markdown to PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 579,
+        "y": 2420
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Print Markdown as a styled PDF (any language)"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 2351
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/docx-to-pdf/",
+      "tag": "a",
+      "text": "PDF Word to PDF Convert Word documents (DOCX) to PDF with selectable text"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 2398
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 85,
+        "x": 889,
+        "y": 2394
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Word to PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 861,
+        "y": 2420
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Convert Word documents (DOCX) to PDF with selectable text"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 2351
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pptx-to-pdf/",
+      "tag": "a",
+      "text": "PDF PowerPoint to PDF Convert PowerPoint slides (PPTX) to a PDF, one slide per page"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 2398
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 127,
+        "x": 1170,
+        "y": 2394
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PowerPoint to PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 1142,
+        "y": 2420
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Convert PowerPoint slides (PPTX) to a PDF, one slide per page"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 2479
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/html-to-pdf/",
+      "tag": "a",
+      "text": "PDF HTML to PDF Print sanitized HTML as a PDF via your browser"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 2526
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 89,
+        "x": 326,
+        "y": 2521
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "HTML to PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 2547
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Print sanitized HTML as a PDF via your browser"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 2479
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-word-counter/",
+      "tag": "a",
+      "text": "PDF PDF Word Counter Words, characters, reading time and per-page counts"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 2526
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 127,
+        "x": 607,
+        "y": 2521
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Word Counter"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 579,
+        "y": 2547
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Words, characters, reading time and per-page counts"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 2479
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-to-html/",
+      "tag": "a",
+      "text": "PDF PDF to HTML Convert the text layer into simple semantic HTML"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 2526
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 89,
+        "x": 889,
+        "y": 2521
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF to HTML"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 861,
+        "y": 2547
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Convert the text layer into simple semantic HTML"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 2479
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-presentation/",
+      "tag": "a",
+      "text": "PDF PDF Presentation Mode Full-screen slides with keyboard navigation"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 2526
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 162,
+        "x": 1170,
+        "y": 2521
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Presentation Mode"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 1142,
+        "y": 2547
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Full-screen slides with keyboard navigation"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 2606
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-to-webp/",
+      "tag": "a",
+      "text": "PDF PDF to WebP Render pages as WebP images (where the browser supports it)"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 2653
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 88,
+        "x": 326,
+        "y": 2648
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF to WebP"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 2675
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Render pages as WebP images (where the browser supports it)"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 2606
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-to-jpg/",
+      "tag": "a",
+      "text": "PDF PDF to JPG Render pages as JPEG images"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 2653
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 75,
+        "x": 607,
+        "y": 2648
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF to JPG"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 579,
+        "y": 2675
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Render pages as JPEG images"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 2606
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-to-png/",
+      "tag": "a",
+      "text": "PDF PDF to PNG Render pages as lossless PNG images"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 2653
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 78,
+        "x": 889,
+        "y": 2648
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF to PNG"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 861,
+        "y": 2675
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Render pages as lossless PNG images"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 2606
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-extract-odd-even/",
+      "tag": "a",
+      "text": "PDF Extract Odd or Even Pages Split out odd or even pages (e.g. for duplex scans)"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 2653
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 182,
+        "x": 1170,
+        "y": 2648
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Extract Odd or Even Pages"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 1142,
+        "y": 2675
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Split out odd or even pages (e.g. for duplex scans)"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 2733
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-protect/",
+      "tag": "a",
+      "text": "PDF Protect PDF Encrypt a PDF with a password (AES-256)"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 2780
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 81,
+        "x": 326,
+        "y": 2776
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Protect PDF"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 298,
+        "y": 2802
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Encrypt a PDF with a password (AES-256)"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 2733
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-change-password/",
+      "tag": "a",
+      "text": "PDF Change PDF Password Replace the password or permissions of a protected PDF"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 2780
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 156,
+        "x": 607,
+        "y": 2776
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Change PDF Password"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 579,
+        "y": 2802
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Replace the password or permissions of a protected PDF"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 2733
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-restrict/",
+      "tag": "a",
+      "text": "PDF Restrict PDF Permissions Block copying, editing or printing without an open password"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 2780
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 174,
+        "x": 889,
+        "y": 2776
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Restrict PDF Permissions"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 861,
+        "y": 2802
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Block copying, editing or printing without an open password"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 2733
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-n-up/",
+      "tag": "a",
+      "text": "PDF N-up PDF (Pages per Sheet) Put 2, 4, 6, 9 or 16 pages on each sheet to save paper"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 2780
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 192,
+        "x": 1170,
+        "y": 2776
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "N-up PDF (Pages per Sheet)"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 1142,
+        "y": 2802
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Put 2, 4, 6, 9 or 16 pages on each sheet to save paper"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 2860
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-booklet/",
+      "tag": "a",
+      "text": "PDF PDF Booklet Maker Impose pages for printing and folding into a booklet"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 2907
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 130,
+        "x": 326,
+        "y": 2903
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "PDF Booklet Maker"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 2929
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Impose pages for printing and folding into a booklet"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 2860
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-crop/",
+      "tag": "a",
+      "text": "PDF Crop PDF Trim page margins, with automatic white-space detection"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 2907
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 64,
+        "x": 607,
+        "y": 2903
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Crop PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 579,
+        "y": 2929
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Trim page margins, with automatic white-space detection"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 846,
+        "y": 2860
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-resize/",
+      "tag": "a",
+      "text": "PDF Resize PDF Pages Scale pages to A4, Letter, A3, A5 or Legal"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 865,
+        "y": 2907
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 122,
+        "x": 889,
+        "y": 2903
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Resize PDF Pages"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 241,
+        "x": 861,
+        "y": 2929
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Scale pages to A4, Letter, A3, A5 or Legal"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 1127,
+        "y": 2860
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-margins/",
+      "tag": "a",
+      "text": "PDF Add Margins to PDF Add white space around pages for binding or notes"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1147,
+        "y": 2907
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 135,
+        "x": 1170,
+        "y": 2903
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Add Margins to PDF"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 1142,
+        "y": 2929
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Add white space around pages for binding or notes"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 283,
+        "y": 2988
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/pdf-interleave/",
+      "tag": "a",
+      "text": "PDF Merge Front & Back Scans Interleave two PDFs: front 1, back 1, front 2…"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 302,
+        "y": 3035
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 180,
+        "x": 326,
+        "y": 3030
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "Merge Front & Back Scans"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 298,
+        "y": 3056
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Interleave two PDFs: front 1, back 1, front 2…"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 117,
+        "w": 271,
+        "x": 564,
+        "y": 2988
+      },
+      "class": "card card-interactive flex h-full flex-col justify-between p-4",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:57393/tools/latex-editor/",
+      "tag": "a",
+      "text": "PDF LaTeX Editor Write LaTeX and compile real PDFs in your browser with TeX Live"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 584,
+        "y": 3035
+      },
+      "color": "#111111",
+      "depth": 13,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 86,
+        "x": 607,
+        "y": 3030
+      },
+      "class": "truncate text-[14px] font-extrabold text-[var(--ink)]",
+      "color": "#2a2723",
+      "depth": 12,
+      "font": "14px 800",
+      "tag": "h3",
+      "text": "LaTeX Editor"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 241,
+        "x": 579,
+        "y": 3056
+      },
+      "class": "mt-1.5 text-[12px] leading-snug text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Write LaTeX and compile real PDFs in your browser with TeX Live"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 1115,
+        "x": 283,
+        "y": 3165
+      },
+      "class": "text-[12px] font-bold text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 7,
+      "font": "12px 700",
+      "tag": "p",
+      "text": "Other categories"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 1115,
+        "x": 283,
+        "y": 3192
+      },
+      "class": "pt-6 md:pt-1",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 31,
+        "w": 1115,
+        "x": 283,
+        "y": 3195
+      },
+      "class": "flex flex-wrap items-center gap-2",
+      "color": "#2a2723",
+      "depth": 8,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 83,
+        "x": 283,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/images/",
+      "tag": "a",
+      "text": "Images 99"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 67,
+        "x": 373,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/data/",
+      "tag": "a",
+      "text": "Data 38"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 106,
+        "x": 446,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/developer/",
+      "tag": "a",
+      "text": "Developer 134"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 65,
+        "x": 559,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/text/",
+      "tag": "a",
+      "text": "Text 69"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 81,
+        "x": 631,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/design/",
+      "tag": "a",
+      "text": "Design 45"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 67,
+        "x": 719,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/files/",
+      "tag": "a",
+      "text": "Files 17"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 84,
+        "x": 793,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/utilities/",
+      "tag": "a",
+      "text": "Utilities 91"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 93,
+        "x": 884,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/business/",
+      "tag": "a",
+      "text": "Business 32"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 76,
+        "x": 985,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/social/",
+      "tag": "a",
+      "text": "Social 33"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 89,
+        "x": 1067,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/security/",
+      "tag": "a",
+      "text": "Security 36"
+    },
+    {
+      "background": "#fdfcf9",
+      "box": {
+        "h": 31,
+        "w": 76,
+        "x": 1164,
+        "y": 3195
+      },
+      "class": "inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-3 py-1.5 text-",
+      "color": "#4d4943",
+      "depth": 10,
+      "font": "12px 700",
+      "href": "http://127.0.0.1:57393/media/",
+      "tag": "a",
+      "text": "Media 41"
+    }
+  ],
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "text": "Skip to content LOCALKIT Search everything Ctrl K Home Recent Favorites Tools Images 99 PDF 62 PDF Editor PDF Studio Compress PDF Merge PDF All 62 → Data 38 Developer 134 Text 69 Design 45 Career 1 Files 17 Utilities 91 Business 32 Social 33 Security 36 Media 41 Buy me a coffee Contact Privacy Settings Home 02 / 12 · PDF Local 02 Category PDF tools Work with PDFs privately. Merge, split, organize, sign and convert. 62 tools Everything runs locally Featured PDF Featured SIGN HERE × PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs Open → PDF Featured 1 2 3 ↻ PDF Studio Organize, annotate, sign and watermark, all in one workspace Open → PDF Featured 12.4 MB ↓ 3.2 MB Compress PDF Reduce PDF file size locally Open → Popular Split PDF Split by ranges, every page or every N pages Unlock PDF Remove a PDF’s password or printing/copying restrictions PDF to Images Render pages to PNG or JPEG at any DPI Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten Images to PDF Combine images into a single PDF All PDF tools Sort Recommended Popular Recently used A–Z All 62 Works with PDF 55 Works with Image 4 Works with Text 2 Works with HTML 2 PDF PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs PDF PDF Studio Organize, annotate, sign and watermark, all in one workspace PDF Compress PDF Reduce PDF file size locally PDF Split PDF Split by ranges, every page or every N pages PDF Unlock PDF Remove a PDF’s password or printing/copying restrictions PDF PDF to Images Render pages to PNG or JPEG at any DPI PDF Redact PDF (secure) Black out text so it’s truly removed, search or draw, then flatten PDF Images to PDF Combine images into a single PDF PDF PDF Viewer Fast, private PDF reading with zoom and search PDF Merge PDF Combine multiple PDFs in any order PDF Extract Pages Pick pages and save them as a new PDF PDF Delete Pages Remove unwanted pages PDF Reorder Pages Drag pages into a new order PDF Rotate Pages Turn individual pages or all of them PDF Duplicate Pages Copy pages within a document PDF Reverse Pages Flip the page order PDF Page Organizer Visual page grid for any document PDF PDF Annotator Highlight, underline, draw and comment PDF Sign PDF Draw or type a signature and place it PDF PDF to Text Extract the text layer from every page PDF PDF Metadata View and edit title, author and document info PDF Remove PDF Metadata Strip author, software and XMP metadata PDF PDF Size Analyzer See what makes a PDF large: images, fonts, pages PDF Add Watermark Stamp text diagonally across pages PDF Add Page Numbers Number pages with your choice of format and position PDF Extract PDF Images Save the images embedded inside a PDF PDF PDF Screenshot Capture a region of a page as a crisp PNG PDF Remove Pages by Range Drop page ranges like 2-4, 9 PDF Compare PDFs Side-by-side, overlay, blink and difference views with per-page change scores PDF PDF Header & Footer Add file name, dates and page numbers to the top and bottom PDF Add Date to PDF Stamp today’s (or any) date on every page PDF Bates Numbering Sequential legal numbering like ACME-000001 PDF Flatten PDF Form Turn filled-in form fields into fixed page content PDF PDF Structure Inspector Version, pages, fonts, attachments, color spaces and annotations PDF PDF Page Counter How many pages: plus paper sizes and orientation PDF PDF Page Size & Orientation Exact size, paper name, rotation and boxes for every page PDF PDF Version Checker version, encryption, tagging and fast web view PDF PDF Font Inspector Which fonts are used, embedded or substituted PDF PDF Attachment Extractor List and save files embedded inside a PDF PDF PDF Color Space Inspector color spaces (RGB, CMYK, gray) and annotation types PDF Text to PDF Turn plain text into a clean, paginated PDF PDF Markdown to PDF Print Markdown as a styled PDF (any language) PDF Word to PDF Convert Word documents (DOCX) to PDF with selectable text PDF PowerPoint to PDF Convert PowerPoint slides (PPTX) to a PDF, one slide per page PDF HTML to PDF Print sanitized HTML as a PDF via your browser PDF PDF Word Counter Words, characters, reading time and per-page counts PDF PDF to HTML Convert the text layer into simple semantic HTML PDF PDF Presentation Mode Full-screen slides with keyboard navigation PDF PDF to WebP Render pages as WebP images (where the browser supports it) PDF PDF to JPG Render pages as JPEG images PDF PDF to PNG Render pages as lossless PNG images PDF Extract Odd or Even Pages Split out odd or even pages (e.g. for duplex scans) PDF Protect PDF Encrypt a PDF with a password (AES-256) PDF Change PDF Password Replace the password or permissions of a protected PDF PDF Restrict PDF Permissions Block copying, editing or printing without an open password PDF N-up PDF (Pages per Sheet) Put 2, 4, 6, 9 or 16 pages on each sheet to save paper PDF PDF Booklet Maker Impose pages for printing and folding into a booklet PDF Crop PDF Trim page margins, with automatic white-space detection PDF Resize PDF Pages Scale pages to A4, Letter, A3, A5 or Legal PDF Add Margins to PDF Add white space around pages for binding or notes PDF Merge Front & Back Scans Interleave two PDFs: front 1, back 1, front 2… PDF LaTeX Editor Write LaTeX and compile real PDFs in your browser with TeX Live Other categories Images 99 Data 38 Developer 134 Text 69 Design 45 Files 17 Utilities 91 Business 32 Social 33 Security 36 Media 41",
+  "title": "PDF Tools | Free, No Upload | LocalKit",
+  "unreadable_stylesheets": 0,
+  "url": "http://127.0.0.1:57393/pdf/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

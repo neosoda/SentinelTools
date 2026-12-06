@@ -1,0 +1,700 @@
+{
+  "id": "ev_ffb115d0aa8b6036ec651033cb65c55f26b3d3b1f109e5aa9b4bd2b2d55a110b",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:49674/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 86,
+      "images": 12,
+      "links": 252,
+      "outline": 777
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 216,
+          "value": "#fdfcf9"
+        },
+        {
+          "count": 32,
+          "value": "#282623bf"
+        },
+        {
+          "count": 28,
+          "value": "#d2c9f0"
+        },
+        {
+          "count": 25,
+          "value": "#f6dc84"
+        },
+        {
+          "count": 24,
+          "value": "#a9b5ef"
+        },
+        {
+          "count": 23,
+          "value": "#f3b1a8"
+        },
+        {
+          "count": 19,
+          "value": "#f1b3cb"
+        },
+        {
+          "count": 17,
+          "value": "#e2b1ec"
+        },
+        {
+          "count": 16,
+          "value": "#f4c79a"
+        },
+        {
+          "count": 15,
+          "value": "#d6ecaa"
+        },
+        {
+          "count": 13,
+          "value": "#2a272321"
+        },
+        {
+          "count": 12,
+          "value": "#aee3c6"
+        },
+        {
+          "count": 11,
+          "value": "#f2c0d6"
+        },
+        {
+          "count": 11,
+          "value": "#e0c7aa"
+        },
+        {
+          "count": 9,
+          "value": "#ffffff"
+        },
+        {
+          "count": 5,
+          "value": "#2a2723"
+        }
+      ],
+      "css_variables": {
+        "--accent": "#3554f5",
+        "--accent-fg": "#fff",
+        "--acid": "#d6ecaa",
+        "--active": "#1111111a",
+        "--blue": "#a9b5ef",
+        "--bw": "1px",
+        "--cat": "var(--yellow)",
+        "--cat-soft": "color-mix(in srgb,var(--cat) 22%,transparent)",
+        "--cat-tint": "color-mix(in srgb,var(--cat) 14%,var(--surface))",
+        "--color-black": "#000",
+        "--color-white": "#fff",
+        "--container-2xl": "42rem",
+        "--container-lg": "32rem",
+        "--container-md": "28rem",
+        "--container-sm": "24rem",
+        "--container-xl": "36rem",
+        "--container-xs": "20rem",
+        "--coral": "#f3b1a8",
+        "--cyan": "#a8dde3",
+        "--danger": "#d4291b",
+        "--danger-soft": "#d4291b1a",
+        "--default-font-family": "var(--font-sans)",
+        "--default-mono-font-family": "var(--font-mono)",
+        "--default-transition-duration": ".15s",
+        "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+        "--dur": ".18s",
+        "--dur-fast": ".12s",
+        "--dur-slow": ".24s",
+        "--ease": "cubic-bezier(.2,.8,.2,1)",
+        "--edge": "#2a272321",
+        "--edge-strong": "#2a27233d",
+        "--field": "#fff",
+        "--focus": "#3554f5",
+        "--font-display": "\"Inter Variable\",\"Helvetica Neue\",Arial,system-ui,sans-serif",
+        "--font-mono": "ui-monospace,\"SF Mono\",SFMono-Regular,\"JetBrains Mono\",Menlo,Consolas,monospace",
+        "--font-sans": "\"Inter Variable\",\"Helvetica Neue\",Arial,system-ui,sans-serif",
+        "--font-serif": "ui-serif,Georgia,Cambria,\"Times New Roman\",Times,serif",
+        "--font-weight-black": "900",
+        "--font-weight-bold": "700",
+        "--font-weight-extrabold": "800",
+        "--font-weight-medium": "500",
+        "--font-weight-semibold": "600",
+        "--header-height": "56px",
+        "--hover": "#2a27230a",
+        "--ink": "#2a2723",
+        "--ink-2": "#4d4943",
+        "--ink-3": "#6e6a62",
+        "--ink-4": "#9e998f",
+        "--ink-rgb": "42 39 35",
+        "--lavender": "#d2c9f0",
+        "--leading-relaxed": "1.625",
+        "--leading-snug": "1.375",
+        "--leading-tight": "1.25",
+        "--line-mid": "#2a272329",
+        "--line-soft": "#2a272314",
+        "--magenta": "#e2b1ec",
+        "--mint": "#aee3c6",
+        "--on-cat": "#111",
+        "--orange": "#f4c79a",
+        "--paper": "#f7f5f0",
+        "--paper-2": "#f2efe8",
+        "--pink": "#f2c0d6",
+        "--r": "10px",
+        "--r-lg": "14px",
+        "--r-sm": "6px",
+        "--radius-md": ".375rem",
+        "--rose": "#f1b3cb",
+        "--sh": "0 1px 2px #2a27230d,0 4px 14px #2a27230f",
+        "--sh-lg": "0 2px 4px #2a27230d,0 12px 28px #2a272314",
+        "--sh-sm": "0 1px 2px #2a27230f",
+        "--sh-xl": "0 4px 8px #2a27230f,0 20px 44px #2a27231a",
+        "--shadow-color": "#2a27231a",
+        "--sidebar-width": "248px",
+        "--spacing": ".25rem",
+        "--success": "#12804a",
+        "--success-soft": "#12804a1f",
+        "--surface": "#fdfcf9",
+        "--surface-2": "#efebe3",
+        "--syn-comment": "#77736a",
+        "--syn-fn": "#00707f",
+        "--syn-key": "#2f4fe0",
+        "--syn-keyword": "#9b21b8",
+        "--syn-number": "#b04a00",
+        "--syn-string": "#17733a",
+        "--tan": "#e0c7aa",
+        "--text-xs": ".75rem",
+        "--text-xs--line-height": "calc(1 / .75)",
+        "--tracking-tight": "-.025em",
+        "--tracking-wide": ".025em",
+        "--tracking-wider": ".05em",
+        "--warning": "#9a6500",
+        "--warning-soft": "#9a65001f",
+        "--yellow": "#f6dc84"
+      },
+      "font_faces": [
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "Inter Variable",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "family": "KaTeX_AMS",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Caligraphic",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "KaTeX_Caligraphic",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Fraktur",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "KaTeX_Fraktur",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Main",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "KaTeX_Main",
+          "status": "unloaded",
+          "style": "italic",
+          "weight": "700"
+        },
+        {
+          "family": "KaTeX_Main",
+          "status": "unloaded",
+          "style": "italic",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Main",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Math",
+          "status": "unloaded",
+          "style": "italic",
+          "weight": "700"
+        },
+        {
+          "family": "KaTeX_Math",
+          "status": "unloaded",
+          "style": "italic",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_SansSerif",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "KaTeX_SansSerif",
+          "status": "unloaded",
+          "style": "italic",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_SansSerif",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Script",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Size1",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Size2",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Size3",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Size4",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "KaTeX_Typewriter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 152,
+          "value": "12.5px"
+        },
+        {
+          "count": 113,
+          "value": "14px"
+        },
+        {
+          "count": 90,
+          "value": "11.5px"
+        },
+        {
+          "count": 60,
+          "value": "12px"
+        },
+        {
+          "count": 45,
+          "value": "11px"
+        },
+        {
+          "count": 43,
+          "value": "13.5px"
+        },
+        {
+          "count": 39,
+          "value": "13px"
+        },
+        {
+          "count": 25,
+          "value": "21px"
+        },
+        {
+          "count": 23,
+          "value": "9.5px"
+        },
+        {
+          "count": 17,
+          "value": "14.5px"
+        },
+        {
+          "count": 14,
+          "value": "24px"
+        },
+        {
+          "count": 13,
+          "value": "10.5px"
+        },
+        {
+          "count": 7,
+          "value": "8.5px"
+        },
+        {
+          "count": 5,
+          "value": "16px"
+        },
+        {
+          "count": 4,
+          "value": "10px"
+        },
+        {
+          "count": 3,
+          "value": "9px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 195,
+          "value": "800"
+        },
+        {
+          "count": 183,
+          "value": "400"
+        },
+        {
+          "count": 170,
+          "value": "700"
+        },
+        {
+          "count": 109,
+          "value": "600"
+        },
+        {
+          "count": 3,
+          "value": "900"
+        },
+        {
+          "count": 1,
+          "value": "500"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 564,
+          "value": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif"
+        },
+        {
+          "count": 97,
+          "value": "ui-monospace, \"SF Mono\", SFMono-Regular, \"JetBrains Mono\", Menlo, Consolas, monospace"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 14,
+          "value": "576px"
+        },
+        {
+          "count": 1,
+          "value": "1320px"
+        },
+        {
+          "count": 1,
+          "value": "544px"
+        },
+        {
+          "count": 1,
+          "value": "448px"
+        },
+        {
+          "count": 1,
+          "value": "320px"
+        },
+        {
+          "count": 1,
+          "value": "190px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 176,
+          "value": "14px"
+        },
+        {
+          "count": 116,
+          "value": "5px"
+        },
+        {
+          "count": 78,
+          "value": "6px"
+        },
+        {
+          "count": 69,
+          "value": "9999px"
+        },
+        {
+          "count": 56,
+          "value": "4px"
+        },
+        {
+          "count": 22,
+          "value": "8px"
+        },
+        {
+          "count": 9,
+          "value": "3px"
+        },
+        {
+          "count": 1,
+          "value": "12px"
+        },
+        {
+          "count": 1,
+          "value": "10px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 173,
+          "value": "rgba(42, 39, 35, 0.05) 0px 1px 2px 0px, rgba(42, 39, 35, 0.06) 0px 4px 14px 0px"
+        },
+        {
+          "count": 57,
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.06) 0px 1px 2px 0px"
+        },
+        {
+          "count": 2,
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.1) 1px 1px 0px 0px"
+        },
+        {
+          "count": 2,
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.1) 1.5px 1.5px 0px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.05) 0px 1px 2px 0px, rgba(42, 39, 35, 0.06) 0px 4px 14px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 704,
+          "value": "16px"
+        },
+        {
+          "count": 370,
+          "value": "8px"
+        },
+        {
+          "count": 252,
+          "value": "10px"
+        },
+        {
+          "count": 200,
+          "value": "6px"
+        },
+        {
+          "count": 173,
+          "value": "12px"
+        },
+        {
+          "count": 139,
+          "value": "14px"
+        },
+        {
+          "count": 93,
+          "value": "2px"
+        },
+        {
+          "count": 92,
+          "value": "4px"
+        },
+        {
+          "count": 68,
+          "value": "20px"
+        },
+        {
+          "count": 30,
+          "value": "32px"
+        },
+        {
+          "count": 17,
+          "value": "24px"
+        },
+        {
+          "count": 17,
+          "value": "56px"
+        },
+        {
+          "count": 6,
+          "value": "40px"
+        },
+        {
+          "count": 4,
+          "value": "-1px"
+        },
+        {
+          "count": 4,
+          "value": "3px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 298,
+          "value": "#2a2723"
+        },
+        {
+          "count": 287,
+          "value": "#6e6a62"
+        },
+        {
+          "count": 47,
+          "value": "#4d4943"
+        },
+        {
+          "count": 25,
+          "value": "#111111"
+        },
+        {
+          "count": 2,
+          "value": "#f7f5f0"
+        },
+        {
+          "count": 2,
+          "value": "#3a372f"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\PROJETS\\JELLY\\checks\\round-4",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 900,
+        "sha256": "ca018bc353f4c8997fa31e9a3bce889238dee8df080b05e0d2c312b7d723ea7c",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 900,
+        "sha256": "5ee071d1a0e1c10f21568f2ab024bcb916e84da54482c1efa0e1b42c42d7f67d",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 900,
+        "sha256": "54fc8594665cdb50e95c1fbad114ec0c7e94d63d0ccf6ff45ddb6c73707644cf",
+        "width": 390
+      }
+    ],
+    "title": "LocalKit: 540+ Free Online Tools, No Upload",
+    "url": "http://127.0.0.1:49674/"
+  },
+  "summary": "Captured http://127.0.0.1:49674/: 3 screenshot(s), 777 outline items, 86 headings, 12 images, 252 links, 0 forms → C:\\PROJETS\\JELLY\\checks\\round-4.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:49674/"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\PROJETS\\JELLY\\checks\\round-4"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,2391 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 1,
+      "main": 1,
+      "navigation": 2
+    },
+    "lang": "en",
+    "unnamed_controls": 1,
+    "unnamed_examples": [
+      "a.ms-0.5"
+    ]
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://jellykit.site/_next/static/media/inter-latin-opsz-normal.34fk6-9m1aguk.woff2"
+    ],
+    "images": [],
+    "inline_scripts": 4,
+    "requests": [
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://jellykit.site/_next/static/chunks/1q62xz37vzreo.css"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://jellykit.site/_next/static/chunks/3p7gnnvnrg033.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/0orbntuk79rbk.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/2ry38hiwbkyv7.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/turbopack-1cjz8nyjp9_8g.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/42g4keemyscee.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/3qyj6223gkpvi.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/2rd76d3o6804c.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/14e91sw76wfsf.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/22wp9qqj869pr.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/1zme0pwsddiwy.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/2u0-zdb85kcy1.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/3c8v9t-unecm8.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/0mgkeu9orylvf.js"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://analytics.jellykit.site/script.js"
+      },
+      {
+        "bytes": 300,
+        "type": "link",
+        "url": "https://jellykit.site/manifest.webmanifest"
+      },
+      {
+        "bytes": 0,
+        "type": "css",
+        "url": "https://jellykit.site/_next/static/media/inter-latin-opsz-normal.34fk6-9m1aguk.woff2"
+      },
+      {
+        "bytes": 300,
+        "type": "other",
+        "url": "https://jellykit.site/icon.svg"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://analytics.jellykit.site/api/send"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/recent/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/favorites/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/images/"
+      },
+      {
+        "bytes": 512,
+        "type": "fetch",
+        "url": "https://jellykit.site/favorites/__next._tree.txt"
+      },
+      {
+        "bytes": 510,
+        "type": "fetch",
+        "url": "https://jellykit.site/recent/__next._tree.txt"
+      },
+      {
+        "bytes": 655,
+        "type": "fetch",
+        "url": "https://jellykit.site/images/__next._tree.txt"
+      },
+      {
+        "bytes": 498,
+        "type": "fetch",
+        "url": "https://jellykit.site/__next._tree.txt"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/career/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/contact/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/privacy/"
+      },
+      {
+        "bytes": 300,
+        "type": "fetch",
+        "url": "https://jellykit.site/settings/"
+      },
+      {
+        "bytes": 511,
+        "type": "fetch",
+        "url": "https://jellykit.site/contact/__next._tree.txt"
+      },
+      {
+        "bytes": 511,
+        "type": "fetch",
+        "url": "https://jellykit.site/settings/__next._tree.txt"
+      },
+      {
+        "bytes": 534,
+        "type": "fetch",
+        "url": "https://jellykit.site/career/__next._tree.txt"
+      },
+      {
+        "bytes": 512,
+        "type": "fetch",
+        "url": "https://jellykit.site/privacy/__next._tree.txt"
+      },
+      {
+        "bytes": 3403,
+        "type": "fetch",
+        "url": "https://jellykit.site/__next.__PAGE__.txt"
+      },
+      {
+        "bytes": 300,
+        "type": "link",
+        "url": "https://jellykit.site/sponsors/clave.png"
+      },
+      {
+        "bytes": 2756,
+        "type": "fetch",
+        "url": "https://jellykit.site/recent/__next.recent.__PAGE__.txt"
+      },
+      {
+        "bytes": 2805,
+        "type": "fetch",
+        "url": "https://jellykit.site/favorites/__next.favorites.__PAGE__.txt"
+      },
+      {
+        "bytes": 3070,
+        "type": "fetch",
+        "url": "https://jellykit.site/images/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/0ejfx90ft42q6.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/03_nylhfnz023.js"
+      },
+      {
+        "bytes": 3071,
+        "type": "fetch",
+        "url": "https://jellykit.site/pdf/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3059,
+        "type": "fetch",
+        "url": "https://jellykit.site/data/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3088,
+        "type": "fetch",
+        "url": "https://jellykit.site/developer/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/36rz85r30p5l_.js"
+      },
+      {
+        "bytes": 3038,
+        "type": "fetch",
+        "url": "https://jellykit.site/text/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3069,
+        "type": "fetch",
+        "url": "https://jellykit.site/design/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3719,
+        "type": "fetch",
+        "url": "https://jellykit.site/career/__next.career.__PAGE__.txt"
+      },
+      {
+        "bytes": 3069,
+        "type": "fetch",
+        "url": "https://jellykit.site/files/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3081,
+        "type": "fetch",
+        "url": "https://jellykit.site/utilities/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3090,
+        "type": "fetch",
+        "url": "https://jellykit.site/business/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3087,
+        "type": "fetch",
+        "url": "https://jellykit.site/social/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3083,
+        "type": "fetch",
+        "url": "https://jellykit.site/security/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 3073,
+        "type": "fetch",
+        "url": "https://jellykit.site/media/__next.$d$category.__PAGE__.txt"
+      },
+      {
+        "bytes": 4312,
+        "type": "fetch",
+        "url": "https://jellykit.site/contact/__next.contact.__PAGE__.txt"
+      },
+      {
+        "bytes": 2820,
+        "type": "fetch",
+        "url": "https://jellykit.site/privacy/__next.privacy.__PAGE__.txt"
+      },
+      {
+        "bytes": 2758,
+        "type": "fetch",
+        "url": "https://jellykit.site/settings/__next.settings.__PAGE__.txt"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/28njvhsp8gr8s.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://jellykit.site/_next/static/chunks/2td_grddv_4rq.js"
+      }
+    ],
+    "scripts": [
+      "https://jellykit.site/_next/static/chunks/0orbntuk79rbk.js",
+      "https://jellykit.site/_next/static/chunks/2ry38hiwbkyv7.js",
+      "https://jellykit.site/_next/static/chunks/3qyj6223gkpvi.js",
+      "https://jellykit.site/_next/static/chunks/turbopack-1cjz8nyjp9_8g.js",
+      "https://jellykit.site/_next/static/chunks/42g4keemyscee.js",
+      "https://jellykit.site/_next/static/chunks/14e91sw76wfsf.js",
+      "https://jellykit.site/_next/static/chunks/2rd76d3o6804c.js",
+      "https://jellykit.site/_next/static/chunks/1zme0pwsddiwy.js",
+      "https://jellykit.site/_next/static/chunks/22wp9qqj869pr.js",
+      "https://jellykit.site/_next/static/chunks/2u0-zdb85kcy1.js",
+      "https://jellykit.site/_next/static/chunks/0mgkeu9orylvf.js",
+      "https://jellykit.site/_next/static/chunks/3c8v9t-unecm8.js",
+      "https://jellykit.site/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "https://jellykit.site/_next/static/chunks/0ejfx90ft42q6.js",
+      "https://jellykit.site/_next/static/chunks/03_nylhfnz023.js",
+      "https://jellykit.site/_next/static/chunks/36rz85r30p5l_.js",
+      "https://jellykit.site/_next/static/chunks/28njvhsp8gr8s.js",
+      "https://jellykit.site/_next/static/chunks/2td_grddv_4rq.js",
+      "https://jellykit.site/_next/static/chunks/3p7gnnvnrg033.js",
+      "https://analytics.jellykit.site/script.js"
+    ],
+    "stylesheets": [
+      "https://jellykit.site/_next/static/chunks/1q62xz37vzreo.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 576,
+      "query": "min-width 576px"
+    },
+    {
+      "count": 3,
+      "px": 640,
+      "query": "min-width 640px"
+    },
+    {
+      "count": 3,
+      "px": 768,
+      "query": "min-width 768px"
+    },
+    {
+      "count": 3,
+      "px": 1024,
+      "query": "min-width 1024px"
+    },
+    {
+      "count": 2,
+      "px": 1280,
+      "query": "min-width 1280px"
+    },
+    {
+      "count": 1,
+      "px": 1536,
+      "query": "min-width 1536px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 4,
+        "value": "#fdfcf9"
+      },
+      {
+        "count": 3,
+        "value": "#f6dc84"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "#aee3c6"
+      },
+      {
+        "count": 1,
+        "value": "#f7f5f0"
+      },
+      {
+        "count": 1,
+        "value": "#f2efe8"
+      },
+      {
+        "count": 1,
+        "value": "#2a2723"
+      },
+      {
+        "count": 1,
+        "value": "#a9b5ef"
+      },
+      {
+        "count": 1,
+        "value": "#f3b1a8"
+      },
+      {
+        "count": 1,
+        "value": "#d6ecaa"
+      },
+      {
+        "count": 1,
+        "value": "#d2c9f0"
+      },
+      {
+        "count": 1,
+        "value": "#f2c0d6"
+      },
+      {
+        "count": 1,
+        "value": "#7fd8ff"
+      },
+      {
+        "count": 1,
+        "value": "#f4c79a"
+      },
+      {
+        "count": 1,
+        "value": "#e0c7aa"
+      },
+      {
+        "count": 1,
+        "value": "#f1b3cb"
+      }
+    ],
+    "css_variables": {
+      "--accent": "#3554f5",
+      "--accent-fg": "#fff",
+      "--acid": "#d6ecaa",
+      "--active": "#1111111a",
+      "--animate-pulse": "pulse 2s cubic-bezier(.4, 0, .6, 1) infinite",
+      "--animate-spin": "spin 1s linear infinite",
+      "--aspect-video": "16 / 9",
+      "--blue": "#a9b5ef",
+      "--bw": "1px",
+      "--cat": "var(--yellow)",
+      "--cat-soft": "color-mix(in srgb, var(--cat) 22%, transparent)",
+      "--cat-tint": "color-mix(in srgb, var(--cat) 14%, var(--surface))",
+      "--color-black": "#000",
+      "--color-white": "#fff",
+      "--container-2xl": "42rem",
+      "--container-3xl": "48rem",
+      "--container-4xl": "56rem",
+      "--container-6xl": "72rem",
+      "--container-lg": "32rem",
+      "--container-md": "28rem",
+      "--container-sm": "24rem",
+      "--container-xl": "36rem",
+      "--container-xs": "20rem",
+      "--coral": "#f3b1a8",
+      "--cyan": "#a8dde3",
+      "--danger": "#d4291b",
+      "--danger-soft": "#d4291b1a",
+      "--default-font-family": "var(--font-sans)",
+      "--default-mono-font-family": "var(--font-mono)",
+      "--default-transition-duration": ".15s",
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--dur": ".18s",
+      "--dur-fast": ".12s",
+      "--dur-slow": ".24s",
+      "--ease": "cubic-bezier(.2, .8, .2, 1)",
+      "--edge": "#2a272321",
+      "--edge-strong": "#2a27233d",
+      "--field": "#fff",
+      "--focus": "#3554f5",
+      "--font-display": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
+      "--font-mono": "ui-monospace, \"SF Mono\", SFMono-Regular, \"JetBrains Mono\", Menlo, Consolas, monospace",
+      "--font-sans": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
+      "--font-serif": "ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif",
+      "--font-weight-black": "900",
+      "--font-weight-bold": "700",
+      "--font-weight-extrabold": "800",
+      "--font-weight-medium": "500",
+      "--font-weight-normal": "400",
+      "--font-weight-semibold": "600",
+      "--header-height": "56px",
+      "--hover": "#2a27230a",
+      "--ink": "#2a2723",
+      "--ink-2": "#4d4943",
+      "--ink-3": "#6e6a62",
+      "--ink-4": "#9e998f",
+      "--ink-rgb": "42 39 35",
+      "--lavender": "#d2c9f0",
+      "--leading-relaxed": "1.625",
+      "--leading-snug": "1.375",
+      "--leading-tight": "1.25",
+      "--lightningcss-dark": "",
+      "--lightningcss-light": "initial",
+      "--line-mid": "#2a272329",
+      "--line-soft": "#2a272314",
+      "--magenta": "#e2b1ec",
+      "--mint": "#aee3c6",
+      "--on-cat": "#111",
+      "--orange": "#f4c79a",
+      "--paper": "#f7f5f0",
+      "--paper-2": "#f2efe8",
+      "--pink": "#f2c0d6",
+      "--r": "10px",
+      "--r-lg": "14px",
+      "--r-sm": "6px",
+      "--rose": "#f1b3cb",
+      "--sh": "0 1px 2px #2a27230d, 0 4px 14px #2a27230f",
+      "--sh-lg": "0 2px 4px #2a27230d, 0 12px 28px #2a272314",
+      "--sh-sm": "0 1px 2px #2a27230f",
+      "--sh-xl": "0 4px 8px #2a27230f, 0 20px 44px #2a27231a",
+      "--shadow-color": "#2a27231a",
+      "--sidebar-width": "248px",
+      "--spacing": ".25rem",
+      "--success": "#12804a",
+      "--success-soft": "#12804a1f",
+      "--surface": "#fdfcf9",
+      "--surface-2": "#efebe3",
+      "--syn-comment": "#77736a",
+      "--syn-fn": "#00707f",
+      "--syn-key": "#2f4fe0",
+      "--syn-keyword": "#9b21b8",
+      "--syn-number": "#b04a00",
+      "--syn-string": "#17733a",
+      "--tan": "#e0c7aa",
+      "--text-2xl--line-height": "calc(2 / 1.5)",
+      "--text-3xl": "1.875rem",
+      "--text-3xl--line-height": "calc(2.25 / 1.875)",
+      "--text-5xl": "3rem",
+      "--text-5xl--line-height": "1",
+      "--text-6xl": "3.75rem",
+      "--text-6xl--line-height": "1",
+      "--text-7xl": "4.5rem",
+      "--text-7xl--line-height": "1",
+      "--text-8xl": "6rem",
+      "--text-8xl--line-height": "1",
+      "--text-base--line-height": "calc(1.5 / 1)",
+      "--text-lg": "17px",
+      "--text-lg--line-height": "calc(1.75 / 1.125)",
+      "--text-sm--line-height": "calc(1.25 / .875)",
+      "--text-xl--line-height": "calc(1.75 / 1.25)",
+      "--text-xs--line-height": "calc(1 / .75)",
+      "--tracking-normal": "0em",
+      "--tracking-tight": "-.025em",
+      "--tracking-tighter": "-.05em",
+      "--tracking-wide": ".025em",
+      "--tracking-wider": ".05em",
+      "--tracking-widest": ".1em",
+      "--warning": "#9a6500",
+      "--warning-soft": "#9a65001f",
+      "--yellow": "#f6dc84"
+    },
+    "font_faces": [
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Inter Variable",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "100 900"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 18,
+        "value": "13.5px"
+      },
+      {
+        "count": 13,
+        "value": "11px"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "17px"
+      },
+      {
+        "count": 2,
+        "value": "10.5px"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "80px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 33,
+        "value": "700"
+      },
+      {
+        "count": 7,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 31,
+        "value": "\"Inter Variable\", \"Helvetica Neue\", Arial, system-ui, sans-serif"
+      },
+      {
+        "count": 15,
+        "value": "ui-monospace, \"SF Mono\", SFMono-Regular, \"JetBrains Mono\", Menlo, Consolas, monospace"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "1180px"
+      },
+      {
+        "count": 1,
+        "value": "672px"
+      },
+      {
+        "count": 1,
+        "value": "512px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 51,
+        "value": "4px"
+      },
+      {
+        "count": 2,
+        "value": "3px"
+      },
+      {
+        "count": 1,
+        "value": "9999px"
+      },
+      {
+        "count": 1,
+        "value": "14px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 3,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.06) 0px 1px 2px 0px"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.1) 1.5px 1.5px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(42, 39, 35, 0.05) 0px 1px 2px 0px, rgba(42, 39, 35, 0.06) 0px 4px 14px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 41,
+        "value": "10px"
+      },
+      {
+        "count": 29,
+        "value": "8px"
+      },
+      {
+        "count": 15,
+        "value": "4px"
+      },
+      {
+        "count": 11,
+        "value": "12px"
+      },
+      {
+        "count": 7,
+        "value": "2px"
+      },
+      {
+        "count": 7,
+        "value": "6px"
+      },
+      {
+        "count": 5,
+        "value": "40px"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 4,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "-1px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "96px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 38,
+        "value": "#2a2723"
+      },
+      {
+        "count": 5,
+        "value": "#6e6a62"
+      },
+      {
+        "count": 2,
+        "value": "#111111"
+      },
+      {
+        "count": 1,
+        "value": "#f7f5f0"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Recent"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#f2efe8",
+          "h": 900,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 248,
+          "y": 0
+        },
+        {
+          "h": 690,
+          "pad": [
+            0,
+            12,
+            16,
+            12
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 247,
+          "y": 116
+        },
+        {
+          "gap": 4,
+          "h": 29,
+          "pad": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 223,
+          "y": 861
+        },
+        {
+          "column": {
+            "max_w": 1180,
+            "pad": [
+              40,
+              40
+            ],
+            "w": 1180,
+            "x": 254
+          },
+          "h": 900,
+          "heading": "Recent",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 1192,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 672,
+            "x": 294
+          },
+          "gap": 24,
+          "h": 180,
+          "heading": "Recent",
+          "pad": [
+            0,
+            0,
+            24,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1100,
+          "y": 104
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 12,
+        "h1": 80,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#f2efe8",
+          "h": 900,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 248,
+          "y": 0
+        },
+        {
+          "h": 690,
+          "pad": [
+            0,
+            12,
+            16,
+            12
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 247,
+          "y": 116
+        },
+        {
+          "gap": 4,
+          "h": 29,
+          "pad": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 223,
+          "y": 861
+        },
+        {
+          "column": {
+            "max_w": 1180,
+            "pad": [
+              40,
+              40
+            ],
+            "w": 520,
+            "x": 248
+          },
+          "h": 900,
+          "heading": "Recent",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 520,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 440,
+            "x": 288
+          },
+          "gap": 24,
+          "h": 203,
+          "heading": "Recent",
+          "pad": [
+            0,
+            0,
+            24,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 440,
+          "y": 104
+        }
+      ],
+      "page_h": 900,
+      "page_w": 768,
+      "type": {
+        "body": 12,
+        "h1": 80,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#fdfcf9",
+          "gap": 8,
+          "h": 56,
+          "pad": [
+            0,
+            16,
+            0,
+            16
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1180,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 780,
+          "heading": "Recent",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 390,
+          "y": 56
+        },
+        {
+          "column": {
+            "max_w": 672,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "gap": 24,
+          "h": 203,
+          "heading": "Recent",
+          "pad": [
+            0,
+            0,
+            24,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 358,
+          "y": 88
+        },
+        {
+          "background": "#fdfcf9",
+          "h": 64,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 5,
+          "tag": "nav",
+          "w": 390,
+          "y": 836
+        }
+      ],
+      "page_h": 900,
+      "page_w": 390,
+      "type": {
+        "body": 17,
+        "h1": 52,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://jellykit.site/recent/#main",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "JELLYKIT"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "Home"
+    },
+    {
+      "href": "https://jellykit.site/recent/",
+      "text": "Recent"
+    },
+    {
+      "href": "https://jellykit.site/favorites/",
+      "text": "Favorites"
+    },
+    {
+      "href": "https://jellykit.site/images/",
+      "text": "Images 99"
+    },
+    {
+      "href": "https://jellykit.site/pdf/",
+      "text": "PDF 62"
+    },
+    {
+      "href": "https://jellykit.site/data/",
+      "text": "Data 38"
+    },
+    {
+      "href": "https://jellykit.site/developer/",
+      "text": "Developer 134"
+    },
+    {
+      "href": "https://jellykit.site/text/",
+      "text": "Text 69"
+    },
+    {
+      "href": "https://jellykit.site/design/",
+      "text": "Design 45"
+    },
+    {
+      "href": "https://jellykit.site/career/",
+      "text": "Career 1"
+    },
+    {
+      "href": "https://jellykit.site/career/",
+      "text": ""
+    },
+    {
+      "href": "https://jellykit.site/files/",
+      "text": "Files 17"
+    },
+    {
+      "href": "https://jellykit.site/utilities/",
+      "text": "Utilities 91"
+    },
+    {
+      "href": "https://jellykit.site/business/",
+      "text": "Business 32"
+    },
+    {
+      "href": "https://jellykit.site/social/",
+      "text": "Social 33"
+    },
+    {
+      "href": "https://jellykit.site/security/",
+      "text": "Security 36"
+    },
+    {
+      "href": "https://jellykit.site/media/",
+      "text": "Media 41"
+    },
+    {
+      "href": "https://buymeacoffee.com/abhinavxj",
+      "text": "Buy me a coffee"
+    },
+    {
+      "href": "https://jellykit.site/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "https://jellykit.site/privacy/",
+      "text": "Privacy"
+    },
+    {
+      "href": "https://jellykit.site/settings/",
+      "text": "Settings"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "Jellykit"
+    },
+    {
+      "href": "https://buymeacoffee.com/abhinavxj",
+      "text": "Buy me a coffee"
+    },
+    {
+      "href": "https://jellykit.site/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "Drop something on the dashboard →"
+    },
+    {
+      "href": "https://jellykit.site/",
+      "text": "Home"
+    },
+    {
+      "href": "https://jellykit.site/recent/",
+      "text": "Recent"
+    },
+    {
+      "href": "https://jellykit.site/settings/",
+      "text": "Settings"
+    }
+  ],
+  "meta": {
+    "description": "543 free online tools for PDFs, images, video, design, code, data and more. No sign-up, no upload: everything runs in your browser.",
+    "icons": [
+      "https://jellykit.site/icon.svg"
+    ],
+    "og_image": "https://jellykit.site/og.png",
+    "og_title": "Jellykit: 540+ Free Online Tools, No Upload",
+    "theme_color": "#f4f0e8"
+  },
+  "outline": [
+    {
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": -1,
+        "y": -1
+      },
+      "class": "sr-only focus:not-sr-only focus:fixed focus:top-2 focus:start-2 focus:z-[300] focus:rounded-md focus:border-2 focus:bord",
+      "color": "#2a2723",
+      "depth": 2,
+      "font": "14px 400",
+      "href": "https://jellykit.site/recent/#main",
+      "tag": "a",
+      "text": "Skip to content"
+    },
+    {
+      "background": "#f2efe8",
+      "box": {
+        "h": 900,
+        "w": 248,
+        "x": 0,
+        "y": 0
+      },
+      "class": "relative z-10 flex h-full shrink-0 flex-col border-e border-[var(--edge)] bg-[var(--paper-2)] max-md:hidden w-[var(--sid",
+      "color": "#2a2723",
+      "depth": 3,
+      "display": "flex",
+      "flex": "column",
+      "font": "14px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 111,
+        "x": 16,
+        "y": 15
+      },
+      "class": "rounded-md",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "14px 400",
+      "href": "https://jellykit.site/",
+      "tag": "a",
+      "text": "JELLYKIT"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 26,
+        "x": 16,
+        "y": 15
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 32,
+        "x": 199,
+        "y": 12
+      },
+      "class": "flex size-8 items-center justify-center rounded-md border-2 border-transparent hover:border-[var(--edge)]",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 206,
+        "y": 19
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 40,
+        "w": 223,
+        "x": 12,
+        "y": 68
+      },
+      "class": "field flex h-10 w-full items-center gap-2 rounded-md px-2.5 text-[13.5px] font-semibold shadow-[var(--sh-sm)] hover:shad",
+      "color": "#2a2723",
+      "depth": 5,
+      "font": "13.5px 600",
+      "tag": "button",
+      "text": "Search everything Ctrl K"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 15,
+        "x": 23,
+        "y": 80
+      },
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "13.5px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 690,
+        "w": 247,
+        "x": 0,
+        "y": 116
+      },
+      "class": "flex min-h-0 w-full flex-1 flex-col overflow-x-hidden overflow-y-auto pb-4 px-3",
+      "color": "#2a2723",
+      "depth": 4,
+      "display": "flex",
+      "flex": "column",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 116
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-md border-2 text-[13.5px] font-bold transition-[background,transform] duration-[va",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 22,
+        "y": 125
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#2a2723",
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 154
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-md border-2 text-[13.5px] font-bold transition-[background,transform] duration-[va",
+      "color": "#f7f5f0",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/recent/",
+      "tag": "a",
+      "text": "Recent"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 22,
+        "y": 163
+      },
+      "color": "#f7f5f0",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 192
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-md border-2 text-[13.5px] font-bold transition-[background,transform] duration-[va",
+      "color": "#2a2723",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/favorites/",
+      "tag": "a",
+      "text": "Favorites"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 22,
+        "y": 201
+      },
+      "color": "#2a2723",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 223,
+        "x": 12,
+        "y": 248
+      },
+      "class": "label mt-5 mb-1.5 px-2",
+      "color": "#6e6a62",
+      "depth": 5,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "Tools"
+    },
+    {
+      "box": {
+        "h": 492,
+        "w": 223,
+        "x": 12,
+        "y": 271
+      },
+      "class": "flex flex-col gap-0.5",
+      "color": "#2a2723",
+      "depth": 5,
+      "display": "flex",
+      "flex": "column",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 273
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/images/",
+      "tag": "a",
+      "text": "Images 99"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 283
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 275
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 282
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 311
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/pdf/",
+      "tag": "a",
+      "text": "PDF 62"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 321
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 313
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 320
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 349
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/data/",
+      "tag": "a",
+      "text": "Data 38"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 359
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 351
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 358
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 387
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/developer/",
+      "tag": "a",
+      "text": "Developer 134"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 397
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 389
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 396
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 425
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/text/",
+      "tag": "a",
+      "text": "Text 69"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 435
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 427
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 434
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 463
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/design/",
+      "tag": "a",
+      "text": "Design 45"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 473
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 465
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 472
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 501
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/career/",
+      "tag": "a",
+      "text": "Career 1"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 511
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 503
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "https://jellykit.site/career/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 510
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 539
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/files/",
+      "tag": "a",
+      "text": "Files 17"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 549
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 541
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 548
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 577
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/utilities/",
+      "tag": "a",
+      "text": "Utilities 91"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 587
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 579
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 586
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 615
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/business/",
+      "tag": "a",
+      "text": "Business 32"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 625
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 617
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 624
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 653
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/social/",
+      "tag": "a",
+      "text": "Social 33"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 663
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 655
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 662
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 691
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/security/",
+      "tag": "a",
+      "text": "Security 36"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 701
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 693
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 700
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 189,
+        "x": 14,
+        "y": 729
+      },
+      "class": "flex h-full min-w-0 flex-1 items-center gap-2.5 ps-2 text-[13.5px] font-bold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "13.5px 700",
+      "href": "https://jellykit.site/media/",
+      "tag": "a",
+      "text": "Media 41"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 26,
+        "y": 739
+      },
+      "color": "#111111",
+      "depth": 10,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 205,
+        "y": 731
+      },
+      "class": "ms-0.5 flex size-7 shrink-0 items-center justify-center rounded-[4px] hover:bg-[rgb(var(--ink-rgb)/0.1)]",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 212,
+        "y": 738
+      },
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#f6dc84",
+      "box": {
+        "h": 36,
+        "w": 223,
+        "x": 12,
+        "y": 817
+      },
+      "class": "flex h-9 items-center gap-2.5 rounded-md border border-[var(--edge)] bg-[var(--yellow)] text-[13.5px] font-bold text-[#1",
+      "color": "#111111",
+      "depth": 6,
+      "font": "13.5px 700",
+      "href": "https://buymeacoffee.com/abhinavxj",
+      "tag": "a",
+      "text": "Buy me a coffee"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 21,
+        "y": 826
+      },
+      "color": "#111111",
+      "depth": 7,
+      "font": "13.5px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 223,
+        "x": 12,
+        "y": 861
+      },
+      "class": "flex flex-wrap items-center gap-x-1 gap-y-0.5 pt-1 text-[12px] font-semibold text-[var(--ink-3)]",
+      "color": "#6e6a62",
+      "depth": 5,
+      "display": "flex",
+      "flex": "row",
+      "font": "12px 600",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 58,
+        "x": 12,
+        "y": 865
+      },
+      "class": "inline-flex items-center rounded-md px-1.5 py-1 transition-colors hover:bg-[var(--hover)] hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "https://jellykit.site/contact/",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 55,
+        "x": 74,
+        "y": 865
+      },
+      "class": "inline-flex items-center rounded-md px-1.5 py-1 transition-colors hover:bg-[var(--hover)] hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "https://jellykit.site/privacy/",
+      "tag": "a",
+      "text": "Privacy"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 60,
+        "x": 133,
+        "y": 865
+      },
+      "class": "inline-flex items-center rounded-md px-1.5 py-1 transition-colors hover:bg-[var(--hover)] hover:text-[var(--ink)]",
+      "color": "#6e6a62",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "https://jellykit.site/settings/",
+      "tag": "a",
+      "text": "Settings"
+    },
+    {
+      "box": {
+        "h": 900,
+        "w": 1192,
+        "x": 248,
+        "y": 0
+      },
+      "class": "min-h-0 flex-1 overflow-hidden",
+      "color": "#2a2723",
+      "depth": 4,
+      "display": "block",
+      "font": "14px 400",
+      "id": "main",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 93,
+        "x": 288,
+        "y": 19
+      },
+      "class": "label",
+      "color": "#6e6a62",
+      "depth": 7,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "Library · Recent"
+    },
+    {
+      "background": "#aee3c6",
+      "box": {
+        "h": 32,
+        "w": 67,
+        "x": 1333,
+        "y": 12
+      },
+      "class": "flex h-8 items-center gap-2 rounded-md border border-[var(--edge)] bg-[var(--mint)] pe-2.5 ps-2 text-[12px] font-semibol",
+      "color": "#111111",
+      "depth": 9,
+      "font": "12px 600",
+      "tag": "button",
+      "text": "Local"
+    },
+    {
+      "box": {
+        "h": 180,
+        "w": 1100,
+        "x": 294,
+        "y": 104
+      },
+      "class": "mb-10 flex flex-wrap items-end gap-6 border-b border-[var(--edge)] pb-6",
+      "color": "#2a2723",
+      "depth": 7,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 69,
+        "w": 1100,
+        "x": 294,
+        "y": 104
+      },
+      "class": "text-[52px] leading-[0.86] font-extrabold tracking-[-0.05em] md:text-[80px]",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "80px 800",
+      "tag": "h1",
+      "text": "Recent"
+    },
+    {
+      "box": {
+        "h": 70,
+        "w": 672,
+        "x": 294,
+        "y": 189
+      },
+      "class": "mt-4 max-w-2xl text-[17px] leading-snug font-medium",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "17px 500",
+      "tag": "p",
+      "text": "Files you opened and tools you used, remembered in this browser only. Names and small thumbnails are kept; the files themselves are not, unless you turn that on in Settings."
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 24,
+        "x": 339,
+        "y": 369
+      },
+      "color": "#111111",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 124,
+        "x": 327,
+        "y": 417
+      },
+      "class": "text-[22px] font-extrabold",
+      "color": "#2a2723",
+      "depth": 8,
+      "font": "22px 800",
+      "tag": "p",
+      "text": "Nothing yet"
+    },
+    {
+      "box": {
+        "h": 41,
+        "w": 487,
+        "x": 327,
+        "y": 462
+      },
+      "class": "font-bold underline decoration-2 underline-offset-2",
+      "color": "#2a2723",
+      "depth": 9,
+      "font": "15px 700",
+      "href": "https://jellykit.site/",
+      "tag": "a",
+      "text": "Drop something on the dashboard →"
+    }
+  ],
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "text": "Skip to content JELLYKIT Search everything Ctrl K Home Recent Favorites Tools Images 99 PDF 62 Data 38 Developer 134 Text 69 Design 45 Career 1 Files 17 Utilities 91 Business 32 Social 33 Security 36 Media 41 Buy me a coffee Contact Privacy Settings Library · Recent Local Recent Files you opened and tools you used, remembered in this browser only. Names and small thumbnails are kept; the files themselves are not, unless you turn that on in Settings. Nothing yet Open a file in any tool and it will appear here. Drop something on the dashboard →",
+  "title": "Recent | Jellykit",
+  "unreadable_stylesheets": 0,
+  "url": "https://jellykit.site/recent/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}
