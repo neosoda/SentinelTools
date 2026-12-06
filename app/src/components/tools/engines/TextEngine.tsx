@@ -414,11 +414,11 @@ export function TextEngine({ tool, initialText }: ToolEngineProps) {
       {/* Live Stats Strip */}
       <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
         {[
-          ['Words', words.length.toLocaleString()],
-          ['Characters', text.length.toLocaleString()],
-          ['No Spaces', text.replace(/\s/g, '').length.toLocaleString()],
-          ['Lines', lines.length.toLocaleString()],
-          ['Sentences', sentences.length.toLocaleString()],
+          ['Words', words.length.toLocaleString('en-US')],
+          ['Characters', text.length.toLocaleString('en-US')],
+          ['No Spaces', text.replace(/\s/g, '').length.toLocaleString('en-US')],
+          ['Lines', lines.length.toLocaleString('en-US')],
+          ['Sentences', sentences.length.toLocaleString('en-US')],
           ['Reading Time', `~${readMins} min`],
         ].map(([k, v]) => (
           <div key={k} className="card p-3">

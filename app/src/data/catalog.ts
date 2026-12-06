@@ -1,6 +1,6 @@
 import { FR_TOOLS } from '@/lib/i18n.fr';
 
-// Auto-generated complete catalog of all 548 browser tools and 13 categories.
+// Auto-generated complete catalog of all 686 tools and 14 categories.
 
 export type CategoryId =
   | 'images'

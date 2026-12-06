@@ -486,7 +486,7 @@ export function MediaEngine({ tool, initialFile }: ToolEngineProps) {
         <div className="card p-5 space-y-4">
           <div className="grid grid-cols-3 gap-3 text-[12.5px]">
             <div className="rounded border border-[var(--edge)] bg-[var(--paper)] p-3"><div className="text-[var(--ink-3)]">Duration</div><div className="font-bold">{audioMeta.duration.toFixed(2)} s</div></div>
-            <div className="rounded border border-[var(--edge)] bg-[var(--paper)] p-3"><div className="text-[var(--ink-3)]">Sample Rate</div><div className="font-bold">{audioMeta.sampleRate.toLocaleString()} Hz</div></div>
+            <div className="rounded border border-[var(--edge)] bg-[var(--paper)] p-3"><div className="text-[var(--ink-3)]">Sample Rate</div><div className="font-bold">{audioMeta.sampleRate.toLocaleString('en-US')} Hz</div></div>
             <div className="rounded border border-[var(--edge)] bg-[var(--paper)] p-3"><div className="text-[var(--ink-3)]">Channels</div><div className="font-bold">{audioMeta.channels === 2 ? 'Stereo (2)' : 'Mono (1)'}</div></div>
           </div>
 

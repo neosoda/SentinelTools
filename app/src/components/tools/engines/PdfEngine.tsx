@@ -80,9 +80,13 @@ export function PdfEngine({ tool, initialFile }: ToolEngineProps) {
 
   // Tool options
   const [rangeText, setRangeText] = useState('1-2');
+  // Fixed SSR-safe default; real date set on mount (avoids hydration mismatch)
   const [watermarkText, setWatermarkText] = useState(
-    slug === 'pdf-bates' ? 'DOC-0001' : slug === 'pdf-add-date' ? new Date().toLocaleDateString() : 'CONFIDENTIAL'
+    slug === 'pdf-bates' ? 'DOC-0001' : slug === 'pdf-add-date' ? '2025-01-01' : 'CONFIDENTIAL'
   );
+  useEffect(() => {
+    if (slug === 'pdf-add-date') setWatermarkText(new Date().toLocaleDateString('en-US'));
+  }, [slug]);
   const [overlayText, setOverlayText] = useState('Added note via SentinelTools');
   const [overlayX, setOverlayX] = useState(60);
   const [overlayY, setOverlayY] = useState(720);
@@ -601,7 +605,7 @@ export function PdfEngine({ tool, initialFile }: ToolEngineProps) {
         <div className="card p-5 space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="text-[13.5px] font-extrabold">
-              Extracted Text &middot; {extractedText.split(/\s+/).filter(Boolean).length.toLocaleString()} words &middot; {extractedText.length.toLocaleString()} chars
+              Extracted Text &middot; {extractedText.split(/\s+/).filter(Boolean).length.toLocaleString('en-US')} words &middot; {extractedText.length.toLocaleString('en-US')} chars
             </div>
             <button
               type="button"

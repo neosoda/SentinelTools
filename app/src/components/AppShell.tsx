@@ -258,7 +258,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <BrandLogoMark className="size-[26px] shrink-0" />
             {!sidebarCollapsed && (
               <span className="truncate text-[16px] font-black tracking-[-0.03em] text-[var(--ink)]">
-                LOCALKIT
+                SentinelTools
               </span>
             )}
           </Link>
@@ -492,7 +492,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <Link href="/" prefetch={false} className="flex items-center gap-2" aria-label="SentinelTools Home">
           <BrandLogoMark className="size-6 shrink-0" />
           <span className="text-[15px] font-black tracking-[-0.03em] text-[var(--ink)]">
-            LOCALKIT
+          SentinelTools
           </span>
         </Link>
 

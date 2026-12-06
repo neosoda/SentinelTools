@@ -128,14 +128,15 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
   const [qrSvg, setQrSvg] = useState('');
 
   // Timestamp / Date / Timer state
-  const [epochSec, setEpochSec] = useState(() => Math.floor(Date.now() / 1000));
+  // Fixed SSR-safe default; set to real "now" in an effect after mount (avoids hydration mismatch)
+  const [epochSec, setEpochSec] = useState(1700000000);
   const [dateA, setDateA] = useState('2026-01-01');
   const [dateB, setDateB] = useState('2026-12-31');
   const [addDaysVal, setAddDaysVal] = useState(30);
   const [running, setRunning] = useState(false);
   const [elapsedMs, setElapsedMs] = useState(slug === 'pomodoro-timer' ? 25 * 60000 : slug === 'timer' || slug === 'countdown-timer' ? 5 * 60000 : 0);
   const timerRef = useRef<number | null>(null);
-  const [nowClock, setNowClock] = useState(() => new Date());
+  const [nowClock, setNowClock] = useState<Date | null>(null);
 
   // Generic numeric / stats / random state
   const [n1, setN1] = useState(10000);
@@ -154,8 +155,15 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
     QRCode.toString(qrInput || ' ', { type: 'svg', margin: 2 }).then(setQrSvg).catch(() => {});
   }, [slug, qrInput]);
 
+  // Set real "now" on mount (SSR rendered the fixed defaults above; avoids hydration mismatch)
+  useEffect(() => {
+    setEpochSec(Math.floor(Date.now() / 1000));
+  }, []);
+
   // World clock tick
   useEffect(() => {
+    if (slug !== 'world-clock' && slug !== 'timezone-converter') return;
+    setNowClock(new Date());
     if (slug !== 'world-clock') return;
     const id = window.setInterval(() => setNowClock(new Date()), 1000);
     return () => clearInterval(id);
@@ -384,10 +392,10 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
           <div key={tz} className="card p-4">
             <div className="text-[12px] font-bold text-[var(--ink-3)]">{tz}</div>
             <div className="mt-1 font-mono text-[22px] font-black">
-              {nowClock.toLocaleTimeString('en-GB', { timeZone: tz })}
+              {nowClock ? nowClock.toLocaleTimeString('en-GB', { timeZone: tz }) : '—'}
             </div>
             <div className="text-[11.5px] text-[var(--ink-3)]">
-              {nowClock.toLocaleDateString('en-GB', { timeZone: tz, weekday: 'short', month: 'short', day: 'numeric' })}
+              {nowClock ? nowClock.toLocaleDateString('en-GB', { timeZone: tz, weekday: 'short', month: 'short', day: 'numeric' }) : '—'}
             </div>
           </div>
         ))}
@@ -431,7 +439,7 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {[
             ['ISO 8601 (UTC)', isNaN(dObj.getTime()) ? 'Invalid' : dObj.toISOString()],
-            ['Local Date/Time', isNaN(dObj.getTime()) ? 'Invalid' : dObj.toLocaleString()],
+            ['Local Date/Time', isNaN(dObj.getTime()) ? 'Invalid' : dObj.toLocaleString('en-US')],
             ['ISO Week Number', `Week ${weekNum}`],
             ['Difference (A → B)', `${diffDays} days (${workDays} working days)`],
             ['A + Offset Days', added.toISOString().slice(0, 10)],
@@ -578,9 +586,9 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
         return {
           labels: ['Initial Amount ($)', 'Annual Rate (%)', 'Years', 'Monthly Contribution ($)'],
           results: [
-            ['Future Value', `$${total.toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
-            ['Total Contributions', `$${contrib.toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
-            ['Total Interest Earned', `$${(total - contrib).toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
+            ['Future Value', `$${total.toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
+            ['Total Contributions', `$${contrib.toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
+            ['Total Interest Earned', `$${(total - contrib).toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
             ['Rule of 72 Doubling', `${n2 > 0 ? (72 / n2).toFixed(1) : '∞'} years`],
           ],
         };
@@ -590,8 +598,8 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
         return {
           labels: ['Principal ($)', 'Annual Rate (%)', 'Years', ''],
           results: [
-            ['Simple Interest', `$${interest.toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
-            ['Total Amount', `$${(n1 + interest).toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
+            ['Simple Interest', `$${interest.toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
+            ['Total Amount', `$${(n1 + interest).toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
           ],
         };
       }
@@ -605,9 +613,9 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
         return {
           labels: ['Loan Amount ($)', 'Interest Rate (% / yr)', 'Term (Years)', ''],
           results: [
-            ['Monthly Payment (EMI)', `$${emi.toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
-            ['Total Payment', `$${totalPay.toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
-            ['Total Interest', `$${(totalPay - n1).toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
+            ['Monthly Payment (EMI)', `$${emi.toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
+            ['Total Payment', `$${totalPay.toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
+            ['Total Interest', `$${(totalPay - n1).toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
           ],
         };
       }
@@ -663,7 +671,7 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
             ['A is Prime?', isPrime(n1) ? 'Yes — Prime' : 'No — Composite'],
             ['GCD / LCM (A, B)', `GCD: ${g} · LCM: ${Math.round(lcm)}`],
             ['A! (Factorial)', factorial(Math.min(170, Math.abs(n1)))],
-            ['A ^ B / Mod', `Pow: ${Math.pow(n1, Math.min(10, n2)).toLocaleString()} · Mod: ${n2 ? n1 % n2 : 0}`],
+            ['A ^ B / Mod', `Pow: ${Math.pow(n1, Math.min(10, n2)).toLocaleString('en-US')} · Mod: ${n2 ? n1 % n2 : 0}`],
             ['log10(A) / ln(A)', n1 > 0 ? `${Math.log10(n1).toFixed(4)} / ${Math.log(n1).toFixed(4)}` : '—'],
             ['Quadratic Δ (Ax²+Bx+C)', disc >= 0 && n1 !== 0 ? `x₁=${((-n2 + Math.sqrt(disc)) / (2 * n1)).toFixed(3)}, x₂=${((-n2 - Math.sqrt(disc)) / (2 * n1)).toFixed(3)}` : `Δ = ${disc}`],
           ],

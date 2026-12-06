@@ -9,7 +9,9 @@
 | Types | tsc | `npm run typecheck` | `tsc --noEmit` sur tout `app/` |
 | Build | Next.js | `npm run build` | export statique complet (≈709 pages) sans erreur |
 | Smoke (export) | node | `node scripts/smoke.mjs` | 13 vérifications sur `app/out/` : pages présentes, assets, tailles, présence des 686 routes, tailles de bundles |
-| E2E manuels | navigateur | parcours | Ctrl+K, recherche FR/EN, favoris, récents, thèmes clair/sombre, responsive, glisser-déposer |
+| Vérification pages | node | `node scripts/check-pages.mjs` | 686/686 pages SSG contiennent le nom de leur outil ; aucune page manquante/orpheline |
+| E2E navigateur | Playwright | `node scripts/e2e-check.mjs` (serveur statique sur `app/out/`) | **701/701 pages visitées, 0 erreur console/pageerror, 0 HTTP≥400** + interactions réelles : Ctrl+K (36 résultats pour « pdf »), switch FR (`<html lang="fr">`), encodage base64, calculateur IPv4 |
+| E2E manuels | navigateur | parcours | favoris, récents, thèmes clair/sombre, responsive, glisser-déposer |
 
 ## Lancer tout d'un coup
 
@@ -27,7 +29,7 @@ npx tsc --noEmit && npx vitest run && npx next build && node scripts/smoke.mjs
 
 ## Tests Playwright / visuels
 
-Des parcours Playwright peuvent être ajoutés pour valider : recherche Ctrl+K, navigation par catégorie, favoris persistés, bascule thème/langue, rendu mobile (390 px) et desktop, et un parcours par catégorie reprezentative. En l'absence d'instance Playwright dans l'environnement CI actuel, ces parcours sont documentés et exécutables via le skill dédié ; les vérifications automatiques équivalentes (routes statiques, smoke, intégrité) tournent à chaque build.
+`app/scripts/e2e-check.mjs` (Playwright, Chromium headless) valide automatiquement : les **701 pages** (accueil, 14 catégories, 686 outils) sans aucune erreur console/pageerror ni HTTP≥400, plus des interactions réelles (Ctrl+K, recherche, changement de langue FR, encodage base64, calculateur de sous-réseau). Lancer : `npm run build`, servir `app/out/` (ex. `python -m http.server 8899` dans `out/`), puis `node scripts/e2e-check.mjs`. Les parcours restants à couvrir manuellement : favoris persistés, thèmes clair/sombre, responsive 390 px, glisser-déposer de fichiers.
 
 ## Cas limites testés (sélection)
 

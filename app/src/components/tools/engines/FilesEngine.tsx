@@ -237,7 +237,7 @@ export function FilesEngine({ tool, initialFile }: ToolEngineProps) {
             <div key={idx} className="card p-5 space-y-3">
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-4 text-[12.5px]">
                 <div><div className="text-[var(--ink-3)]">Name</div><div className="truncate font-extrabold">{st.name}</div></div>
-                <div><div className="text-[var(--ink-3)]">Size</div><div className="font-extrabold">{formatBytes(st.size)} ({st.size.toLocaleString()} B)</div></div>
+                <div><div className="text-[var(--ink-3)]">Size</div><div className="font-extrabold">{formatBytes(st.size)} ({st.size.toLocaleString('en-US')} B)</div></div>
                 <div><div className="text-[var(--ink-3)]">MIME</div><div className="font-bold">{st.type}</div></div>
                 <div><div className="text-[var(--ink-3)]">Magic Signature</div><div className="font-bold text-[var(--success)]">{st.magic}</div></div>
               </div>

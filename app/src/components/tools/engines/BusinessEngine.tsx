@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Printer, Plus, Trash2 } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 
@@ -25,7 +25,11 @@ export function BusinessEngine({ tool }: ToolEngineProps) {
   const [fromName, setFromName] = useState('Studio North LLC');
   const [toName, setToName] = useState('Acme Client Corp');
   const [docNum, setDocNum] = useState(docCfg?.prefix || 'INV-001');
-  const [docDate, setDocDate] = useState(new Date().toISOString().slice(0, 10));
+  // Fixed SSR-safe default; real date set on mount (avoids hydration mismatch)
+  const [docDate, setDocDate] = useState('2025-01-01');
+  useEffect(() => {
+    setDocDate(new Date().toISOString().slice(0, 10));
+  }, []);
   const [taxPct, setTaxPct] = useState(10);
   const [discount, setDiscount] = useState(0);
   const [currency, setCurrency] = useState('$');
@@ -177,7 +181,7 @@ export function BusinessEngine({ tool }: ToolEngineProps) {
             ['Gross Profit / Unit', `$${(b - a).toFixed(2)}`],
             ['Profit Margin', `${b ? (((b - a) / b) * 100).toFixed(2) : 0}%`],
             ['Markup', `${a ? (((b - a) / a) * 100).toFixed(2) : 0}%`],
-            ['Total Profit', `$${((b - a) * c).toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
+            ['Total Profit', `$${((b - a) * c).toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
           ],
         };
       case 'markup-calculator': {
@@ -188,7 +192,7 @@ export function BusinessEngine({ tool }: ToolEngineProps) {
             ['Selling Price', `$${sell.toFixed(2)}`],
             ['Profit per Unit', `$${(sell - a).toFixed(2)}`],
             ['Gross Margin', `${sell ? (((sell - a) / sell) * 100).toFixed(2) : 0}%`],
-            ['Total Revenue', `$${(sell * c).toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
+            ['Total Revenue', `$${(sell * c).toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
           ],
         };
       }
@@ -198,8 +202,8 @@ export function BusinessEngine({ tool }: ToolEngineProps) {
         return {
           lA: 'Variable Cost / Unit ($)', lB: 'Price / Unit ($)', lC: 'Fixed Costs ($)',
           cards: [
-            ['Break-even Units', units.toLocaleString()],
-            ['Break-even Revenue', `$${(units * b).toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
+            ['Break-even Units', units.toLocaleString('en-US')],
+            ['Break-even Revenue', `$${(units * b).toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
             ['Contribution / Unit', `$${contrib.toFixed(2)}`],
             ['Contribution Ratio', `${b ? ((contrib / b) * 100).toFixed(1) : 0}%`],
           ],
@@ -209,8 +213,8 @@ export function BusinessEngine({ tool }: ToolEngineProps) {
         return {
           lA: 'Hourly Rate ($)', lB: 'Hours / Week', lC: 'Weeks / Year',
           cards: [
-            ['Annual Salary', `$${(a * b * Math.min(52, c || 52)).toLocaleString(undefined, { maximumFractionDigits: 0 })}`],
-            ['Monthly (approx)', `$${((a * b * Math.min(52, c || 52)) / 12).toLocaleString(undefined, { maximumFractionDigits: 0 })}`],
+            ['Annual Salary', `$${(a * b * Math.min(52, c || 52)).toLocaleString('en-US', { maximumFractionDigits: 0 })}`],
+            ['Monthly (approx)', `$${((a * b * Math.min(52, c || 52)) / 12).toLocaleString('en-US', { maximumFractionDigits: 0 })}`],
             ['Weekly Pay', `$${(a * b).toFixed(2)}`],
             ['Daily (8h)', `$${(a * 8).toFixed(2)}`],
           ],
@@ -249,7 +253,7 @@ export function BusinessEngine({ tool }: ToolEngineProps) {
             ['Rate (CTR / CVR)', `${a ? ((b / a) * 100).toFixed(2) : 0}%`],
             ['CPM (per 1k)', `$${a ? ((c / a) * 1000).toFixed(2) : 0}`],
             ['CPC / CPA', `$${b ? (c / b).toFixed(2) : 0}`],
-            ['Total Spend', `$${c.toLocaleString()}`],
+            ['Total Spend', `$${c.toLocaleString('en-US')}`],
           ],
         };
       default:
@@ -257,8 +261,8 @@ export function BusinessEngine({ tool }: ToolEngineProps) {
           lA: 'Base Value ($)', lB: 'Rate (%)', lC: 'Volume / Units',
           cards: [
             ['Commission / Fee', `$${((a * b) / 100).toFixed(2)}`],
-            ['Total Revenue', `$${(a * c).toLocaleString()}`],
-            ['Net After Rate', `$${(a * c * (1 - b / 100)).toLocaleString(undefined, { maximumFractionDigits: 2 })}`],
+            ['Total Revenue', `$${(a * c).toLocaleString('en-US')}`],
+            ['Net After Rate', `$${(a * c * (1 - b / 100)).toLocaleString('en-US', { maximumFractionDigits: 2 })}`],
             ['Effective Rate', `${b}%`],
           ],
         };

@@ -4,9 +4,9 @@ import { AppShell } from '@/components/AppShell';
 import { LangProvider } from '@/lib/LangContext';
 
 export const metadata: Metadata = {
-  title: 'SentinelTools: 540+ Free Online Tools, No Upload',
+  title: 'SentinelTools: 686 Free Online Tools, No Upload',
   description:
-    '548 free online tools for PDFs, images, video, design, code, data and more. No sign-up, no upload: everything runs in your browser.',
+    '686 free online tools for PDFs, images, video, design, code, data, network and more. No sign-up, no upload: everything runs in your browser.',
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: '16x16' },

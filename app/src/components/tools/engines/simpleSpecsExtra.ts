@@ -230,7 +230,7 @@ export const SIMPLE_SPECS_EXTRA: Record<string, Spec> = {
     run: (v) => {
       const m = MODELS.find((x) => x.id === v.model);
       if (!m) return err('Unknown model');
-      return { rows: [['Model', m.id], ['Context window', m.ctx.toLocaleString() + ' tokens'], ['Input price', '$' + m.inPrice + ' / 1M'], ['Output price', '$' + m.outPrice + ' / 1M'], ['Note', m.note]] };
+      return { rows: [['Model', m.id], ['Context window', m.ctx.toLocaleString('en-US') + ' tokens'], ['Input price', '$' + m.inPrice + ' / 1M'], ['Output price', '$' + m.outPrice + ' / 1M'], ['Note', m.note]] };
     },
   },
   'model-comparison': {
@@ -242,7 +242,7 @@ export const SIMPLE_SPECS_EXTRA: Record<string, Spec> = {
       const a = MODELS.find((x) => x.id === v.a);
       const b = MODELS.find((x) => x.id === v.b);
       if (!a || !b) return err('Unknown model');
-      return { rows: [['', a.id + ' vs ' + b.id], ['Context', a.ctx.toLocaleString() + ' vs ' + b.ctx.toLocaleString()], ['Input $/1M', a.inPrice + ' vs ' + b.inPrice], ['Output $/1M', a.outPrice + ' vs ' + b.outPrice], ['Notes', a.note + ' | ' + b.note]] };
+      return { rows: [['', a.id + ' vs ' + b.id], ['Context', a.ctx.toLocaleString('en-US') + ' vs ' + b.ctx.toLocaleString('en-US')], ['Input $/1M', a.inPrice + ' vs ' + b.inPrice], ['Output $/1M', a.outPrice + ' vs ' + b.outPrice], ['Notes', a.note + ' | ' + b.note]] };
     },
   },
   'subtitle-studio': {
@@ -340,7 +340,7 @@ export const SIMPLE_SPECS_EXTRA: Record<string, Spec> = {
     run: (v, t) => {
       try { localStorage.setItem('sentinelstudio_notepad', t); } catch { /* empty */ }
       const words = (t.match(/\S+/g) ?? []).length;
-      return { rows: [['Saved', new Date().toLocaleTimeString()], ['Characters', String(t.length)], ['Words', String(words)]] };
+      return { rows: [['Saved', new Date().toLocaleTimeString('en-US')], ['Characters', String(t.length)], ['Words', String(words)]] };
     },
   },
   'todo-list': {

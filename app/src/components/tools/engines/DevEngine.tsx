@@ -114,6 +114,19 @@ function intToIp(n: number): string {
 
 export function DevEngine({ tool, initialText }: ToolEngineProps) {
   const slug = tool.slug;
+  // Browser info read on mount only: Node exposes a global `navigator`, so reading it during
+  // SSR produces different text than the client render (hydration mismatch).
+  const [navInfo, setNavInfo] = useState<{ ua: string; platform: string; language: string; cores: number; online: boolean; vp: string } | null>(null);
+  useEffect(() => {
+    setNavInfo({
+      ua: navigator.userAgent,
+      platform: navigator.platform,
+      language: navigator.language,
+      cores: navigator.hardwareConcurrency,
+      online: navigator.onLine,
+      vp: `${window.innerWidth} × ${window.innerHeight}`,
+    });
+  }, []);
   const [copied, setCopied] = useState(false);
   const copy = (s: string) => {
     navigator.clipboard?.writeText(s);
@@ -173,7 +186,7 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
   const [playCode, setPlayCode] = useState(
     slug === 'javascript-playground'
       ? `const nums = [1, 2, 3, 4, 5];\nconsole.log('Sum:', nums.reduce((a, b) => a + b, 0));\nconsole.log('Squares:', nums.map(n => n * n));`
-      : `<style>body{font-family:system-ui;padding:24px;background:#f7f5f0;color:#2a2723}button{background:#f6dc84;border:1px solid #2a2723;padding:8px 16px;border-radius:6px;font-weight:700;cursor:pointer}</style>\n<h2>Live Local Playground</h2>\n<button onclick="document.getElementById('o').textContent='Clicked at '+new Date().toLocaleTimeString()">Click me</button>\n<p id="o"></p>`
+      : `<style>body{font-family:system-ui;padding:24px;background:#f7f5f0;color:#2a2723}button{background:#f6dc84;border:1px solid #2a2723;padding:8px 16px;border-radius:6px;font-weight:700;cursor:pointer}</style>\n<h2>Live Local Playground</h2>\n<button onclick="document.getElementById('o').textContent='Clicked at '+new Date().toLocaleTimeString('en-US')">Click me</button>\n<p id="o"></p>`
   );
   const [jsLogs, setJsLogs] = useState<string[]>([]);
 
@@ -489,7 +502,7 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
             ['Network Address', intToIp(network)],
             ['Broadcast Address', intToIp(broadcast)],
             ['Subnet Mask', intToIp(mask)],
-            ['Usable Hosts', hosts.toLocaleString()],
+            ['Usable Hosts', hosts.toLocaleString('en-US')],
             ['First Host', intToIp(network + 1)],
             ['Last Host', intToIp(broadcast - 1)],
             ['Integer Value', String(ipInt)],
@@ -630,7 +643,7 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
 
   // 11. KEYBOARD / USER-AGENT / BROWSER INFO
   if (slug === 'keyboard-tester' || slug === 'user-agent' || slug === 'browser-info') {
-    const nav = typeof navigator !== 'undefined' ? navigator : null;
+    const nav = navInfo;
     return (
       <div className="card p-6 space-y-4 max-w-2xl">
         {slug === 'keyboard-tester' ? (
@@ -653,12 +666,12 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
         ) : (
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {[
-              ['User Agent', nav?.userAgent || '—'],
+              ['User Agent', nav?.ua || '—'],
               ['Platform', nav?.platform || '—'],
               ['Language', nav?.language || '—'],
-              ['CPU Cores', String(nav?.hardwareConcurrency || '—')],
-              ['Online', String(nav?.onLine ?? true)],
-              ['Viewport', typeof window !== 'undefined' ? `${window.innerWidth} × ${window.innerHeight}` : '—'],
+              ['CPU Cores', nav ? String(nav.cores) : '—'],
+              ['Online', nav ? String(nav.online) : '—'],
+              ['Viewport', nav?.vp || '—'],
             ].map(([k, v]) => (
               <div key={k} className="rounded-[6px] border border-[var(--edge)] bg-[var(--paper)] p-3">
                 <div className="text-[11px] font-bold text-[var(--ink-3)]">{k}</div>

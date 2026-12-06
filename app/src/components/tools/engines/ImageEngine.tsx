@@ -177,7 +177,7 @@ export function ImageEngine({ tool, initialFile }: ToolEngineProps) {
       : slug === 'code-to-image'
       ? `function greet(name: string) {\n  return \`Hello, \${name}!\`;\n}\n\nconsole.log(greet('SentinelTools'));`
       : slug === 'image-watermark'
-      ? 'LOCALKIT'
+      ? 'SENTINELTOOLS'
       : socialPreset
       ? 'Build faster in your browser'
       : ''
@@ -995,7 +995,7 @@ export function ImageEngine({ tool, initialFile }: ToolEngineProps) {
                 <div><div className="text-[var(--ink-3)]">File size</div><div className="font-bold">{formatBytes(files[0].size)}</div></div>
                 <div><div className="text-[var(--ink-3)]">Aspect Ratio</div><div className="font-bold">{origDims.h ? (origDims.w / origDims.h).toFixed(2) : '—'}</div></div>
                 <div><div className="text-[var(--ink-3)]">Megapixels</div><div className="font-bold">{((origDims.w * origDims.h) / 1e6).toFixed(2)} MP</div></div>
-                <div><div className="text-[var(--ink-3)]">Last Modified</div><div className="font-bold">{new Date(files[0].lastModified).toLocaleDateString()}</div></div>
+                <div><div className="text-[var(--ink-3)]">Last Modified</div><div className="font-bold">{new Date(files[0].lastModified).toLocaleDateString('en-US')}</div></div>
                 <div><div className="text-[var(--ink-3)]">Privacy</div><div className="font-bold text-[var(--success)]">Local only</div></div>
               </div>
             )}
@@ -1051,7 +1051,7 @@ export function ImageEngine({ tool, initialFile }: ToolEngineProps) {
             {isBase64 && base64Out && (
               <div className="space-y-2">
                 <div className="flex items-center justify-between">
-                  <span className="text-[12.5px] font-bold">Data URL ({base64Out.length.toLocaleString()} chars)</span>
+                  <span className="text-[12.5px] font-bold">Data URL ({base64Out.length.toLocaleString('en-US')} chars)</span>
                   <button
                     type="button"
                     onClick={() => {

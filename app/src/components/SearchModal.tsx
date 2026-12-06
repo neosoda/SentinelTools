@@ -172,7 +172,7 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
 
         <div className="flex items-center justify-between border-t border-[var(--edge)] bg-[var(--paper-2)] px-4 py-2 text-[11px] font-medium text-[var(--ink-3)]">
           <span>↑↓ navigate · ↵ open · esc close</span>
-          <span>548 local browser tools</span>
+          <span>686 local browser tools</span>
         </div>
       </div>
     </div>

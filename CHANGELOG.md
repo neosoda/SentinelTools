@@ -24,3 +24,8 @@ Toutes les versions notables. Format : [SemVer](https://semver.org/), dates UTC.
 
 ### Exclus
 - Voir FEATURE_MATRIX.md : 66 fonctionnalités exclues avec justification (sockets raw, ML cloud, codecs propriétaires, comptes multi-utilisateurs…).
+
+### Corrigé
+- **Hydration React (#418)** sur les pages affichant des valeurs dépendant du runtime (navigateur, horloge, locales implicites) : locales explicites `en-US` partout, état initial déterministe + initialisation au montage (`browser-info`, `world-clock`, `timezone-converter`, calculateurs, documents PDF). Vérifié par E2E Playwright : 701/701 pages, 0 erreur.
+- Cohérence de marque : remplacement des derniers libellés « LOCALKIT » par « SentinelTools » ; compteurs d'outils corrigés (686).
+- E2E Playwright automatisé (`app/scripts/e2e-check.mjs`) : 701 pages + 4 interactions, intégré à la doc de test.

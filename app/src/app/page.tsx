@@ -545,7 +545,7 @@ export default function HomePage() {
         </ol>
       </section>
 
-      {/* BROWSE 548 TOOLS: 2 per row at 390px, 3 per row at 768px, 6 per row at 1440px */}
+      {/* BROWSE 686 TOOLS: 2 per row at 390px, 3 per row at 768px, 6 per row at 1440px */}
       <section aria-labelledby="cats-h">
         <div className="mb-4 flex items-center gap-3">
           <h2 id="cats-h" className="text-[24px] font-extrabold tracking-[-0.03em]">
