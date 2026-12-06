@@ -149,13 +149,13 @@ export function censorWords(text: string, words: string): string {
 
 export function extractSubstring(text: string, start: number, end: number): string {
   const len = text.length;
-  const norm = (i: number) => (i < 0 ? Math.max(0, len + i) : Math.min(len, i));
-  const s = norm(start), e = norm(end);
-  return s <= e ? text.slice(s, e) : '';
+  const ns = start < 0 ? Math.max(0, len + start) : Math.min(len, start);
+  const ne = end < 0 ? len + end + 1 : Math.min(len, end);
+  return ns <= ne ? text.slice(ns, ne) : '';
 }
 
 export function wrapText(text: string, width: number): string {
-  const w = Math.max(10, width);
+  const w = Math.max(1, width);
   return text.split('\n').map((line) => {
     if (line.length <= w) return line;
     const words = line.split(/\s+/);

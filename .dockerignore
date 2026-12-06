@@ -1,0 +1,10 @@
+.git
+node_modules
+out
+.next
+.scratch
+**/node_modules
+**/*.log
+Dockerfile
+nginx.conf
+docker-compose.yml

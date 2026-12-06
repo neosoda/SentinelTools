@@ -1,0 +1,34 @@
+# ACTION_PLAN.md — SentinelTools
+
+## Statut global
+
+✅ **Mission accomplie** — voir le bilan final. Les lots ci-dessous sont le plan exécuté ; ils servent de référence pour la maintenance.
+
+## Lots exécutés
+
+| Lot | Contenu | Statut |
+|---|---|---|
+| 1 | Analyse des 5 dépôts sources, inventaire, matrice de couverture (510 features) | ✅ FEATURE_MATRIX.md |
+| 2 | Architecture cible (Next.js 15 static export, Tailwind 4), rebrand LocalKit → SentinelTools | ✅ |
+| 3 | Registre central `catalog.ts`, shell (Ctrl+K, favoris, récents, catégories), thème clair/sombre | ✅ |
+| 4 | i18n EN/FR complet : UI + 686/686 descriptions d'outils | ✅ tests |
+| 5 | Moteurs cœur : `network.ts` (75 outils réseau), `simple.ts` (+30 outils), `pdfops.ts` (+11 outils PDF type BentoPDF) | ✅ |
+| 6 | Parité browserytools (+20 outils), générateurs GenSentinel (+8, wordlist MIT avec attribution) | ✅ |
+| 7 | Tests : vitest (36 tests), intégrité catalogue anti-placeholder, couverture FR | ✅ |
+| 8 | Build statique (≈709 pages), smoke test 13 checks, perf (≈103 kB JS initial, lazy par outil) | ✅ |
+| 9 | Docs : README, AGENTS, ARCHITECTURE, SECURITY, TESTING, ACTION_PLAN, CHANGELOG, LICENSE AGPL-3.0, THIRD_PARTY_NOTICES | ✅ |
+| 10 | Déploiement : Dockerfile (multi-stage, non-root, healthcheck), nginx.conf (en-têtes sécurité, cache), docker-compose.yml (durci) | ✅ (validation statique ; build Docker non exécutable dans le bac à sable) |
+
+## Exclusions décidées (justifiées dans FEATURE_MATRIX.md, 66 features)
+
+- Diagnostics raw (ping ICMP, traceroute, scan de ports, ARP) : impossibles en navigateur / dangereux en self-host → remplacés par DoH + outils applicatifs.
+- Modèles ML cloud (résumé IA, OCR cloud, traduction neuronale) :_contraires au privacy-first.
+- Codecs propriétaires (HEIC/HEIF, TIFF avancé, certains formats vidéo) : licences/brevets.
+- Authentification multi-utilisateur, comptes, stockage serveur : hors scope (app statique).
+
+## Prochaines étapes recommandées (maintenance)
+
+1. Publier l'image Docker sur un registre et la déployer sur Coolify (ressource Dockerfile, port 8080).
+2. Ajouter des tests E2E Playwright automatisés en CI (parcours Ctrl+K, thèmes, langues, responsive).
+3. Étendre périodiquement le catalogue (nouveaux specs Simple/Network/PDF) en suivant AGENTS.md.
+4. Surveiller les CVE des dépendances (`npm audit`) à chaque release.

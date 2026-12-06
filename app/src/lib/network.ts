@@ -20,9 +20,11 @@ export function prefixToMask(prefix: number): number {
 }
 
 export function maskToPrefix(mask: number): number {
-  let m = mask >>> 0, p = 0;
-  while (m & 1) { p++; m >>>= 1; }
-  return m === 0 ? p : -1;
+  let m = mask >>> 0;
+  let zeros = 0;
+  while (m !== 0 && (m & 1) === 0) { zeros++; m >>>= 1; }
+  // remaining bits must all be 1 for a contiguous mask
+  return m === (2 ** (32 - zeros) - 1) >>> 0 || (m === 0xffffffff >>> 0 && zeros === 0) ? 32 - zeros : -1;
 }
 
 export interface CidrInfo {
@@ -112,14 +114,9 @@ export function rangeToCidrs(start: number, end: number): string[] {
   let s = start >>> 0, e = end >>> 0;
   if (s > e) return out;
   while (s <= e) {
-    let maxSize = 1, maxPrefix = 32;
-    if ((s & 1) === 0) {
-      let size = 1;
-      while (s + size - 1 <= e && (s & size) === 0 && size < 2 ** 31) { size <<= 1; }
-      maxSize = size;
-    }
-    let prefix = 32;
-    while (2 ** (32 - prefix) > maxSize) prefix++;
+    let maxSize = 1;
+    while (maxSize * 2 <= e - s + 1 && (s & (maxSize * 2 - 1)) === 0 && maxSize < 2 ** 31) maxSize *= 2;
+    const prefix = 32 - Math.round(Math.log2(maxSize));
     const mask = prefixToMask(prefix);
     const blockStart = (s & mask) >>> 0;
     out.push(`${intToIPv4(blockStart)}/${prefix}`);
@@ -315,9 +312,11 @@ export function macToEUI64(mac: string): string | null {
 export function eui64ToLinkLocal(eui64: string): string | null {
   const e = macToEUI64(eui64) ?? (parseIPv6(eui64) !== null ? eui64 : null);
   if (!e) return null;
-  const v = parseIPv6(`0:0:0:0:${e}`);
+  const hex = e.replace(/:/g, '');
+  const hextets = [hex.slice(0, 4), hex.slice(4, 8), hex.slice(8, 12), hex.slice(12, 16)].join(':');
+  const v = parseIPv6(`fe80::${hextets}`);
   if (v === null) return null;
-  return ipv6ToCompressed((0xfe80000000000000n << 0n) | v);
+  return ipv6ToCompressed(v);
 }
 
 export function ipv4ToIPv6Mapped(ipv4: string): string | null {
@@ -491,7 +490,7 @@ export function reverseZoneIPv4(ip: string): string | null {
   const v = parseIPv4(ip);
   if (v === null) return null;
   const o = [24, 16, 8, 0].map((sh) => (v >>> sh) & 255);
-  return `${o[3]}.${o[2]}.${o[1]}.in-addr.arpa`;
+  return `${o[3]}.${o[2]}.${o[1]}.${o[0]}.in-addr.arpa`;
 }
 
 export function reverseZoneIPv6(ip: string): string | null {
@@ -576,7 +575,6 @@ export function ttlHuman(seconds: number): string {
       const n = Math.floor(rem / secs);
       parts.push(`${n}${label}`);
       rem -= n * secs;
-      if (parts.length === 2) break;
     }
   }
   return parts.join(' ');

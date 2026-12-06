@@ -5977,15 +5977,6 @@ export const TOOLS: ToolDef[] = [
     ]
   },
   {
-    "slug": "passphrase-generator",
-    "name": "Passphrase Generator",
-    "desc": "Memorable multi-word passphrases",
-    "primaryCategory": "security",
-    "categories": [
-      "security"
-    ]
-  },
-  {
     "slug": "exif-viewer",
     "name": "EXIF Viewer",
     "desc": "See exactly what your photos reveal",
