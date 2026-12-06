@@ -5,6 +5,7 @@ import { Copy, Check, Dices, Upload, Download } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 import * as S from '@/lib/simple';
 import { WORDLIST } from '@/lib/wordlist';
+import { SIMPLE_SPECS_EXTRA } from './simpleSpecsExtra';
 
 function randHex(bytes: number): string {
   const b = new Uint8Array(bytes);
@@ -209,6 +210,8 @@ export const SIMPLE_SPECS: Record<string, Spec> = {
     },
   },
 };
+
+Object.assign(SIMPLE_SPECS, SIMPLE_SPECS_EXTRA);
 
 export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps) {
   const slug = tool.slug;

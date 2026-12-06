@@ -56,7 +56,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "screenshot-studio",
       "image-compress"
     ],
-    "count": 102,
+    "count": 103,
     "featuredSlugs": [
       "photo-editor",
       "screenshot-studio",
@@ -172,6 +172,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "image-opacity",
       "image-recolor",
       "transparent-bg",
+      "photo-collage",
     ]
   },
   {
@@ -291,7 +292,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "csv-studio",
       "json-studio"
     ],
-    "count": 44,
+    "count": 45,
     "featuredSlugs": [
       "csv-studio",
       "json-studio"
@@ -345,6 +346,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "csv-insert-column",
       "csv-swap-columns",
       "csv-incomplete",
+      "chart-maker",
     ]
   },
   {
@@ -361,7 +363,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "diff-checker",
       "jwt-decoder"
     ],
-    "count": 135,
+    "count": 139,
     "featuredSlugs": [
       "regex-tester",
       "diff-checker",
@@ -513,6 +515,10 @@ export const CATEGORIES: CategoryMeta[] = [
       "rsa-key-generator",
       "og-image-maker",
       "crontab-guru",
+      "mcp-config-generator",
+      "context-window",
+      "model-comparison",
+      "airgap-transfer",
     ]
   },
   {
@@ -529,7 +535,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "latex-editor",
       "text-cleaner"
     ],
-    "count": 79,
+    "count": 83,
     "featuredSlugs": [
       "markdown-editor",
       "latex-editor",
@@ -619,6 +625,10 @@ export const CATEGORIES: CategoryMeta[] = [
       "wrap-text",
       "truncate-text",
       "text-sum",
+      "anagram-solver",
+      "emoji-picker",
+      "prompt-library",
+      "ai-instruction-diff",
     ]
   },
   {
@@ -762,7 +772,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "unit-converter",
       "qr-generator"
     ],
-    "count": 100,
+    "count": 107,
     "featuredSlugs": [
       "scientific-calculator-pro",
       "unit-converter",
@@ -872,6 +882,13 @@ export const CATEGORIES: CategoryMeta[] = [
       "decimal-to-time",
       "truncate-time",
       "days-between",
+      "currency-converter",
+      "wordle-solver",
+      "group-maker",
+      "bingo-card-generator",
+      "periodic-table",
+      "notepad",
+      "todo-list",
     ]
   },
   {
@@ -888,7 +905,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "receipt-generator",
       "quote-generator"
     ],
-    "count": 32,
+    "count": 34,
     "featuredSlugs": [
       "invoice-generator",
       "receipt-generator",
@@ -929,7 +946,9 @@ export const CATEGORIES: CategoryMeta[] = [
       "mortgage-calculator",
       "vcard-qr",
       "barcode-generator",
-      "amount-in-words"
+      "amount-in-words",
+      "ai-cost-calculator",
+      "habit-tracker",
     ]
   },
   {
@@ -1082,7 +1101,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "audio-trimmer",
       "video-frames"
     ],
-    "count": 42,
+    "count": 43,
     "featuredSlugs": [
       "audio-inspector",
       "audio-trimmer",
@@ -1134,6 +1153,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "video-converter",
       "gif-maker",
       "merge-audio",
+      "subtitle-studio",
     ]
   },
   {
@@ -7401,6 +7421,186 @@ export const TOOLS: ToolDef[] = [
     "primaryCategory": "pdf",
     "categories": [
       "pdf"
+    ]
+  },
+  {
+    "slug": "currency-converter",
+    "name": "Currency Converter",
+    "desc": "Convert between 30+ currencies with a static rate table (no network)",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "wordle-solver",
+    "name": "Wordle Solver",
+    "desc": "Find 5-letter words matching a known pattern",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "anagram-solver",
+    "name": "Anagram Solver",
+    "desc": "Find words hidden in a set of letters",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "group-maker",
+    "name": "Random Group Maker",
+    "desc": "Shuffle names into random groups",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "bingo-card-generator",
+    "name": "Bingo Card Generator",
+    "desc": "Generate a random 5x5 bingo card",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "periodic-table",
+    "name": "Periodic Table",
+    "desc": "Lookup all 118 elements by number, symbol or name",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "emoji-picker",
+    "name": "Emoji Picker",
+    "desc": "Search and copy emojis by keyword",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "prompt-library",
+    "name": "Prompt Library",
+    "desc": "Ready-to-use prompts for common LLM tasks",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "mcp-config-generator",
+    "name": "MCP Config Generator",
+    "desc": "Build an MCP server JSON config",
+    "primaryCategory": "developer",
+    "categories": [
+      "developer"
+    ]
+  },
+  {
+    "slug": "ai-instruction-diff",
+    "name": "Instruction Diff",
+    "desc": "Line-by-line diff of two system prompts",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "ai-cost-calculator",
+    "name": "AI Cost Calculator",
+    "desc": "Estimate LLM API cost per call and per month",
+    "primaryCategory": "business",
+    "categories": [
+      "business"
+    ]
+  },
+  {
+    "slug": "context-window",
+    "name": "LLM Context Window",
+    "desc": "Context size and pricing of major models",
+    "primaryCategory": "developer",
+    "categories": [
+      "developer"
+    ]
+  },
+  {
+    "slug": "model-comparison",
+    "name": "Model Comparison",
+    "desc": "Compare context and pricing of two LLMs",
+    "primaryCategory": "developer",
+    "categories": [
+      "developer"
+    ]
+  },
+  {
+    "slug": "subtitle-studio",
+    "name": "Subtitle Studio (SRT)",
+    "desc": "Parse, inspect and re-export SRT subtitles",
+    "primaryCategory": "media",
+    "categories": [
+      "media"
+    ]
+  },
+  {
+    "slug": "chart-maker",
+    "name": "Chart Maker",
+    "desc": "Turn label,value lines into a bar or line SVG chart",
+    "primaryCategory": "data",
+    "categories": [
+      "data"
+    ]
+  },
+  {
+    "slug": "airgap-transfer",
+    "name": "Airgap Transfer (QR chunks)",
+    "desc": "Encode data into a ZIP of chunked QR codes for offline transfer",
+    "primaryCategory": "developer",
+    "categories": [
+      "developer"
+    ]
+  },
+  {
+    "slug": "photo-collage",
+    "name": "Photo Collage",
+    "desc": "Arrange multiple images into a grid collage",
+    "primaryCategory": "images",
+    "categories": [
+      "images"
+    ]
+  },
+  {
+    "slug": "notepad",
+    "name": "Notepad",
+    "desc": "Local-only notepad saved in the browser",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "todo-list",
+    "name": "Todo List",
+    "desc": "Local-only todo list with checkboxes",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "habit-tracker",
+    "name": "Habit Tracker",
+    "desc": "Mark a habit done each day, see a 30-day streak grid",
+    "primaryCategory": "business",
+    "categories": [
+      "business"
     ]
   },
 ];
