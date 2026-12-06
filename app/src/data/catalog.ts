@@ -1,3 +1,5 @@
+import { FR_TOOLS } from '@/lib/i18n.fr';
+
 // Auto-generated complete catalog of all 548 browser tools and 13 categories.
 
 export type CategoryId =
@@ -7660,29 +7662,7 @@ export const FAVORITE_STARTERS: string[] = [
 
 export const LANGUAGES = [
   { code: 'en', short: 'EN', native: 'English' },
-  { code: 'zh', short: 'ZH', native: '简体中文' },
-  { code: 'ja', short: 'JA', native: '日本語' },
-  { code: 'es', short: 'ES', native: 'Español' },
   { code: 'fr', short: 'FR', native: 'Français' },
-  { code: 'de', short: 'DE', native: 'Deutsch' },
-  { code: 'hi', short: 'HI', native: 'हिन्दी' },
-  { code: 'pt', short: 'PT', native: 'Português' },
-  { code: 'ru', short: 'RU', native: 'Русский' },
-  { code: 'te', short: 'TE', native: 'తెలుగు' },
-  { code: 'ta', short: 'TA', native: 'தமிழ்' },
-  { code: 'pl', short: 'PL', native: 'Polski' },
-  { code: 'nl', short: 'NL', native: 'Nederlands' },
-  { code: 'kn', short: 'KN', native: 'ಕನ್ನಡ' },
-  { code: 'vi', short: 'VI', native: 'Tiếng Việt' },
-  { code: 'id', short: 'ID', native: 'Bahasa Indonesia' },
-  { code: 'ur', short: 'UR', native: 'اردو' },
-  { code: 'bho', short: 'BHO', native: 'भोजपुरी' },
-  { code: 'mai', short: 'MAI', native: 'मैथिली' },
-  { code: 'ko', short: 'KO', native: '한국어' },
-  { code: 'bn', short: 'BN', native: 'বাংলা' },
-  { code: 'tr', short: 'TR', native: 'Türkçe' },
-  { code: 'el', short: 'EL', native: 'Ελληνικά' },
-  { code: 'ar', short: 'AR', native: 'العربية' },
 ] as const;
 
 export function getToolsForCategory(catId: CategoryId): ToolDef[] {
@@ -7699,13 +7679,17 @@ export function searchTools(query: string, limit = 40): ToolDef[] {
     const nameL = t.name.toLowerCase();
     const slugL = t.slug.toLowerCase();
     const descL = t.desc.toLowerCase();
+    const fr = FR_TOOLS[t.slug];
+    const frName = fr?.name.toLowerCase() ?? '';
+    const frDesc = fr?.desc.toLowerCase() ?? '';
     const catsL = t.categories.join(' ');
     let score = 0;
     if (nameL === q || slugL === q) score += 100;
     else if (nameL.startsWith(q)) score += 60;
     else if (nameL.includes(q)) score += 40;
     else if (slugL.includes(q)) score += 30;
-    else if (descL.includes(q)) score += 15;
+    else if (descL.includes(q) || frDesc.includes(q)) score += 15;
+    else if (frName.includes(q)) score += 35;
     else if (parts.every((p) => nameL.includes(p) || descL.includes(p) || catsL.includes(p) || slugL.includes(p))) score += 10;
     return { t, score };
   })

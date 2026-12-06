@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Search, Star, X, ArrowRight } from 'lucide-react';
+import { useLang } from '@/lib/LangContext';
 import { CATEGORY_BY_ID, searchTools, TOOL_BY_SLUG, type ToolDef } from '@/data/catalog';
 import { getFavorites } from '@/lib/storage';
 import { CategoryIcon } from './Icons';
@@ -13,6 +14,7 @@ interface SearchModalProps {
 }
 
 export function SearchModal({ open, onClose }: SearchModalProps) {
+  const { t } = useLang();
   const router = useRouter();
   const [query, setQuery] = useState('');
   const [activeIdx, setActiveIdx] = useState(0);
@@ -85,7 +87,7 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search 548 tools (PDF, image, JSON, regex, audio...)"
+            placeholder={t('searchPlaceholder') + ' (PDF, image, JSON…)'}
             className="w-full bg-transparent text-[14.5px] font-medium text-[var(--ink)] placeholder:text-[var(--ink-3)] focus:outline-none"
           />
           {query && (

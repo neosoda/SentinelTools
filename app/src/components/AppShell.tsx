@@ -33,6 +33,8 @@ import {
 import { applyTheme, getSettings, updateSettings } from '@/lib/storage';
 import { BrandLogoMark, CategoryIcon } from './Icons';
 import { SearchModal } from './SearchModal';
+import { useLang } from '@/lib/LangContext';
+import { localizeCategory } from '@/lib/i18n';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || '/';
@@ -41,7 +43,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const [searchOpen, setSearchOpen] = useState(false);
   const [localOpen, setLocalOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
-  const [lang, setLang] = useState('en');
+  const { lang, setLang: setLangCtx, t } = useLang();
   const [dark, setDark] = useState(false);
 
   const localRef = useRef<HTMLDivElement>(null);
@@ -65,7 +67,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     const s = getSettings();
-    setLang(s.language || 'en');
     applyTheme(s.theme);
     const isDarkNow =
       s.theme === 'dark' ||
@@ -75,7 +76,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
     const onStorage = () => {
       const next = getSettings();
-      setLang(next.language || 'en');
       const d =
         next.theme === 'dark' ||
         (next.theme === 'system' &&
@@ -128,7 +128,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   };
 
   const selectLang = (code: string) => {
-    setLang(code);
+    setLangCtx(code === 'fr' ? 'fr' : 'en');
     updateSettings({ language: code });
     if (typeof document !== 'undefined') {
       document.documentElement.lang = code;
@@ -137,6 +137,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   };
 
   const currentLangObj = LANGUAGES.find((l) => l.code === lang) || LANGUAGES[0];
+  void currentLangObj;
   const isHome = cleanPath === '/';
   const isRecent = cleanPath === '/recent';
   const isFavorites = cleanPath === '/favorites';
@@ -283,7 +284,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             className={`flex h-10 w-full items-center rounded-md border border-[var(--edge)] bg-white shadow-[var(--sh-sm)] transition-colors hover:border-[var(--edge-strong)] ${
               sidebarCollapsed ? 'justify-center px-0' : 'gap-2 px-2.5 text-left'
             }`}
-            aria-label="Search everything"
+            aria-label="{t('searchPlaceholder')}"
           >
             <Search className="size-4 shrink-0 text-[var(--ink)]" />
             {!sidebarCollapsed && (
@@ -308,9 +309,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <nav className="flex min-h-0 w-full flex-1 flex-col overflow-x-hidden overflow-y-auto px-3 pb-4">
           <ul className="space-y-0.5">
             {[
-              { href: '/', label: 'Home', icon: Home, active: isHome },
-              { href: '/recent/', label: 'Recent', icon: Clock, active: isRecent },
-              { href: '/favorites/', label: 'Favorites', icon: Star, active: isFavorites },
+              { href: '/', label: t('home'), icon: Home, active: isHome },
+              { href: '/recent/', label: t('recent'), icon: Clock, active: isRecent },
+              { href: '/favorites/', label: t('favorites'), icon: Star, active: isFavorites },
             ].map((item) => {
               const Icon = item.icon;
               return (
@@ -357,7 +358,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                       href={`/${cat.id}/`}
                       prefetch={false}
                       aria-current={isActive ? 'page' : undefined}
-                      title={sidebarCollapsed ? `${cat.label} (${cat.count})` : undefined}
+                      title={sidebarCollapsed ? `${localizeCategory(cat, lang).label} (${cat.count})` : undefined}
                       className={`flex h-full min-w-0 flex-1 items-center gap-2.5 text-[13.5px] font-bold ${
                         sidebarCollapsed ? 'justify-center px-0' : 'ps-2'
                       }`}
@@ -369,7 +370,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                         <CategoryIcon category={cat.id} className="size-3" />
                       </span>
                       {!sidebarCollapsed && (
-                        <span className="truncate">{cat.label}</span>
+                        <span className="truncate">{localizeCategory(cat, lang).label}</span>
                       )}
                     </Link>
 
@@ -385,7 +386,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                         <button
                           type="button"
                           onClick={() => toggleCat(cat.id)}
-                          aria-label={`Expand ${cat.label}`}
+                          aria-label={`Expand ${localizeCategory(cat, lang).label}`}
                           aria-expanded={isExpanded}
                           className={`flex size-7 shrink-0 items-center justify-center rounded-[4px] ${
                             isActive
@@ -594,7 +595,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </Link>
               <span className="h-4 w-px bg-[var(--edge-strong)]" />
               <span className="text-[var(--ink-3)]">
-                {activeCategoryMeta.index} / 12 &middot; {activeCategoryMeta.label}
+                {activeCategoryMeta.index} / 14 &middot; {localizeCategory(activeCategoryMeta, lang).label}
               </span>
             </p>
           ) : activeTool && activeCategoryMeta ? (
@@ -604,7 +605,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 className="inline-flex items-center gap-1.5 text-[var(--ink)] hover:opacity-75"
               >
                 <ArrowLeft className="size-3.5" />
-                {activeCategoryMeta.label}
+                {localizeCategory(activeCategoryMeta, lang).label}
               </Link>
               <span className="h-4 w-px bg-[var(--edge-strong)]" />
               <span className="truncate text-[var(--ink-3)]">{activeTool.name}</span>

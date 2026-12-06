@@ -1,4 +1,5 @@
 'use client';
+import { useLang } from '@/lib/LangContext';
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
@@ -173,6 +174,7 @@ const HOME_SHOWCASE_CONFIG: {
 ];
 
 export default function HomePage() {
+  const { t } = useLang();
   const [recent, setRecent] = useState<RecentItem[]>([]);
   const [favorites, setFavorites] = useState<string[]>([]);
 
@@ -183,7 +185,7 @@ export default function HomePage() {
     };
     load();
     window.addEventListener('sentinelstudio-storage-change', load);
-    return () => window.removeEventListener('sentinelstudio-storage-change', load);
+  return () => window.removeEventListener('sentinelstudio-storage-change', load);
   }, []);
 
   const browseCategories = CATEGORIES.filter((c) => !c.isCareer);
@@ -201,7 +203,7 @@ export default function HomePage() {
             <p className="flex flex-wrap items-center gap-2.5 text-[12px] font-semibold text-[#3a372f]">
               <span className="inline-flex items-center gap-1.5">
                 <span className="size-2.5 rounded-full bg-[var(--mint)] border border-[var(--success)]" />
-                SentinelTools &middot; runs in your browser
+                {t('tagline')}
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--edge)] bg-white px-2.5 py-0.5 text-[11.5px] font-bold text-[#3a372f] shadow-[var(--sh-sm)]">
                 <Users className="size-3.5" />
@@ -210,22 +212,22 @@ export default function HomePage() {
             </p>
 
             <h1 className="mt-4 text-[42px] leading-[0.95] font-extrabold tracking-[-0.04em] sm:text-[56px] lg:text-[63px]">
-              Everything
+              {t('hero1')}
               <br />
-              you need.
+              {t('hero2')}
               <br />
               <span className="text-[0.6em] font-bold tracking-[-0.03em]">
-                Right in your{' '}
-                <span className="mark mt-2 bg-[var(--yellow)] px-2">browser.</span>
+                {t('hero3')}{' '}
+                <span className="mark mt-2 bg-[var(--yellow)] px-2">{t('hero4')}</span>
               </span>
             </h1>
 
             <p className="mt-5 text-[15.5px] leading-relaxed text-[var(--ink-2)]">
-              Images. PDFs. Data. Code. Files.{' '}
+              {t('heroLead')}{' '}
               <strong className="font-bold text-[var(--ink)]">
-                All processed directly inside your browser
+                {t('heroStrong')}
               </strong>
-              , your files never leave this device.
+              {t('heroTail')}
             </p>
 
             <p className="mt-3 text-[14px] leading-relaxed text-[var(--ink-3)]">
@@ -837,7 +839,7 @@ export default function HomePage() {
           SentinelTools.
         </p>
         <p className="text-[14px] font-medium text-[var(--ink-2)]">
-          Nothing leaves your device.
+          {t('footerLine')}
         </p>
         <Link prefetch={false}
           href="/contact/"

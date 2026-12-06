@@ -7,6 +7,8 @@ import { CATEGORIES, type CategoryMeta, type ToolDef } from '@/data/catalog';
 import { getRecent } from '@/lib/storage';
 import { CategoryIcon, ToolIcon } from './Icons';
 import { FeaturedIllustration } from './FeaturedIllustrations';
+import { useLang } from '@/lib/LangContext';
+import { localizeTool, localizeCategory } from '@/lib/i18n';
 
 interface CategoryViewProps {
   meta: CategoryMeta;
@@ -35,6 +37,9 @@ function getFormatBadge(tool: ToolDef, catId: string): string {
 }
 
 export function CategoryView({ meta, featured, popular, all }: CategoryViewProps) {
+  const { lang, t } = useLang();
+  const lmeta = localizeCategory(meta, lang);
+  const l = (tool: ToolDef) => localizeTool(tool, lang);
   const [filter, setFilter] = useState('');
   const [sortMode, setSortMode] = useState<SortMode>('recommended');
   const [formatFilter, setFormatFilter] = useState<string>('all');
@@ -82,13 +87,13 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
     let list = all.filter((t) => {
       if (formatFilter !== 'all') {
         const badge = getFormatBadge(t, meta.id);
-        const hay = `${badge} ${t.slug} ${t.name} ${t.desc}`.toLowerCase();
+        const hay = `${badge} ${t.slug} ${t.name} ${t.desc} ${l(t).name} ${l(t).desc}`.toLowerCase();
         if (!hay.includes(formatFilter.toLowerCase())) return false;
       }
       if (!q) return true;
       return (
-        t.name.toLowerCase().includes(q) ||
-        t.desc.toLowerCase().includes(q) ||
+        t.name.toLowerCase().includes(q) || l(t).name.toLowerCase().includes(q) ||
+        t.desc.toLowerCase().includes(q) || l(t).desc.toLowerCase().includes(q) ||
         t.slug.toLowerCase().includes(q)
       );
     });
@@ -162,11 +167,11 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
             </p>
 
             <h1 className="mt-3 text-[48px] leading-[0.95] font-extrabold tracking-[-0.04em] text-[var(--ink)] md:text-[80px]">
-              {meta.heading}
+              {lmeta.heading}
             </h1>
 
             <p className="mt-3 text-[14px] leading-relaxed text-[var(--ink-2)] md:text-[17px]">
-              {meta.description}
+              {lmeta.description}
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-3">
@@ -199,7 +204,7 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
                   className="card card-interactive flex h-full flex-col overflow-hidden"
                 >
                   <div className="flex items-center justify-between px-4 py-2.5 text-[11.5px] font-semibold text-[var(--ink-3)]">
-                    <span>{meta.label}</span>
+                    <span>{lmeta.label}</span>
                     <span>Featured</span>
                   </div>
                   <div
@@ -216,11 +221,11 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
                         <ToolIcon slug={tool.slug} category={meta.id} className="size-4" />
                       </span>
                       <h3 className="text-[21px] font-extrabold tracking-[-0.02em] text-[var(--ink)]">
-                        {tool.name}
+                        {l(tool).name}
                       </h3>
                     </div>
                     <p className="mt-2 text-[13px] leading-snug text-[var(--ink-3)]">
-                      {tool.desc}
+                      {l(tool).desc}
                     </p>
                     <div className="mt-4 flex justify-end text-[13px] font-bold text-[var(--ink)]">
                       Open &rarr;
@@ -272,7 +277,7 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3 flex-1 min-w-[200px]">
             <h2 id="cat-all" className="text-[24px] leading-none font-extrabold tracking-[-0.03em]">
-              All {meta.label} tools
+              {t('allTools') + ' — ' + lmeta.label}
             </h2>
             <div className="h-px flex-1 bg-[var(--edge)]" />
           </div>
@@ -282,7 +287,7 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
               type="text"
               value={filter}
               onChange={(e) => setFilter(e.target.value)}
-              placeholder={`Filter ${meta.count} ${meta.label.toLowerCase()} tools...`}
+              placeholder={`${t('search')} ${meta.count} ${lmeta.label.toLowerCase()}…`}
               className="jk-input w-full py-1.5 pl-8 pr-3 text-[12.5px]"
             />
           </div>

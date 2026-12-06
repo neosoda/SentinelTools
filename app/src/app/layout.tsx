@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { AppShell } from '@/components/AppShell';
+import { LangProvider } from '@/lib/LangContext';
 
 export const metadata: Metadata = {
   title: 'SentinelTools: 540+ Free Online Tools, No Upload',
@@ -22,7 +23,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className="antialiased">
-        <AppShell>{children}</AppShell>
+        <LangProvider><AppShell>{children}</AppShell></LangProvider>
       </body>
     </html>
   );
