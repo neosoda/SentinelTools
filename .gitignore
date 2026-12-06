@@ -4,3 +4,11 @@ out/
 .scratch/
 *.log
 .DS_Store
+/capture/
+/checks/
+/inbox/
+/investigation.cany/
+/craft.json
+/feed.json
+/build-activity.log
+/usage.json
