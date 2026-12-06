@@ -56,7 +56,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "screenshot-studio",
       "image-compress"
     ],
-    "count": 99,
+    "count": 102,
     "featuredSlugs": [
       "photo-editor",
       "screenshot-studio",
@@ -168,7 +168,10 @@ export const CATEGORIES: CategoryMeta[] = [
       "noise-texture-generator",
       "css-pattern-generator",
       "gif-frames",
-      "webcam-photo"
+      "webcam-photo",
+      "image-opacity",
+      "image-recolor",
+      "transparent-bg",
     ]
   },
   {
@@ -186,7 +189,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "pdf-compress",
       "pdf-merge"
     ],
-    "count": 62,
+    "count": 73,
     "featuredSlugs": [
       "pdf-editor",
       "pdf-studio",
@@ -261,7 +264,18 @@ export const CATEGORIES: CategoryMeta[] = [
       "pdf-resize",
       "pdf-margins",
       "pdf-interleave",
-      "latex-editor"
+      "latex-editor",
+      "pdf-add-blank-page",
+      "pdf-edit-metadata",
+      "pdf-form-fill",
+      "pdf-invert-colors",
+      "pdf-to-greyscale",
+      "pdf-remove-annotations",
+      "pdf-split-in-half",
+      "pdf-pages-to-zip",
+      "pdf-to-epub",
+      "pdf-to-markdown",
+      "svg-to-pdf",
     ]
   },
   {
@@ -277,7 +291,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "csv-studio",
       "json-studio"
     ],
-    "count": 38,
+    "count": 44,
     "featuredSlugs": [
       "csv-studio",
       "json-studio"
@@ -324,7 +338,13 @@ export const CATEGORIES: CategoryMeta[] = [
       "json-to-typescript",
       "csv-to-sql",
       "json-to-sql",
-      "mock-csv"
+      "mock-csv",
+      "csv-transpose",
+      "csv-to-xml",
+      "csv-to-yaml",
+      "csv-insert-column",
+      "csv-swap-columns",
+      "csv-incomplete",
     ]
   },
   {
@@ -341,7 +361,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "diff-checker",
       "jwt-decoder"
     ],
-    "count": 134,
+    "count": 135,
     "featuredSlugs": [
       "regex-tester",
       "diff-checker",
@@ -491,7 +511,8 @@ export const CATEGORIES: CategoryMeta[] = [
       "key-pair-generator",
       "ssh-key-generator",
       "rsa-key-generator",
-      "og-image-maker"
+      "og-image-maker",
+      "crontab-guru",
     ]
   },
   {
@@ -508,7 +529,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "latex-editor",
       "text-cleaner"
     ],
-    "count": 69,
+    "count": 79,
     "featuredSlugs": [
       "markdown-editor",
       "latex-editor",
@@ -587,7 +608,17 @@ export const CATEGORIES: CategoryMeta[] = [
       "unicode-inspector",
       "text-redactor",
       "encrypt-text",
-      "decrypt-text"
+      "decrypt-text",
+      "extract-substring",
+      "hidden-chars",
+      "palindrome-checker",
+      "create-palindrome",
+      "randomize-case",
+      "censor-text",
+      "text-unwrap",
+      "wrap-text",
+      "truncate-text",
+      "text-sum",
     ]
   },
   {
@@ -731,7 +762,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "unit-converter",
       "qr-generator"
     ],
-    "count": 91,
+    "count": 100,
     "featuredSlugs": [
       "scientific-calculator-pro",
       "unit-converter",
@@ -831,7 +862,16 @@ export const CATEGORIES: CategoryMeta[] = [
       "metronome",
       "salary-calculator",
       "roi-calculator",
-      "freelance-rate-calculator"
+      "freelance-rate-calculator",
+      "arithmetic-sequence",
+      "random-port",
+      "leap-year",
+      "seconds-to-hms",
+      "hms-to-seconds",
+      "time-to-decimal",
+      "decimal-to-time",
+      "truncate-time",
+      "days-between",
     ]
   },
   {
@@ -966,7 +1006,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "text-redactor",
       "passphrase-generator"
     ],
-    "count": 36,
+    "count": 44,
     "featuredSlugs": [
       "password-generator",
       "text-redactor"
@@ -1017,7 +1057,15 @@ export const CATEGORIES: CategoryMeta[] = [
       "pdf-change-password",
       "pdf-restrict",
       "jwt-generator",
-      "file-inspector"
+      "file-inspector",
+      "passphrase-generator",
+      "api-key-generator",
+      "hex-key-generator",
+      "django-secret-key",
+      "mongodb-objectid",
+      "wifi-password-generator",
+      "alphanumeric-token",
+      "jwt-secret-generator",
     ]
   },
   {
@@ -1034,7 +1082,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "audio-trimmer",
       "video-frames"
     ],
-    "count": 41,
+    "count": 42,
     "featuredSlugs": [
       "audio-inspector",
       "audio-trimmer",
@@ -1084,7 +1132,8 @@ export const CATEGORIES: CategoryMeta[] = [
       "video-rotate",
       "video-speed",
       "video-converter",
-      "gif-maker"
+      "gif-maker",
+      "merge-audio",
     ]
   },
   {
@@ -6911,6 +6960,447 @@ export const TOOLS: ToolDef[] = [
     "primaryCategory": "network",
     "categories": [
       "network"
+    ]
+  },
+  {
+    "slug": "csv-transpose",
+    "name": "CSV Transpose",
+    "desc": "Swap rows and columns of a CSV table",
+    "primaryCategory": "data",
+    "categories": [
+      "data"
+    ]
+  },
+  {
+    "slug": "csv-to-xml",
+    "name": "CSV to XML",
+    "desc": "Convert a CSV table to an XML document",
+    "primaryCategory": "data",
+    "categories": [
+      "data"
+    ]
+  },
+  {
+    "slug": "csv-to-yaml",
+    "name": "CSV to YAML",
+    "desc": "Convert CSV rows to a YAML list of objects",
+    "primaryCategory": "data",
+    "categories": [
+      "data"
+    ]
+  },
+  {
+    "slug": "csv-insert-column",
+    "name": "CSV Insert Column",
+    "desc": "Insert a new column at a given position",
+    "primaryCategory": "data",
+    "categories": [
+      "data"
+    ]
+  },
+  {
+    "slug": "csv-swap-columns",
+    "name": "CSV Swap Columns",
+    "desc": "Exchange two columns by index",
+    "primaryCategory": "data",
+    "categories": [
+      "data"
+    ]
+  },
+  {
+    "slug": "csv-incomplete",
+    "name": "CSV Incomplete Rows",
+    "desc": "Find rows whose field count differs from the header",
+    "primaryCategory": "data",
+    "categories": [
+      "data"
+    ]
+  },
+  {
+    "slug": "extract-substring",
+    "name": "Extract Substring",
+    "desc": "Cut a substring by start/end index (negatives count from the end)",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "hidden-chars",
+    "name": "Hidden Character Detector",
+    "desc": "Reveal zero-width spaces, BOM, NBSP and other invisible characters",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "palindrome-checker",
+    "name": "Palindrome Checker",
+    "desc": "Check whether a text reads the same backwards",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "create-palindrome",
+    "name": "Palindrome Maker",
+    "desc": "Turn any text into a palindrome",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "randomize-case",
+    "name": "Randomize Case",
+    "desc": "Randomly upper/lowercase every letter",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "censor-text",
+    "name": "Censor Words",
+    "desc": "Mask sensitive words with blocks",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "text-unwrap",
+    "name": "Unwrap Lines",
+    "desc": "Join wrapped lines into a single paragraph",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "wrap-text",
+    "name": "Wrap Text",
+    "desc": "Hard-wrap text at a given line width",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "truncate-text",
+    "name": "Truncate Text",
+    "desc": "Shorten text to a maximum length with an ellipsis",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "text-sum",
+    "name": "Sum Numbers in Text",
+    "desc": "Find all numbers in a text and compute their sum",
+    "primaryCategory": "text",
+    "categories": [
+      "text"
+    ]
+  },
+  {
+    "slug": "arithmetic-sequence",
+    "name": "Arithmetic Sequence",
+    "desc": "Generate terms and sum of an arithmetic sequence",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "random-port",
+    "name": "Random Port Generator",
+    "desc": "Random TCP/UDP port in a given range",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "leap-year",
+    "name": "Leap Year Checker",
+    "desc": "Tell whether a year is a leap year",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "seconds-to-hms",
+    "name": "Seconds to HH:MM:SS",
+    "desc": "Convert a number of seconds to clock time",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "hms-to-seconds",
+    "name": "HH:MM:SS to Seconds",
+    "desc": "Convert clock time to total seconds",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "time-to-decimal",
+    "name": "Time to Decimal Hours",
+    "desc": "Convert HH:MM:SS to decimal hours",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "decimal-to-time",
+    "name": "Decimal Hours to Time",
+    "desc": "Convert decimal hours to HH:MM:SS",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "truncate-time",
+    "name": "Truncate Time",
+    "desc": "Round a time down to the hour or minute",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "days-between",
+    "name": "Days Between Dates",
+    "desc": "Number of days between two dates",
+    "primaryCategory": "utilities",
+    "categories": [
+      "utilities"
+    ]
+  },
+  {
+    "slug": "crontab-guru",
+    "name": "Crontab Guru (next runs)",
+    "desc": "Compute the next execution times of a cron expression",
+    "primaryCategory": "developer",
+    "categories": [
+      "developer"
+    ]
+  },
+  {
+    "slug": "merge-audio",
+    "name": "Merge Audio Files",
+    "desc": "Concatenate audio files into one WAV",
+    "primaryCategory": "media",
+    "categories": [
+      "media"
+    ]
+  },
+  {
+    "slug": "image-opacity",
+    "name": "Image Opacity",
+    "desc": "Change the opacity of an image (PNG output)",
+    "primaryCategory": "images",
+    "categories": [
+      "images"
+    ]
+  },
+  {
+    "slug": "image-recolor",
+    "name": "Recolor Image",
+    "desc": "Replace one color by another within a tolerance",
+    "primaryCategory": "images",
+    "categories": [
+      "images"
+    ]
+  },
+  {
+    "slug": "transparent-bg",
+    "name": "Transparent Background",
+    "desc": "Make the border color transparent",
+    "primaryCategory": "images",
+    "categories": [
+      "images"
+    ]
+  },
+  {
+    "slug": "passphrase-generator",
+    "name": "Memorable Passphrase Generator",
+    "desc": "Diceware-style passphrase from a 330-word list (GenSentinel wordlist)",
+    "primaryCategory": "security",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "slug": "api-key-generator",
+    "name": "API Key Generator",
+    "desc": "Random API key with optional prefix and charset",
+    "primaryCategory": "security",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "slug": "hex-key-generator",
+    "name": "Hex Key Generator",
+    "desc": "Random cryptographic key in hex",
+    "primaryCategory": "security",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "slug": "django-secret-key",
+    "name": "Django SECRET_KEY Generator",
+    "desc": "Random 50-char key for Django settings",
+    "primaryCategory": "security",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "slug": "mongodb-objectid",
+    "name": "MongoDB ObjectId Generator",
+    "desc": "Random 24-char hex ObjectId with timestamp prefix",
+    "primaryCategory": "security",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "slug": "wifi-password-generator",
+    "name": "WiFi Password Generator",
+    "desc": "Ambiguity-free random WiFi password",
+    "primaryCategory": "security",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "slug": "alphanumeric-token",
+    "name": "Alphanumeric Token",
+    "desc": "Random URL-safe alphanumeric token",
+    "primaryCategory": "security",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "slug": "jwt-secret-generator",
+    "name": "JWT Secret Generator",
+    "desc": "Random base64 secret for signing JWTs",
+    "primaryCategory": "security",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "slug": "pdf-add-blank-page",
+    "name": "PDF Add Blank Page",
+    "desc": "Insert a blank page at any position",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "pdf-edit-metadata",
+    "name": "PDF Edit Metadata",
+    "desc": "Set title, author, subject, keywords and creator",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "pdf-form-fill",
+    "name": "PDF Form Filler",
+    "desc": "Fill AcroForm fields from name=value lines and flatten",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "pdf-invert-colors",
+    "name": "PDF Invert Colors",
+    "desc": "Render every page with inverted colors",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "pdf-to-greyscale",
+    "name": "PDF to Greyscale",
+    "desc": "Convert every page to grayscale",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "pdf-remove-annotations",
+    "name": "PDF Remove Annotations",
+    "desc": "Strip comments, highlights and other annotations",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "pdf-split-in-half",
+    "name": "PDF Split Pages in Half",
+    "desc": "Cut every page vertically into left/right halves",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "pdf-pages-to-zip",
+    "name": "PDF Pages to ZIP",
+    "desc": "Export every page as a PNG/JPG inside a ZIP",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "pdf-to-epub",
+    "name": "PDF to EPUB",
+    "desc": "Convert PDF text pages into a valid EPUB ebook",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "pdf-to-markdown",
+    "name": "PDF to Markdown",
+    "desc": "Extract page text as a Markdown document",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
+    ]
+  },
+  {
+    "slug": "svg-to-pdf",
+    "name": "SVG to PDF",
+    "desc": "Render SVG markup into a one-page PDF",
+    "primaryCategory": "pdf",
+    "categories": [
+      "pdf"
     ]
   },
 ];

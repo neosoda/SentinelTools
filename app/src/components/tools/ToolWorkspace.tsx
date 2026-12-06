@@ -15,9 +15,14 @@ import { BusinessEngine } from './engines/BusinessEngine';
 import { SecurityEngine } from './engines/SecurityEngine';
 import { MediaEngine } from './engines/MediaEngine';
 import { NetworkEngine } from './engines/NetworkEngine';
+import { SimpleEngine, SIMPLE_SPECS } from './engines/SimpleEngine';
+import { PdfSimpleEngine, PDF_SPECS } from './engines/PdfSimpleEngine';
 
 function selectEngine(tool: ToolDef): React.ComponentType<ToolEngineProps> {
   const s = tool.slug;
+
+  if (SIMPLE_SPECS[s]) return SimpleEngine;
+  if (PDF_SPECS[s]) return PdfSimpleEngine;
 
   if (tool.primaryCategory === 'network' || s.startsWith('cidr-') || s.startsWith('ipv') || s.startsWith('dns') || s.startsWith('dhcp') || s === 'subnet-calculator' || s === 'ip-converter' || s === 'ip-range-to-cidr' || s === 'eui64-from-mac' || s === 'mac-formats' || s === 'reverse-zone' || s === 'random-ip' || s === 'ip-enumerate' || s === 'nth-ip' || s === 'ip-distance' || s === 'ip-validator' || s === 'ip-regex' || s === 'ip-representations' || s === 'ula-generator' || s === 'solicited-node' || s === 'nat64-address' || s === 'teredo-info' || s === 'vlsm-calculator' || s === 'supernet-calculator' || s === 'subnet-planner') {
     return NetworkEngine;
