@@ -281,10 +281,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <button
             type="button"
             onClick={() => setSearchOpen(true)}
-            className={`flex h-10 w-full items-center rounded-md border border-[var(--edge)] bg-white shadow-[var(--sh-sm)] transition-colors hover:border-[var(--edge-strong)] ${
+            className={`flex h-10 w-full items-center rounded-md border border-[var(--edge)] bg-[var(--surface)] shadow-[var(--sh-sm)] transition-colors hover:border-[var(--edge-strong)] ${
               sidebarCollapsed ? 'justify-center px-0' : 'gap-2 px-2.5 text-left'
             }`}
-            aria-label={t('searchPlaceholder')}
+            aria-label={sidebarCollapsed ? t('openSearch') : undefined}
           >
             <Search className="size-4 shrink-0 text-[var(--ink)]" />
             {!sidebarCollapsed && (
@@ -293,10 +293,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   Search everything
                 </span>
                 <span className="inline-flex items-center gap-0.5">
-                  <kbd className="min-w-[20px] rounded-[3px] border border-[var(--edge)] bg-white px-1 text-center font-mono text-[10.5px] leading-[16px] font-bold text-[var(--ink-2)] shadow-[1px_1px_0_var(--shadow-color)]">
+                  <kbd className="min-w-[20px] rounded-[3px] border border-[var(--edge)] bg-[var(--surface)] px-1 text-center font-mono text-[10.5px] leading-[16px] font-bold text-[var(--ink-2)] shadow-[1px_1px_0_var(--shadow-color)]">
                     Ctrl
                   </kbd>
-                  <kbd className="min-w-[18px] rounded-[3px] border border-[var(--edge)] bg-white px-1 text-center font-mono text-[10.5px] leading-[16px] font-bold text-[var(--ink-2)] shadow-[1px_1px_0_var(--shadow-color)]">
+                  <kbd className="min-w-[18px] rounded-[3px] border border-[var(--edge)] bg-[var(--surface)] px-1 text-center font-mono text-[10.5px] leading-[16px] font-bold text-[var(--ink-2)] shadow-[1px_1px_0_var(--shadow-color)]">
                     K
                   </kbd>
                 </span>
@@ -567,10 +567,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 onClick={() => setSearchOpen(true)}
                 className="flex items-center gap-1.5 text-[12px] font-semibold text-[var(--ink-2)] hover:text-[var(--ink)]"
               >
-                <kbd className="min-w-[20px] rounded-[3px] border border-[var(--edge)] bg-white px-1 text-center font-mono text-[10.5px] leading-[16px] font-bold shadow-[1.5px_1.5px_0_var(--shadow-color)]">
+                <kbd className="min-w-[20px] rounded-[3px] border border-[var(--edge)] bg-[var(--surface)] px-1 text-center font-mono text-[10.5px] leading-[16px] font-bold shadow-[1.5px_1.5px_0_var(--shadow-color)]">
                   Ctrl
                 </kbd>
-                <kbd className="min-w-[18px] rounded-[3px] border border-[var(--edge)] bg-white px-1 text-center font-mono text-[10.5px] leading-[16px] font-bold shadow-[1.5px_1.5px_0_var(--shadow-color)]">
+                <kbd className="min-w-[18px] rounded-[3px] border border-[var(--edge)] bg-[var(--surface)] px-1 text-center font-mono text-[10.5px] leading-[16px] font-bold shadow-[1.5px_1.5px_0_var(--shadow-color)]">
                   K
                 </kbd>
                 <span>search</span>

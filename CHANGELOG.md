@@ -13,6 +13,8 @@ Cette version corrige des écarts entre le catalogue (« 686 outils ») et la r�
 - **SemVer Parser/Calculator, Conventional Commit Builder, Gitignore Generator** : implémentations réelles (SemVer 2.0.0 complet avec tri, 11 types de commit + scope + `!`, 20 modèles) au lieu de sorties statiques.
 - `json-diff` affichait `undefined` ; `csv-swap-columns` plantait hors limites ; `SimpleEngine` affichait une erreur transitoire au premier rendu.
 - Sélecteurs de **langue, thème et réglages** désormais disponibles sur **toutes** les pages (ils n'existaient que sur l'accueil) ; `aria-label` de la recherche (littéral `{t(…)}`).
+- **Mode sombre** : barre de recherche blanche à texte invisible (`bg-white` en dur), bannières de catégorie claires illisibles → tokens de thème ; résultats réseau/simples illisibles à 390 px (colonne de 180 px fixe) → empilés.
+- **Accessibilité** (axe-core, 0 violation A/AA sur 11 pages × 2 thèmes) : nom accessible garanti pour tous les champs/boutons des outils (`lib/a11yNames.ts`), contrastes, boutons icône, interrupteur des réglages.
 - Exemples de marque résiduels (`LocalKit`, `sentinelstudio`) remplacés.
 
 ### Sécurité

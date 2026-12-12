@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Star, ShieldCheck, ArrowLeft } from 'lucide-react';
 import { CATEGORY_BY_ID, TOOL_BY_SLUG, type ToolDef } from '@/data/catalog';
@@ -13,6 +13,7 @@ import {
 import { ToolIcon } from '@/components/Icons';
 import { useLang } from '@/lib/LangContext';
 import { localizeTool, localizeCategory } from '@/lib/i18n';
+import { ensureAccessibleNames } from '@/lib/a11yNames';
 
 export interface ToolEngineProps {
   tool: ToolDef;
@@ -31,6 +32,19 @@ export function ToolShell({
   const { lang, t } = useLang();
   const [initialFile, setInitialFile] = useState<File | null>(null);
   const [initialText, setInitialText] = useState<string | null>(null);
+  const engineRef = useRef<HTMLDivElement>(null);
+
+  // Nom accessible garanti pour les champs/boutons des moteurs (rafraîchi quand l'UI de l'outil change).
+  useEffect(() => {
+    const root = engineRef.current;
+    if (!root) return;
+    const dict = { input: t('input'), output: t('output'), action: t('run') };
+    const apply = () => ensureAccessibleNames(root, dict);
+    apply();
+    const mo = new MutationObserver(apply);
+    mo.observe(root, { childList: true, subtree: true });
+    return () => mo.disconnect();
+  }, [t, tool.slug]);
 
   const cat = CATEGORY_BY_ID[tool.primaryCategory];
   const ltool = localizeTool(tool, lang);
@@ -109,7 +123,7 @@ export function ToolShell({
 
       {/* Main Tool Workspace */}
       <div className="min-h-[360px]">
-        {renderEngine({ tool, initialFile, initialText })}
+        <div ref={engineRef}>{renderEngine({ tool, initialFile, initialText })}</div>
       </div>
 
       {/* Related Tools */}

@@ -51,6 +51,8 @@ jobs:
         run: npm run test:journeys
       - name: Audit comportemental (686 outils)
         run: npm run audit:behavior
+      - name: Accessibilité (axe-core, WCAG A/AA, clair + sombre)
+        run: npm run audit:a11y
       - name: Audit fichiers réels (PDF/image/audio/vidéo/zip)
         run: npm run audit:files
 

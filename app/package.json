@@ -15,7 +15,8 @@
     "test:journeys": "node scripts/journeys.mjs",
     "audit:behavior": "node scripts/behavior-audit.mjs",
     "audit:files": "node scripts/file-audit.mjs",
-    "verify": "tsc --noEmit && vitest run && next build && node scripts/smoke.mjs && node scripts/check-pages.mjs"
+    "verify": "tsc --noEmit && vitest run && next build && node scripts/smoke.mjs && node scripts/check-pages.mjs",
+    "audit:a11y": "node scripts/a11y-audit.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.5",
@@ -40,6 +41,7 @@
     "@types/qrcode": "^1.5.5",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
+    "axe-core": "^4.14.1",
     "playwright": "^1.65.2",
     "tailwindcss": "^4.1.7",
     "typescript": "^5.8.3",

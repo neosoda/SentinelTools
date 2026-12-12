@@ -46,10 +46,10 @@
 
   --cat: var(--yellow);
   --cat-soft: color-mix(in srgb, var(--cat) 22%, transparent);
-  --cat-tint: color-mix(in srgb, var(--cat) 14%, var(--surface));
+  --cat-tint: color-mix(in srgb, var(--cat) 22%, var(--surface));
   --on-cat: #111111;
 
-  --success: #12804a;
+  --success: #0f6e40;
   --success-soft: #12804a1f;
   --warning: #9a6500;
   --warning-soft: #9a65001f;

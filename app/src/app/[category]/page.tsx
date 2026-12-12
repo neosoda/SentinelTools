@@ -44,11 +44,10 @@ export default async function CategoryPage({
     return (
       <div className="mx-auto w-full max-w-[1320px] px-4 py-8 sm:px-6 md:px-10 md:py-10 space-y-8" data-cat="career">
         <header
-          className="relative overflow-hidden rounded-[var(--r-lg)] border border-[var(--edge)] p-6 md:p-10 shadow-[var(--sh)]"
-          style={{ backgroundColor: meta.bannerBg }}
+          className="relative overflow-hidden rounded-[var(--r-lg)] border border-[var(--edge)] bg-[var(--cat-tint)] p-6 md:p-10 shadow-[var(--sh)]"
         >
           <div className="max-w-[672px]">
-            <div className="flex items-center gap-2 text-[12px] font-bold text-[#4d4943]">
+            <div className="flex items-center gap-2 text-[12px] font-bold text-[var(--ink-2)]">
               <span className="rounded border border-[var(--edge)] bg-[var(--surface)] px-1.5 py-0.5 font-mono text-[11px] font-extrabold text-[#111]">
                 00
               </span>
@@ -57,7 +56,7 @@ export default async function CategoryPage({
             <h1 className="mt-3 text-[48px] leading-[0.95] font-extrabold tracking-[-0.04em] text-[#111] md:text-[80px]">
               Career
             </h1>
-            <p className="mt-3 text-[16px] text-[#3a372f]">
+            <p className="mt-3 text-[16px] text-[var(--ink-2)]">
               Opportunities and browser utilities to grow your career.
             </p>
           </div>

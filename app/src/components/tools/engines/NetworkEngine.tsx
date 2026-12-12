@@ -977,7 +977,7 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
         {out?.rows && out.rows.length > 0 && (
           <dl className="divide-y divide-[var(--edge)] overflow-hidden rounded-[10px] border border-[var(--edge)]">
             {out.rows.map(([k, v], i) => (
-              <div key={i} className="grid grid-cols-[180px_1fr] gap-3 bg-[var(--paper)] px-3.5 py-2.5">
+              <div key={i} className="grid grid-cols-1 gap-0.5 sm:grid-cols-[180px_1fr] sm:gap-3 bg-[var(--paper)] px-3.5 py-2.5">
                 <dt className="text-[12px] font-bold text-[var(--ink-3)]">{k}</dt>
                 <dd className="break-all font-mono text-[12.5px]">{v}</dd>
               </div>

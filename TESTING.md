@@ -15,6 +15,7 @@
 | Parcours fonctionnels | Playwright | `npm run test:journeys` | 16 assertions sur les outils à sortie non textuelle : PDF générés valides (pdf-lib), QR régénérés, aller-retour AES-GCM, générateurs mock, playgrounds, canvas |
 | Audit comportemental | Playwright | `npm run audit:behavior` | **686 outils** : aucun message d'erreur interne à l'état initial ni après saisie, la sortie réagit à l'entrée, aucune sortie identique à l'entrée (détecte les outils factices) |
 | Audit fichiers réels | Playwright | `npm run audit:files` | 213 outils à entrée fichier alimentés avec de vrais PNG/JPEG/PDF/WAV/WebM/ZIP ; les téléchargements sont **validés** (PDF rechargé avec pdf-lib, signatures PNG/JPEG/ZIP) |
+| Accessibilité | Playwright + axe-core | `npm run audit:a11y` | 11 pages représentatives, thèmes clair et sombre, règles WCAG 2.0/2.1 A+AA : **0 violation** (corrigées en v1.1.0 : champs sans nom, contrastes, mode sombre illisible) |
 | Conteneur | Docker | voir « Docker » ci-dessous | image runtime démarrée `--read-only --cap-drop ALL`, uid≠0, `/healthz`, CSP, puis E2E complet **à travers nginx + CSP** |
 
 ## Lancer tout d'un coup
@@ -23,7 +24,7 @@
 cd app
 npm run verify                       # tsc + vitest + build + smoke + check-pages
 (cd out && python3 -m http.server 8899 &)   # puis, navigateur :
-npm run test:e2e && npm run test:journeys && npm run audit:behavior && npm run audit:files
+npm run test:e2e && npm run test:journeys && npm run audit:behavior && npm run audit:a11y && npm run audit:files
 # Chromium système au lieu de celui de Playwright : PW_CHROMIUM=/chemin/chromium
 ```
 
