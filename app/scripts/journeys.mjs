@@ -2,7 +2,10 @@
 // Usage : serveur sur BASE_URL (défaut 8899) ; node scripts/journeys.mjs
 import { chromium } from 'playwright';
 import { PDFDocument } from 'pdf-lib';
-import { readFileSync } from 'node:fs';
+import JSZip from 'jszip';
+import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 
 const BASE = process.env.BASE_URL || 'http://localhost:8899';
 const browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM, args: ['--no-sandbox'] } : {});
@@ -81,6 +84,27 @@ await open('code-to-image');
 const cv = () => page.evaluate(() => document.querySelector('main canvas')?.toDataURL().length ?? 0);
 const c1 = await cv(); await ta(0).fill('const answer = 42;\nconsole.log(answer);'); await page.waitForTimeout(700);
 check('code-to-image : canvas redessiné', (await cv()) !== c1 && (await cv()) > 500);
+
+// DOCX / PPTX -> PDF : une diapositive par page, texte extrait (entités décodées)
+{
+  const dir = mkdtempSync(join(tmpdir(), 'st-office-'));
+  const ct = '<?xml version="1.0"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="xml" ContentType="application/xml"/></Types>';
+  const docx = new JSZip(); docx.file('[Content_Types].xml', ct);
+  docx.file('word/document.xml', '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + Array.from({ length: 70 }, (_, i) => `<w:p><w:r><w:t>Paragraphe ${i + 1} Tom &amp; Jerry</w:t></w:r></w:p>`).join('') + '</w:body></w:document>');
+  const pptx = new JSZip(); pptx.file('[Content_Types].xml', ct);
+  for (const i of [1, 2, 10]) pptx.file(`ppt/slides/slide${i}.xml`, `<p:sld xmlns:p="x" xmlns:a="y"><a:p><a:r><a:t>Slide ${i} titre</a:t></a:r></a:p></p:sld>`);
+  const files = { docx: join(dir, 't.docx'), pptx: join(dir, 't.pptx') };
+  writeFileSync(files.docx, await docx.generateAsync({ type: 'nodebuffer' })); writeFileSync(files.pptx, await pptx.generateAsync({ type: 'nodebuffer' }));
+  for (const [slug, f, minPages, exact] of [['docx-to-pdf', files.docx, 2, false], ['pptx-to-pdf', files.pptx, 3, true]]) {
+    try {
+      await open(slug);
+      await page.locator('main input[type=file]').first().setInputFiles(f); await page.waitForTimeout(800);
+      const [dl] = await Promise.all([page.waitForEvent('download', { timeout: 10000 }), page.getByRole('button', { name: /Convert|Run|Download|Create|Generate/i }).first().click()]);
+      const doc = await PDFDocument.load(readFileSync(await dl.path()));
+      check(`${slug} : ${exact ? minPages + ' diapositives = ' + minPages + ' pages' : 'document long -> plusieurs pages'}`, exact ? doc.getPageCount() === minPages : doc.getPageCount() >= minPages, `${doc.getPageCount()} pages`);
+    } catch (e) { check(`${slug} -> PDF`, false, e.message.slice(0, 80)); }
+  }
+}
 
 await browser.close();
 let fail = 0;

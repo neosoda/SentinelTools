@@ -6,7 +6,10 @@ Lots 1–10 livrés en v1.0.0 ; **v1.1.0 (2026-12-12)** : audit comportemental c
 
 ### Limites connues (v1.1.0)
 - Build Docker complet (`npm ci` dans BuildKit) non rejoué dans le bac à sable de développement (pas d'accès registry depuis BuildKit) : étage runtime validé localement, build complet couvert par la CI.
-- `docx-to-pdf`, `pptx-to-pdf`, `font-inspector` : non couverts par l'audit fichiers (fixtures à ajouter).
+- `font-inspector` : non couvert par l'audit fichiers (pas de fixture de police). `docx-to-pdf`/`pptx-to-pdf` : conversion **texte uniquement** (couverte par `journeys.mjs`).
+- Les libellés internes des moteurs (« Run », « Result », noms de champs) sont en anglais ; seuls l'interface du shell, les noms et descriptions des 686 outils sont traduits en français.
+- Web Workers non généralisés : les traitements lourds (gros PDF/vidéos) s'exécutent sur le thread principal avec chargement paresseux des bibliothèques.
+- La matrice `FEATURE_MATRIX.md` n'a pas pu être re-vérifiée contre les dépôts sources (accès GitHub limité à SentinelTools dans cette session).
 - Pas encore de test d'accessibilité automatisé (axe) ni de comparaison visuelle ; contrastes et navigation clavier à auditer.
 - `aria-label` de plusieurs boutons du shell encore en anglais seulement.
 

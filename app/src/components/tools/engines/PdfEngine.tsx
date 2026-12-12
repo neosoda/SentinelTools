@@ -1,5 +1,6 @@
 'use client';
 
+import { docxParagraphs, pptxSlideParagraphs, sortSlideNames, wrapText, toSupportedChars } from '@/lib/office';
 import React, { useEffect, useRef, useState } from 'react';
 import { PDFDocument, StandardFonts, rgb, degrees } from 'pdf-lib';
 import JSZip from 'jszip';
@@ -231,36 +232,56 @@ export function PdfEngine({ tool, initialFile }: ToolEngineProps) {
         return;
       }
 
-      // 2. DOCX / PPTX text-to-PDF via JSZip XML parsing
+      // 2. DOCX / PPTX → PDF (texte) : paragraphes, titres, une diapositive par page ; entités XML décodées
       if (isDocxOrPptx && files[0]) {
         const zip = await JSZip.loadAsync(await files[0].arrayBuffer());
-        const xmlFiles = Object.keys(zip.files).filter((k) =>
-          slug === 'docx-to-pdf' ? k === 'word/document.xml' : /^ppt\/slides\/slide\d+\.xml$/.test(k)
-        );
-        const texts: string[] = [];
-        for (const xf of xmlFiles.sort()) {
-          const xml = await zip.files[xf].async('text');
-          const matches = [...xml.matchAll(/<[^>]*:t[^>]*>([^<]+)<\/[^>]*:t>/g)].map((m) => m[1]);
-          if (matches.length) texts.push(matches.join(' '));
-        }
+        const isDocx = slug === 'docx-to-pdf';
         const doc = await PDFDocument.create();
         const font = await doc.embedFont(StandardFonts.Helvetica);
-        let page = doc.addPage([595, 842]);
-        let y = 790;
-        for (const para of texts) {
-          const chunks = para.match(/.{1,80}(\s|$)|.{1,80}/g) || [para];
-          for (const ch of chunks) {
-            if (y < 54) {
-              page = doc.addPage([595, 842]);
-              y = 790;
+        const bold = await doc.embedFont(StandardFonts.HelveticaBold);
+        const okChars = new Set(font.getCharacterSet());
+        const clean = (t: string) => toSupportedChars(t, okChars);
+        if (isDocx) {
+          const entry = zip.files['word/document.xml'];
+          if (!entry) throw new Error('Not a valid .docx file (word/document.xml missing)');
+          const paras = docxParagraphs(await entry.async('text'));
+          const [W, H, M] = [595, 842, 56];
+          let page = doc.addPage([W, H]);
+          let y = H - M;
+          for (const p of paras) {
+            const size = p.heading === 1 ? 20 : p.heading === 2 ? 16 : p.heading === 3 ? 13.5 : 11;
+            const f = p.heading ? bold : font;
+            const lead = size * 1.4;
+            const lines = p.text ? wrapText(clean(p.text), Math.floor((W - 2 * M) / (size * 0.5))) : [''];
+            for (const ln of lines) {
+              if (y < M) { page = doc.addPage([W, H]); y = H - M; }
+              if (ln) page.drawText(ln, { x: M, y, size, font: f, color: rgb(0.1, 0.1, 0.1) });
+              y -= lead;
             }
-            page.drawText(ch.trim(), { x: 48, y, size: 11, font });
-            y -= 16;
+            y -= size * 0.4;
           }
-          y -= 10;
+        } else {
+          const names = sortSlideNames(Object.keys(zip.files).filter((k) => /^ppt\/slides\/slide\d+\.xml$/.test(k)));
+          if (!names.length) throw new Error('Not a valid .pptx file (no slides found)');
+          const [W, H, M] = [842, 595, 48];
+          for (const [i, n] of names.entries()) {
+            let page = doc.addPage([W, H]);
+            let y = H - M;
+            page.drawText(`Slide ${i + 1}`, { x: M, y, size: 9, font, color: rgb(0.5, 0.5, 0.5) });
+            y -= 34;
+            for (const [j, para] of pptxSlideParagraphs(await zip.files[n].async('text')).entries()) {
+              const size = j === 0 ? 24 : 15;
+              for (const ln of wrapText(clean(para), Math.floor((W - 2 * M) / (size * 0.5)))) {
+                if (y < M) { page = doc.addPage([W, H]); y = H - M; }
+                page.drawText(ln, { x: M, y, size, font: j === 0 ? bold : font, color: rgb(0.1, 0.1, 0.1) });
+                y -= size * 1.45;
+              }
+              y -= 8;
+            }
+          }
         }
         downloadBytes(await doc.save(), files[0].name.replace(/\.(docx|pptx)$/i, '.pdf'));
-        setStatus('Converted to PDF locally!');
+        setStatus('Converted to PDF locally (text only: images, tables and rich formatting are not rendered).');
         return;
       }
 

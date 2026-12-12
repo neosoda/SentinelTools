@@ -11,6 +11,7 @@ Cette version corrige des écarts entre le catalogue (« 686 outils ») et la r�
 - **ULA Generator** : préfixe `253…` (décimal) au lieu de `fd…` → erreur BigInt.
 - **DMARC / DKIM** : les noms avec `_` (`_dmarc.…`) étaient rejetés par la validation DoH.
 - **SemVer Parser/Calculator, Conventional Commit Builder, Gitignore Generator** : implémentations réelles (SemVer 2.0.0 complet avec tri, 11 types de commit + scope + `!`, 20 modèles) au lieu de sorties statiques.
+- **Word/PowerPoint → PDF** : tous les paragraphes étaient fusionnés en un bloc, entités XML (`&amp;`) non décodées, plantage sur les caractères hors WinAnsi, PPTX sur une seule page malgré « une diapositive par page ». Réécrit (`lib/office.ts`) : paragraphes, titres, tabulations, tri numérique des diapositives, 1 diapositive = 1 page (paysage). Texte uniquement (images/tableaux non rendus, indiqué à l'utilisateur).
 - `json-diff` affichait `undefined` ; `csv-swap-columns` plantait hors limites ; `SimpleEngine` affichait une erreur transitoire au premier rendu.
 - Sélecteurs de **langue, thème et réglages** désormais disponibles sur **toutes** les pages (ils n'existaient que sur l'accueil) ; `aria-label` de la recherche (littéral `{t(…)}`).
 - **Mode sombre** : barre de recherche blanche à texte invisible (`bg-white` en dur), bannières de catégorie claires illisibles → tokens de thème ; résultats réseau/simples illisibles à 390 px (colonne de 180 px fixe) → empilés.
@@ -28,7 +29,7 @@ Cette version corrige des écarts entre le catalogue (« 686 outils ») et la r�
 - **CI GitHub Actions** : audit npm, types, tests, build, smoke, E2E/journeys/audits navigateur, build + démarrage durci de l'image.
 
 ### Tests
-- 36 → **183 tests** vitest, dont l'exécution réelle de 133 specs d'outils ; scripts `journeys`, `behavior-audit`, `file-audit` (Playwright) ; E2E étendu (15 interactions).
+- 36 → **188 tests** vitest, dont l'exécution réelle de 133 specs d'outils ; scripts `journeys`, `behavior-audit`, `file-audit` (Playwright) ; E2E étendu (15 interactions) ; 18 parcours fonctionnels.
 
 ## [1.0.0] — 2025 — Version initiale
 
