@@ -122,7 +122,7 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
       ? 'BEGIN:VCARD\nVERSION:3.0\nN:Lovelace;Ada\nFN:Ada Lovelace\nEMAIL:ada@example.com\nEND:VCARD'
       : slug.includes('barcode')
       ? '5901234123457'
-      : 'https://sentinelstudio.local'
+      : 'https://sentineltools.local'
   );
   const [qrPng, setQrPng] = useState('');
   const [qrSvg, setQrSvg] = useState('');

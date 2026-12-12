@@ -68,3 +68,11 @@ describe('Time/numbers', () => {
     expect(S.daysBetween('2026-01-01', '2026-01-11')).toBe(10);
   });
 });
+
+describe('csvSwapColumns bornes', () => {
+  it('échange deux colonnes et refuse un index hors limites', async () => {
+    const { csvSwapColumns } = await import('../src/lib/simple');
+    expect(csvSwapColumns('a,b,c\n1,2,3', 0, 2).split('\n')[0]).toBe('c,b,a');
+    expect(() => csvSwapColumns('a,b,c\n1,2,3', 0, 9)).toThrow(/out of range/);
+  });
+});

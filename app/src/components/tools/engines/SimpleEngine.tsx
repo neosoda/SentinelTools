@@ -213,21 +213,26 @@ export const SIMPLE_SPECS: Record<string, Spec> = {
 
 Object.assign(SIMPLE_SPECS, SIMPLE_SPECS_EXTRA);
 
+function defaultVals(spec: Spec | undefined): Val {
+  const v: Val = {};
+  spec?.fields?.forEach((f) => { v[f.id] = f.def ?? (f.type === 'select' ? f.options?.[0] ?? '' : ''); });
+  return v;
+}
+
 export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps) {
   const slug = tool.slug;
   const spec = SIMPLE_SPECS[slug];
-  const [vals, setVals] = useState<Val>({});
-  const [text, setText] = useState('');
-  const [files, setFiles] = useState<File[]>([]);
+  // État initial calculé de façon synchrone : évite un premier run avec des champs vides (erreur transitoire).
+  const [vals, setVals] = useState<Val>(() => defaultVals(spec));
+  const [text, setText] = useState(() => spec?.textInput?.def ?? initialText ?? '');
+  const [files, setFiles] = useState<File[]>(() => (initialFile ? [initialFile] : []));
   const [out, setOut] = useState<Out | null>(null);
   const [copied, setCopied] = useState(false);
   const [busy, setBusy] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    const v: Val = {};
-    spec?.fields?.forEach((f) => { v[f.id] = f.def ?? (f.type === 'select' ? f.options?.[0] ?? '' : ''); });
-    setVals(v);
+    setVals(defaultVals(spec));
     setText(spec?.textInput?.def ?? initialText ?? '');
     setFiles(initialFile ? [initialFile] : []);
     setOut(null);

@@ -358,7 +358,12 @@ export function DataEngine({ tool, initialFile, initialText }: ToolEngineProps) 
         const keys = [...new Set([...Object.keys(flatA), ...Object.keys(flatB)])].sort();
         const diffs = keys
           .filter((k) => JSON.stringify(flatA[k]) !== JSON.stringify(flatB[k]))
-          .map((k) => `${k}:\n  - ${JSON.stringify(flatA[k])}\n  + ${JSON.stringify(flatB[k])}`);
+          .map((k) => {
+            const lines = [`${k}:`];
+            if (k in flatA) lines.push(`  - ${JSON.stringify(flatA[k])}`);
+            if (k in flatB) lines.push(`  + ${JSON.stringify(flatB[k])}`);
+            return lines.join('\n');
+          });
         return { output: diffs.length ? diffs.join('\n\n') : 'No differences — both JSON objects match.', error: '', valid: true };
       }
       return { output: JSON.stringify(parsed, null, indent), error: '', valid: true };

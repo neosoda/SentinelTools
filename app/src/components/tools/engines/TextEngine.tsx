@@ -107,7 +107,7 @@ export function TextEngine({ tool, initialText }: ToolEngineProps) {
         ? `# SentinelTools Notes\n\nWrite **Markdown** with a live preview right in your browser.\n\n## Features\n\n- Zero uploads\n- Instant [HTML export](https://example.com)\n- Works offline\n\n\`\`\`ts\nconst local = true;\n\`\`\``
         : isSocialText
         ? `Launching our new browser toolkit today!\n\nEvery single tool runs locally with zero uploads.\n\n#privacy #webdev #productivity`
-        : `Hello world! Contact hello@example.com or visit https://example.com.\nSecond line with #sentinelstudio and @builder.\nHello world! Contact hello@example.com or visit https://example.com.\n\nCall +1-555-019-2834 for sample 42.`)
+        : `Hello world! Contact hello@example.com or visit https://example.com.\nSecond line with #sentineltools and @builder.\nHello world! Contact hello@example.com or visit https://example.com.\n\nCall +1-555-019-2834 for sample 42.`)
   );
 
   const [findStr, setFindStr] = useState('world');

@@ -1,12 +1,13 @@
 'use client';
 
+import { gitignoreFor, conventionalCommit, semverReport } from '@/lib/devtools';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Copy, Check, RefreshCw, Play } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 
 const REGEX_PATTERNS = [
   { name: 'Email address', pattern: '[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}', sample: 'hello@example.com' },
-  { name: 'URL (HTTP/HTTPS)', pattern: 'https?:\\/\\/[\\w\\-._~:/?#[\\]@!$&\'()*+,;=%]+', sample: 'https://sentinelstudio.local/tools' },
+  { name: 'URL (HTTP/HTTPS)', pattern: 'https?:\\/\\/[\\w\\-._~:/?#[\\]@!$&\'()*+,;=%]+', sample: 'https://sentineltools.local/tools' },
   { name: 'ISO Date (YYYY-MM-DD)', pattern: '\\d{4}-\\d{2}-\\d{2}', sample: '2026-12-06' },
   { name: 'IPv4 Address', pattern: '\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b', sample: '192.168.1.10' },
   { name: 'Hex Color', pattern: '#(?:[0-9a-fA-F]{3}){1,2}\\b', sample: '#f6dc84' },
@@ -137,7 +138,13 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
   // Shared inputs
   const [input, setInput] = useState(
     initialText ||
-      (slug.includes('jwt')
+      (slug.startsWith('semver')
+        ? '1.4.0-rc.1+build.5\n1.4.0\n1.3.9'
+        : slug === 'conventional-commit'
+        ? 'add retry with backoff to http client in api'
+        : slug === 'gitignore-generator'
+        ? 'node, nextjs, macos, vscode'
+        : slug.includes('jwt')
         ? 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkFkYSBMb3ZlbGFjZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c'
         : slug.includes('url') || slug.includes('utm') || slug.includes('query') || slug.includes('github')
         ? 'https://example.com/blog/local-tools?utm_source=newsletter&utm_medium=email&fbclid=abc123&page=2'
@@ -148,9 +155,9 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
         : slug.includes('css')
         ? '.card { background: #fdfcf9; border: 1px solid #2a272321; border-radius: 14px; padding: 16px; }'
         : slug.includes('base64-decode')
-        ? 'SGVsbG8gZnJvbSBMb2NhbEtpdCE='
+        ? 'SGVsbG8gZnJvbSBTZW50aW5lbFRvb2xzIQ=='
         : slug.includes('hex-decoder')
-        ? '48 65 6c 6c 6f 20 4c 6f 63 61 6c 4b 69 74'
+        ? '48 65 6c 6c 6f 20 53 65 6e 74 69 6e 65 6c'
         : 'Hello SentinelTools! Release due 2026-03 or 2026-04.')
   );
   const [input2, setInput2] = useState('Hello SentinelTools! Release due 2026-04 or 2026-05.\nNew line added.');
@@ -169,7 +176,6 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
   const [perms, setPerms] = useState([true, true, true, true, false, true, true, false, true]);
 
   // Subnet state
-  const [cidr, setCidr] = useState('192.168.1.42/24');
 
   // Cron state
   const [cron, setCron] = useState('*/15 9-17 * * 1-5');
@@ -482,43 +488,6 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
     );
   }
 
-  // 7. SUBNET / CIDR / IP CALCULATOR
-  if (['subnet-calculator', 'cidr-splitter', 'ip-range-to-cidr', 'ipv6-calculator', 'ip-converter'].includes(slug)) {
-    const [ipStr, prefixStr] = cidr.split('/');
-    const prefix = Math.max(0, Math.min(32, parseInt(prefixStr || '24', 10) || 24));
-    const ipInt = ipToInt(ipStr || '192.168.1.42');
-    const mask = prefix === 0 ? 0 : (0xffffffff << (32 - prefix)) >>> 0;
-    const network = (ipInt & mask) >>> 0;
-    const broadcast = (network | (~mask >>> 0)) >>> 0;
-    const hosts = prefix >= 31 ? Math.pow(2, 32 - prefix) : Math.max(0, Math.pow(2, 32 - prefix) - 2);
-    return (
-      <div className="card p-6 space-y-4 max-w-2xl">
-        <label className="block text-[13px] font-bold">
-          IPv4 / CIDR
-          <input value={cidr} onChange={(e) => setCidr(e.target.value)} className="jk-input mt-1 w-full px-3 py-2 font-mono" />
-        </label>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {[
-            ['Network Address', intToIp(network)],
-            ['Broadcast Address', intToIp(broadcast)],
-            ['Subnet Mask', intToIp(mask)],
-            ['Usable Hosts', hosts.toLocaleString('en-US')],
-            ['First Host', intToIp(network + 1)],
-            ['Last Host', intToIp(broadcast - 1)],
-            ['Integer Value', String(ipInt)],
-            ['Hex', '0x' + ipInt.toString(16).padStart(8, '0')],
-            ['Binary', ipInt.toString(2).padStart(32, '0')],
-          ].map(([k, v]) => (
-            <div key={k} className="rounded-[6px] border border-[var(--edge)] bg-[var(--paper)] p-3">
-              <div className="text-[11px] font-bold text-[var(--ink-3)]">{k}</div>
-              <div className="mt-1 break-all font-mono text-[13px] font-extrabold">{v}</div>
-            </div>
-          ))}
-        </div>
-      </div>
-    );
-  }
-
   // 8. CRON HELPER
   if (slug === 'cron-helper') {
     const parts = cron.trim().split(/\s+/);
@@ -811,20 +780,12 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
       if (slug === 'css-formatter') {
         return input.replace(/\s*\{\s*/g, ' {\n  ').replace(/;\s*/g, ';\n  ').replace(/\s*\}\s*/g, '\n}\n').replace(/  \n\}/g, '}').trim();
       }
-      if (slug === 'gitignore-generator') {
-        return `# Dependencies\nnode_modules/\n.pnp\n\n# Builds\ndist/\nbuild/\n.next/\nout/\n\n# Env & OS\n.env*.local\n.DS_Store\nThumbs.db\n*.log`;
-      }
-      if (slug === 'conventional-commit') {
-        return `feat(core): ${input.trim().toLowerCase().slice(0, 68)}`;
-      }
+      if (slug === 'gitignore-generator') return gitignoreFor(input);
+      if (slug === 'conventional-commit') return conventionalCommit(input);
       if (slug === 'git-branch-name') {
         return `feat/${input.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
       }
-      if (slug === 'semver-calculator' || slug === 'semver-parser') {
-        const m = input.match(/(\d+)\.(\d+)\.(\d+)/);
-        const [maj, min, pat] = m ? [Number(m[1]), Number(m[2]), Number(m[3])] : [1, 2, 3];
-        return `Current: ${maj}.${min}.${pat}\nNext Patch: ${maj}.${min}.${pat + 1}\nNext Minor: ${maj}.${min + 1}.0\nNext Major: ${maj + 1}.0.0`;
-      }
+      if (slug === 'semver-calculator' || slug === 'semver-parser') return semverReport(input);
       return input;
     } catch (e) {
       return `Error: ${e instanceof Error ? e.message : 'Unable to convert input'}`;

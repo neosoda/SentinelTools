@@ -1,6 +1,6 @@
 # SentinelTools — static production image (nginx, non-root)
-# Build: docker build -t sentinelstudio .
-# Run:   docker run -p 8080:8080 sentinelstudio
+# Build: docker build -t sentineltools .
+# Run:   docker run -p 8080:8080 sentineltools
 
 FROM node:22-alpine AS build
 WORKDIR /app

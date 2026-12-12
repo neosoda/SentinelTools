@@ -393,7 +393,7 @@ export function ImageEngine({ tool, initialFile }: ToolEngineProps) {
         ctx.fill();
         ctx.fillStyle = '#6e6a62';
         ctx.font = '600 11px Inter, sans-serif';
-        ctx.fillText('https://sentinelstudio.local', pad + 92, pad + 21);
+        ctx.fillText('https://sentineltools.local', pad + 92, pad + 21);
       }
     }
 
