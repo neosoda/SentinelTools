@@ -284,7 +284,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             className={`flex h-10 w-full items-center rounded-md border border-[var(--edge)] bg-white shadow-[var(--sh-sm)] transition-colors hover:border-[var(--edge-strong)] ${
               sidebarCollapsed ? 'justify-center px-0' : 'gap-2 px-2.5 text-left'
             }`}
-            aria-label="{t('searchPlaceholder')}"
+            aria-label={t('searchPlaceholder')}
           >
             <Search className="size-4 shrink-0 text-[var(--ink)]" />
             {!sidebarCollapsed && (
@@ -628,7 +628,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
           {/* Right Controls */}
           <div className="ms-auto flex items-center gap-2">
-            {isHome && (
               <div className="relative" ref={langRef}>
                 <button
                   type="button"
@@ -645,7 +644,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 </button>
                 {renderLangPopover(false)}
               </div>
-            )}
 
             <div className="relative" ref={localRef}>
               <button
@@ -661,8 +659,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               {renderLocalPopover(false)}
             </div>
 
-            {isHome && (
-              <>
                 <button
                   type="button"
                   onClick={toggleDark}
@@ -680,8 +676,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 >
                   <Settings className="size-4" />
                 </Link>
-              </>
-            )}
           </div>
         </div>
 

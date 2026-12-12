@@ -163,3 +163,16 @@ export function gitignoreFor(input: string): string {
   if (unknown.length) parts.push(`# Unknown template(s): ${unknown.join(', ')}\n# Available: ${GITIGNORE_TEMPLATES.join(', ')}`);
   return parts.join('\n\n');
 }
+
+// ---------- Bac à sable JavaScript ----------
+/** Document srcdoc d'une iframe `sandbox="allow-scripts"` : console relayée à la page parente par postMessage. */
+export function jsSandboxDoc(code: string): string {
+  const shim =
+    "(function(){var s=function(l){parent.postMessage({st:'log',line:l},'*')};" +
+    "var f=function(a){return Array.prototype.map.call(a,function(x){try{return typeof x==='object'&&x!==null?JSON.stringify(x):String(x)}catch(e){return String(x)}}).join(' ')};" +
+    "console.log=console.info=console.debug=function(){s(f(arguments))};" +
+    "console.warn=function(){s('WARN: '+f(arguments))};console.error=function(){s('ERR: '+f(arguments))};" +
+    "window.onerror=function(m){s('Error: '+m);return true};" +
+    "window.onunhandledrejection=function(e){s('Error (promise): '+(e.reason&&e.reason.message||e.reason))};})();";
+  return `<!doctype html><meta charset="utf-8"><script>${shim}</script><script>${code.replace(/<\/script/gi, '<\\/script')}</script>`;
+}

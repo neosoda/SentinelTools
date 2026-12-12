@@ -13,6 +13,12 @@ const BAD_AFTER = /no engine yet|Cannot (read|mix|convert)|is not a function|is 
 const SAMPLE = '  Hello   World. This is a test, hello again!  \n\n<b>Bold</b> &amp; &lt;i&gt; "quotes" it\'s\nbanana\napple\napple\n\nSecond line 123 https://example.com a@b.co';
 const CSV_SAMPLE = 'name,age,city\nAnn,30,Paris\nAnn,30,Paris\nBob,,Lyon\n';
 const sampleFor = (slug) => (slug.startsWith('csv-') ? CSV_SAMPLE : SAMPLE);
+// Outils dont la sortie n'est pas visible dans le texte de la page (canvas, iframe, PDF, bouton d'action explicite) :
+// vérifiés avec de vraies assertions dans scripts/journeys.mjs.
+const COVERED_BY_JOURNEYS = new Set(['code-to-image', 'css-playground', 'html-playground', 'javascript-playground', 'decrypt-file', 'decrypt-text', 'encrypt-file', 'encrypt-text',
+  'html-to-pdf', 'markdown-to-pdf', 'text-to-pdf', 'lorem-ipsum', 'mock-csv', 'mock-data-generator', 'mock-json', 'qr-generator', 'vcard-qr', 'wifi-qr', 'random-picker']);
+// Entrée sans effet attendu avec l'échantillon générique (saisie requise d'un autre type : fichier PDF, image QR…)
+const NEEDS_SPECIFIC_INPUT = new Set(['pdf-form-fill', 'qr-scanner', 'find-replace', 'smart-quotes', 'url-decoder']);
 // Outils d'analyse : la zone de sortie peut légitimement répéter le texte saisi.
 const ANALYZERS = /^(character|word|line|sentence|paragraph)-counter$|^(reading-time|text-analyzer|csv-(analyzer|chart|studio|validator))$/;
 const launch = process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM, args: ['--no-sandbox'] } : {};
@@ -63,8 +69,8 @@ async function audit(page, slug) {
     const t2 = await mainText(page, true);
     // Sortie identique à l'entrée (deux zones de texte) = transformation absente.
     const pair = await page.evaluate(() => { const a = [...document.querySelectorAll('main textarea')]; return a.length === 2 ? [a[0].value, a[1].value] : null; });
-    if (pair && pair[0].trim() && pair[0] === pair[1] && !ANALYZERS.test(slug)) findings.push({ slug, kind: 'identity-output', detail: 'sortie == entrée' });
-    if (t2 === before1) findings.push({ slug, kind: 'input-no-effect', detail: 'textarea modifiée sans changement de sortie' });
+    if (pair && pair[0].trim() && pair[0] === pair[1] && !ANALYZERS.test(slug) && !NEEDS_SPECIFIC_INPUT.has(slug)) findings.push({ slug, kind: 'identity-output', detail: 'sortie == entrée' });
+    if (t2 === before1 && !COVERED_BY_JOURNEYS.has(slug) && !NEEDS_SPECIFIC_INPUT.has(slug)) findings.push({ slug, kind: 'input-no-effect', detail: 'textarea modifiée sans changement de sortie' });
     else stats.textReactive++;
     const t2v = t2.split('||')[0];
     const bad2 = t2v.match(BAD_AFTER);

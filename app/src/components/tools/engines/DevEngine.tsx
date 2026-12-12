@@ -1,7 +1,7 @@
 'use client';
 
-import { gitignoreFor, conventionalCommit, semverReport } from '@/lib/devtools';
-import React, { useEffect, useMemo, useState } from 'react';
+import { gitignoreFor, conventionalCommit, semverReport, jsSandboxDoc } from '@/lib/devtools';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Copy, Check, RefreshCw, Play } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 
@@ -195,6 +195,17 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
       : `<style>body{font-family:system-ui;padding:24px;background:#f7f5f0;color:#2a2723}button{background:#f6dc84;border:1px solid #2a2723;padding:8px 16px;border-radius:6px;font-weight:700;cursor:pointer}</style>\n<h2>Live Local Playground</h2>\n<button onclick="document.getElementById('o').textContent='Clicked at '+new Date().toLocaleTimeString('en-US')">Click me</button>\n<p id="o"></p>`
   );
   const [jsLogs, setJsLogs] = useState<string[]>([]);
+  const [jsRun, setJsRun] = useState(0);
+  const jsFrame = useRef<HTMLIFrameElement>(null);
+  useEffect(() => {
+    const onMsg = (e: MessageEvent) => {
+      if (e.source !== jsFrame.current?.contentWindow) return;
+      const d = e.data as { st?: string; line?: string } | null;
+      if (d?.st === 'log' && typeof d.line === 'string') setJsLogs((l) => [...l, d.line!].slice(-500));
+    };
+    window.addEventListener('message', onMsg);
+    return () => window.removeEventListener('message', onMsg);
+  }, []);
 
   // Reference filter
   const [refFilter, setRefFilter] = useState('');
@@ -525,18 +536,11 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
 
   // 9. PLAYGROUNDS (HTML/CSS/JS)
   if (slug.endsWith('-playground')) {
+    // Le JS utilisateur s'exécute dans une iframe sandbox (origine opaque, sans accès au stockage/DOM de l'app) ;
+    // la console est relayée par postMessage. Aucune évaluation dynamique (eval/Function) dans l'application.
     const runJs = () => {
-      const logs: string[] = [];
-      try {
-        const fn = new Function('console', playCode);
-        fn({
-          log: (...args: unknown[]) => logs.push(args.map((a) => (typeof a === 'object' ? JSON.stringify(a) : String(a))).join(' ')),
-          error: (...args: unknown[]) => logs.push('ERR: ' + args.join(' ')),
-        });
-      } catch (e) {
-        logs.push('Error: ' + (e instanceof Error ? e.message : String(e)));
-      }
-      setJsLogs(logs);
+      setJsLogs([]);
+      setJsRun((n) => n + 1);
     };
     return (
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
@@ -554,9 +558,21 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
         <div className="card overflow-hidden p-4 space-y-2">
           <div className="text-[12.5px] font-extrabold">Live Output</div>
           {slug === 'javascript-playground' ? (
-            <pre className="min-h-[280px] rounded-[6px] border border-[var(--edge)] bg-[#181715] p-3 font-mono text-[12.5px] text-[#f5f2ea]">
-              {jsLogs.length ? jsLogs.join('\n') : 'Click "Run JS" to see console output.'}
-            </pre>
+            <>
+              <pre className="min-h-[280px] rounded-[6px] border border-[var(--edge)] bg-[#181715] p-3 font-mono text-[12.5px] text-[#f5f2ea]">
+                {jsLogs.length ? jsLogs.join('\n') : 'Click "Run JS" to see console output.'}
+              </pre>
+              {jsRun > 0 && (
+                <iframe
+                  key={jsRun}
+                  ref={jsFrame}
+                  title="JavaScript sandbox"
+                  sandbox="allow-scripts"
+                  className="hidden"
+                  srcDoc={jsSandboxDoc(playCode)}
+                />
+              )}
+            </>
           ) : (
             <iframe
               title="Sandbox Preview"

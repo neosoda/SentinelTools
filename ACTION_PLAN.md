@@ -2,7 +2,13 @@
 
 ## Statut global
 
-✅ **Mission accomplie** — voir le bilan final. Les lots ci-dessous sont le plan exécuté ; ils servent de référence pour la maintenance.
+Lots 1–10 livrés en v1.0.0 ; **v1.1.0 (2026-12-12)** : audit comportemental complet, corrections fonctionnelles/sécurité/déploiement, CI (voir CHANGELOG). La mention « 100 % vérifié » de la v1.0.0 était inexacte (build Docker cassé, 5 outils sans moteur) : elle est désormais **prouvée par des tests exécutables** (TESTING.md).
+
+### Limites connues (v1.1.0)
+- Build Docker complet (`npm ci` dans BuildKit) non rejoué dans le bac à sable de développement (pas d'accès registry depuis BuildKit) : étage runtime validé localement, build complet couvert par la CI.
+- `docx-to-pdf`, `pptx-to-pdf`, `font-inspector` : non couverts par l'audit fichiers (fixtures à ajouter).
+- Pas encore de test d'accessibilité automatisé (axe) ni de comparaison visuelle ; contrastes et navigation clavier à auditer.
+- `aria-label` de plusieurs boutons du shell encore en anglais seulement.
 
 ## Lots exécutés
 
@@ -29,6 +35,6 @@
 ## Prochaines étapes recommandées (maintenance)
 
 1. Publier l'image Docker sur un registre et la déployer sur Coolify (ressource Dockerfile, port 8080).
-2. Ajouter des tests E2E Playwright automatisés en CI (parcours Ctrl+K, thèmes, langues, responsive).
+2. ~~Tests E2E Playwright en CI~~ ✅ fait en v1.1.0 ; ajouter axe (accessibilité) et captures visuelles.
 3. Étendre périodiquement le catalogue (nouveaux specs Simple/Network/PDF) en suivant AGENTS.md.
 4. Surveiller les CVE des dépendances (`npm audit`) à chaque release.

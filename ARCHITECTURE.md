@@ -17,11 +17,15 @@ Navigateur ──► nginx (Docker, :8080) ──► fichiers statiques app/out/
 
 ```
 SentinelTools/
-├── Dockerfile / docker-compose.yml / nginx.conf / .dockerignore   # déploiement
+├── Dockerfile / docker-compose.yml / nginx*.conf / security-headers.inc   # déploiement
+├── .github/workflows/ci.yml      # CI : verify + audits navigateur + build/run Docker
 ├── app/                          # application Next.js
 │   ├── src/
 │   │   ├── data/catalog.ts       # REGISTRE CENTRAL : 14 catégories, 686 ToolDef, index de recherche
 │   │   ├── lib/                  # logique pure, testée unitairement (aucun DOM)
+│   │   │   ├── devtools.ts       #   SemVer, Conventional Commits, .gitignore, bac à sable JS
+│   │   │   ├── safemath.ts       #   évaluateur d'expressions sans eval
+│   │   │   ├── sanitize.ts       #   DOMPurify (Markdown) + aperçu SVG inerte
 │   │   │   ├── network.ts        #   IPv4/IPv6/CIDR/sous-réseaux/DNS/DHCP/EUI-64/DNSSEC (parsers)
 │   │   │   ├── simple.ts         #   moteurs génériques (texte, encodage, hash WebCrypto, générateurs…)
 │   │   │   ├── pdfops.ts         #   opérations PDF côté client (pdf-lib, chargée à la demande)
@@ -32,14 +36,15 @@ SentinelTools/
 │   │   ├── components/
 │   │   │   ├── AppShell.tsx      # shell : sidebar, recherche Ctrl+K, favoris, récents, thème, langue
 │   │   │   └── tools/
-│   │   │       ├── ToolWorkspace.tsx   # route slug → moteur (registre engines)
+│   │   │       ├── engineRouting.ts    # routage pur slug → clé de moteur (testable sans React)
+│   │   │       ├── ToolWorkspace.tsx   # clé de moteur → composant (lazy par page)
 │   │   │       └── engines/            # moteurs par domaine + moteurs pilotés par specs
 │   │   │           ├── SimpleEngine.tsx + simpleSpecsExtra.ts   # outils "spec-driven"
 │   │   │           ├── PdfSimpleEngine.tsx                     # outils PDF génériques
 │   │   │           └── NetworkEngine.tsx                       # 75 outils réseau
 │   │   └── app/                    # App Router (pages statiques, trailingSlash)
-│   ├── tests/                    # vitest : logique + intégrité catalogue (anti-placeholder, FR 686/686)
-│   └── scripts/smoke.mjs         # smoke test de l'export statique (13 vérifications)
+│   ├── tests/                    # vitest : logique, intégrité catalogue, exécution réelle de toutes les specs
+│   └── scripts/                  # smoke, check-pages, e2e-check, journeys, behavior-audit, file-audit (Playwright)
 ├── FEATURE_MATRIX.md             # 510 fonctionnalités sources : 444 intégrées / 66 exclusions justifiées
 ├── TOOL_CATALOG.md               # catalogue généré (686 outils)
 └── docs : README, AGENTS, SECURITY, TESTING, ACTION_PLAN, CHANGELOG, THIRD_PARTY_NOTICES, LICENSE

@@ -12,13 +12,14 @@ COPY app/ ./
 RUN npm run build
 
 FROM nginx:1.27-alpine AS runtime
-# non-root user
+# Utilisateur non-root ; rien à chown : nginx écrit uniquement dans /tmp (voir nginx-main.conf)
 RUN addgroup -S sentinel && adduser -S sentinel -G sentinel \
- && mkdir -p /var/cache/nginx /var/log/nginx /etc/nginx/conf.d \
- && chown -R sentinel:sentinel /var/cache/nginx /var/log/nginx /etc/nginx/conf.d /usr/share/nginx/html
+ && rm -f /etc/nginx/conf.d/default.conf
+COPY nginx-main.conf /etc/nginx/nginx.conf
+COPY nginx.conf /etc/nginx/conf.d/sentineltools.conf
+COPY security-headers.inc /etc/nginx/conf.d/security-headers.inc
 COPY --from=build /app/out /usr/share/nginx/html
-COPY nginx.conf /etc/nginx/conf.d/default.conf
 USER sentinel
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=5s --retries=3 \
-  CMD wget -qO- http://127.0.0.1:8080/ >/dev/null 2>&1 || exit 1
+  CMD wget -qO- http://127.0.0.1:8080/healthz >/dev/null 2>&1 || exit 1

@@ -1,8 +1,9 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { marked } from 'marked';
 import katex from 'katex';
+import { sanitizeHtml } from '@/lib/sanitize';
 import { Copy, Check, Printer } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 
@@ -151,7 +152,10 @@ export function TextEngine({ tool, initialText }: ToolEngineProps) {
 
   // 2. MARKDOWN TOOLS
   if (isMarkdown) {
-    const renderedHtml = useMemo(() => String(marked.parse(text)), [text]);
+    const rawHtml = useMemo(() => String(marked.parse(text)), [text]);
+    // Assainissement après montage (DOMPurify a besoin du DOM) : aucune balise/attribut actif ne parvient à l'aperçu.
+    const [renderedHtml, setRenderedHtml] = useState('');
+    useEffect(() => { setRenderedHtml(sanitizeHtml(rawHtml)); }, [rawHtml]);
     const toc = useMemo(
       () =>
         text
@@ -172,7 +176,7 @@ export function TextEngine({ tool, initialText }: ToolEngineProps) {
     );
     const outStr =
       slug === 'markdown-to-html'
-        ? renderedHtml
+        ? rawHtml
         : slug === 'markdown-toc'
         ? toc
         : slug === 'markdown-link-extractor'
@@ -184,7 +188,7 @@ export function TextEngine({ tool, initialText }: ToolEngineProps) {
             .replace(/<strong[^>]*>([\s\S]*?)<\/strong>/gi, '**$1**')
             .replace(/<em[^>]*>([\s\S]*?)<\/em>/gi, '*$1*')
             .replace(/<[^>]+>/g, '')
-        : renderedHtml;
+        : rawHtml;
 
     return (
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
