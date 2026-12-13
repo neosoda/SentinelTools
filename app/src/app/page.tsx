@@ -1,10 +1,11 @@
 'use client';
 import { useLang } from '@/lib/LangContext';
+import { localizeTool } from '@/lib/i18n';
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import {
-  Coffee,
+  ShieldCheck,
   Mail,
   Users,
   ArrowRight,
@@ -29,18 +30,17 @@ import { CategoryIcon, ToolIcon } from '@/components/Icons';
 import { UniversalDropzone } from '@/components/UniversalDropzone';
 import { FeaturedIllustration } from '@/components/FeaturedIllustrations';
 
-// 10 neutral module cards with clean geometric SVG <img> assets (12 images total with top & bottom)
-const PARTNER_SLOTS = [
-  { name: 'VectorBase', desc: 'Fast embedded storage for local apps', img: '/partners/slot-1.svg' },
-  { name: 'EdgeFetch', desc: 'Reliable web data workflows at scale', img: '/partners/slot-2.svg' },
-  { name: 'CraftStudio', desc: 'Playful tactile design packs for makers', img: '/partners/slot-3.svg' },
-  { name: 'ByteForge', desc: 'Build systems tools from scratch', img: '/partners/slot-4.svg' },
-  { name: 'DeskGrid', desc: 'Minimalist workspace accessories & mats', img: '/partners/slot-5.svg' },
-  { name: 'IndexClub', desc: 'Independent research community for builders', img: '/partners/slot-6.svg' },
-  { name: 'LaunchPad', desc: 'Connect directly with early-stage teams', img: '/partners/slot-7.svg' },
-  { name: 'PulseFlow', desc: 'Real-time signal tracking for analysts', img: '/partners/slot-8.svg', badge: 'New' },
-  { name: 'StatDeck', desc: 'Structured data insights in seconds', img: '/partners/slot-9.svg' },
-  { name: 'OpenGrid', desc: 'Open source workspace for local tools', img: '/partners/slot-10.svg', tag: 'Open source' },
+const QUICK_ACCESS_SLUGS = [
+  'pdf-merge',
+  'pdf-compress',
+  'ipv4-subnet-calculator',
+  'dns-lookup',
+  'image-compress',
+  'json-formatter',
+  'password-generator',
+  'base64',
+  'diff-checker',
+  'qr-generator',
 ];
 
 const HOME_SHOWCASE_CONFIG: {
@@ -174,7 +174,7 @@ const HOME_SHOWCASE_CONFIG: {
 ];
 
 export default function HomePage() {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const [recent, setRecent] = useState<RecentItem[]>([]);
   const [favorites, setFavorites] = useState<string[]>([]);
 
@@ -207,7 +207,7 @@ export default function HomePage() {
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--edge)] bg-[var(--surface)] px-2.5 py-0.5 text-[11.5px] font-bold text-[var(--ink-2)] shadow-[var(--sh-sm)]">
                 <Users className="size-3.5" />
-                3,000,000+ runs
+                {t('localBadgeStats')}
               </span>
             </p>
 
@@ -231,18 +231,17 @@ export default function HomePage() {
             </p>
 
             <p className="mt-3 text-[14px] leading-relaxed text-[var(--ink-3)]">
-              {TOOLS.length} free tools to edit photos, compress images, merge and sign PDFs,
-              clean up data, format code and convert files. No sign-up, no install.
+              {t('heroSub')}
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-3">
               <Link
                 prefetch={false}
-                href="/contact/"
-                className="press inline-flex h-10 items-center gap-2 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--yellow)] px-4 text-[13.5px] font-extrabold text-[#111] shadow-[var(--sh-sm)]"
+                href="/privacy/"
+                className="press inline-flex h-10 items-center gap-2 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--mint)] px-4 text-[13.5px] font-extrabold text-[#111] shadow-[var(--sh-sm)]"
               >
-                <Coffee className="size-4" strokeWidth={2.3} />
-                Buy me a coffee
+                <ShieldCheck className="size-4" strokeWidth={2.3} />
+                {t('privacyCenter')}
               </Link>
               <Link
                 prefetch={false}
@@ -250,7 +249,7 @@ export default function HomePage() {
                 className="press inline-flex h-10 items-center gap-2 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] px-4 text-[13.5px] font-bold text-[var(--ink)] shadow-[var(--sh-sm)]"
               >
                 <Mail className="size-4" strokeWidth={2.1} />
-                Contact
+                {t('contact')}
               </Link>
             </div>
           </div>
@@ -258,93 +257,74 @@ export default function HomePage() {
           <UniversalDropzone />
         </div>
 
-        {/* Right Showcase Panel (visible below dropzone on mobile/tablet too, matching original) */}
+        {/* Right Showcase Panel — real popular SentinelTools */}
         <div className="flex flex-col">
           <div className="card overflow-hidden flex flex-col h-full">
             <Link prefetch={false}
-              href="/data/"
+              href="/privacy/"
               className="flex items-center gap-3 border-b border-[var(--edge)] bg-[var(--surface)] px-4 py-3.5 hover:bg-[var(--hover)]"
             >
-              <img
-                src="/partners/engine.svg"
-                alt=""
-                width={28}
-                height={28}
-                className="size-7 shrink-0 rounded-[6px]"
-              />
+              <span className="flex size-7 shrink-0 items-center justify-center rounded-[6px] border border-[var(--edge)] bg-[var(--mint)] text-[#111]">
+                <ShieldCheck className="size-4" strokeWidth={2.3} />
+              </span>
               <span className="text-[12.5px] font-bold text-[var(--ink)]">
-                Powered by Local Engine
+                {t('poweredByTechSentinel')}
               </span>
               <span className="truncate text-[12px] text-[var(--ink-3)]">
-                &middot; Zero-upload browser toolkit
+                &middot; {t('zeroUploadToolkit')}
               </span>
               <ArrowRight className="ms-auto size-3.5 text-[var(--ink-3)]" />
             </Link>
 
             <div className="border-b border-[var(--edge)] bg-[var(--paper)]/60 px-4 py-2 text-[11.5px] font-semibold text-[var(--ink-3)]">
-              Featured modules
+              {t('popularTools')}
             </div>
 
             <ul className="grid flex-1 grid-cols-1 sm:grid-cols-2 divide-y sm:divide-x divide-[var(--line-soft)]">
-              {PARTNER_SLOTS.map((slot) => (
-                <li key={slot.name}>
-                  <Link prefetch={false}
-                    href="/developer/"
-                    className="group flex h-full items-start gap-3 p-3.5 transition-colors hover:bg-[var(--hover)]"
-                  >
-                    <img
-                      src={slot.img}
-                      alt=""
-                      width={36}
-                      height={36}
-                      className="size-9 shrink-0 rounded-[8px] border border-[var(--edge)] shadow-[var(--sh-sm)]"
-                    />
-                    <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <span className="text-[13px] font-extrabold text-[var(--ink)]">
-                          {slot.name}
-                        </span>
-                        {slot.badge && (
-                          <span className="rounded bg-[var(--acid)] px-1.5 py-0.5 text-[10px] font-extrabold text-[#111] border border-[var(--edge)]">
-                            {slot.badge}
-                          </span>
-                        )}
-                        {slot.tag && (
-                          <span className="rounded-full border border-[var(--edge)] bg-[var(--paper)] px-1.5 py-0.5 text-[9.5px] font-semibold text-[var(--ink-3)]">
-                            {slot.tag}
-                          </span>
-                        )}
+              {QUICK_ACCESS_SLUGS.map((slug) => {
+                const tool = TOOL_BY_SLUG[slug];
+                if (!tool) return null;
+                const lt = localizeTool(tool, lang);
+                return (
+                  <li key={tool.slug} data-cat={tool.primaryCategory}>
+                    <Link prefetch={false}
+                      href={`/tools/${tool.slug}/`}
+                      className="group flex h-full items-start gap-3 p-3.5 transition-colors hover:bg-[var(--hover)]"
+                    >
+                      <span className="flex size-9 shrink-0 items-center justify-center rounded-[8px] border border-[var(--edge)] bg-[var(--cat)] text-[#111] shadow-[var(--sh-sm)]">
+                        <ToolIcon slug={tool.slug} category={tool.primaryCategory} className="size-4.5" />
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <div className="truncate text-[13px] font-extrabold text-[var(--ink)]">
+                          {lt.name}
+                        </div>
+                        <p className="mt-0.5 line-clamp-2 text-[11.5px] leading-snug text-[var(--ink-3)]">
+                          {lt.desc}
+                        </p>
                       </div>
-                      <p className="mt-0.5 text-[11.5px] leading-snug text-[var(--ink-3)]">
-                        {slot.desc}
-                      </p>
-                    </div>
-                    <ArrowRight className="mt-1 size-3.5 shrink-0 text-[var(--ink-4)] transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--ink)]" />
-                  </Link>
-                </li>
-              ))}
+                      <ArrowRight className="mt-1 size-3.5 shrink-0 text-[var(--ink-4)] transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--ink)]" />
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
 
             <Link prefetch={false}
               href="/contact/"
               className="flex items-center gap-3 border-t border-[var(--edge)] bg-[var(--paper-2)]/70 px-4 py-3 hover:bg-[var(--hover)]"
             >
-              <img
-                src="/partners/avatar.svg"
-                alt=""
-                width={36}
-                height={36}
-                className="size-9 shrink-0 rounded-full border border-[var(--edge)]"
-              />
+              <span className="flex size-9 shrink-0 items-center justify-center rounded-full border border-[var(--edge)] bg-[var(--yellow)] text-[#111]">
+                <Mail className="size-4" strokeWidth={2.2} />
+              </span>
               <div className="min-w-0 flex-1">
                 <div className="text-[12.5px] font-extrabold text-[var(--ink)]">
-                  Want to suggest a tool?
+                  {t('suggestToolTitle')}
                 </div>
                 <div className="text-[11.5px] font-semibold text-[var(--ink-3)]">
-                  Get in touch &rarr;
+                  {t('getInTouch')}
                 </div>
               </div>
-              <Mail className="size-4 text-[var(--ink-3)]" />
+              <ArrowRight className="size-4 text-[var(--ink-3)]" />
             </Link>
           </div>
         </div>
@@ -842,11 +822,11 @@ export default function HomePage() {
           {t('footerLine')}
         </p>
         <Link prefetch={false}
-          href="/contact/"
-          className="press inline-flex h-9 items-center gap-2 rounded-md border border-[var(--edge)] bg-[var(--yellow)] px-3 text-[13px] font-black text-[#111] shadow-[var(--sh-sm)]"
+          href="/privacy/"
+          className="press inline-flex h-9 items-center gap-2 rounded-md border border-[var(--edge)] bg-[var(--mint)] px-3 text-[13px] font-black text-[#111] shadow-[var(--sh-sm)]"
         >
-          <Coffee className="size-4" strokeWidth={2.5} />
-          Buy me a coffee
+          <ShieldCheck className="size-4" strokeWidth={2.5} />
+          {t('privacyCenter')}
         </Link>
         <nav
           aria-label="Footer categories"

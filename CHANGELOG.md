@@ -2,20 +2,21 @@
 
 Toutes les versions notables. Format : [SemVer](https://semver.org/), dates UTC.
 
-## [1.1.0] — 2026-12-12 — Audit comportemental, durcissement, CI
+## [1.1.0] — 2026-12-13 — Finalisation V1, audit comportemental, durcissement, CI & publication
 
-Cette version corrige des écarts entre le catalogue (« 686 outils ») et la réalité observée par un audit navigateur de chaque outil.
+Cette version corrige des écarts entre le catalogue (« 686 outils ») et la réalité observée par un audit navigateur de chaque outil, finalise l'expérience bilingue FR/EN et prépare la publication en production.
 
-### Corrigé (fonctionnel)
+### Corrigé (fonctionnel & UX/UI)
 - **5 outils sans vrai moteur** : `subnet-calculator`, `cidr-splitter`, `ip-range-to-cidr`, `ip-converter`, `ipv6-calculator` (l'un affichait « registered but has no engine yet », quatre partageaient un faux bloc IPv4 générique). Moteurs dédiés dans `NetworkEngine`, testés.
 - **ULA Generator** : préfixe `253…` (décimal) au lieu de `fd…` → erreur BigInt.
 - **DMARC / DKIM** : les noms avec `_` (`_dmarc.…`) étaient rejetés par la validation DoH.
 - **SemVer Parser/Calculator, Conventional Commit Builder, Gitignore Generator** : implémentations réelles (SemVer 2.0.0 complet avec tri, 11 types de commit + scope + `!`, 20 modèles) au lieu de sorties statiques.
-- **Word/PowerPoint → PDF** : tous les paragraphes étaient fusionnés en un bloc, entités XML (`&amp;`) non décodées, plantage sur les caractères hors WinAnsi, PPTX sur une seule page malgré « une diapositive par page ». Réécrit (`lib/office.ts`) : paragraphes, titres, tabulations, tri numérique des diapositives, 1 diapositive = 1 page (paysage). Texte uniquement (images/tableaux non rendus, indiqué à l'utilisateur).
+- **Word/PowerPoint → PDF (texte)** : réécrit (`lib/office.ts`) avec paragraphes, titres, tabulations, tri numérique des diapositives, 1 diapositive = 1 page (paysage). Mention explicite « texte uniquement » dans le catalogue (FR/EN) et bandeau d'avertissement avant import dans `PdfEngine`.
 - `json-diff` affichait `undefined` ; `csv-swap-columns` plantait hors limites ; `SimpleEngine` affichait une erreur transitoire au premier rendu.
-- Sélecteurs de **langue, thème et réglages** désormais disponibles sur **toutes** les pages (ils n'existaient que sur l'accueil) ; `aria-label` de la recherche (littéral `{t(…)}`).
-- **Mode sombre** : barre de recherche blanche à texte invisible (`bg-white` en dur), bannières de catégorie claires illisibles → tokens de thème ; résultats réseau/simples illisibles à 390 px (colonne de 180 px fixe) → empilés.
-- **Accessibilité** (axe-core, 0 violation A/AA sur 11 pages × 2 thèmes) : nom accessible garanti pour tous les champs/boutons des outils (`lib/a11yNames.ts`), contrastes, boutons icône, interrupteur des réglages.
+- **i18n FR/EN étendu** : popovers et repères d'accessibilité du shell, pages `Confidentialité`, `Réglages`, `Contact`, `Favoris`, `Récents`, page `404`, et contrôles communs des moteurs (`SimpleEngine`, `NetworkEngine`, `PdfSimpleEngine`, `PdfEngine`) traduits avec test de parité 100 % EN/FR.
+- **Page 404 personnalisée** bilingue (`not-found.tsx`), couleur dédiée pour la catégorie Réseau (`[data-cat="network"]`), métadonnées SEO / OpenGraph / `manifest.webmanifest`.
+- **Mode sombre & mobile** : barre de recherche et bannières corrigées, lignes de résultats empilées à 390 px (y compris `PdfSimpleEngine`), révocation propre des `ObjectURL` (`SimpleEngine`, `PdfSimpleEngine`).
+- **Accessibilité** (axe-core, 0 violation A/AA sur 15 pages × 2 thèmes) : nom accessible garanti pour tous les champs/boutons des outils (`lib/a11yNames.ts`), contrastes, boutons icône, interrupteur des réglages.
 - Exemples de marque résiduels (`LocalKit`, `sentinelstudio`) remplacés.
 
 ### Sécurité
@@ -24,12 +25,13 @@ Cette version corrige des écarts entre le catalogue (« 686 outils ») et la r�
 - **CSP stricte** servie par nginx (`connect-src` = résolveurs DoH uniquement, pas de `unsafe-eval`) ; en-têtes présents sur toutes les `location` (nginx n'héritait pas des `add_header`).
 - `npm audit` : 3 vulnérabilités (dont 1 haute, postcss de Next) → **0** (override `postcss`, `katex` 0.19.1).
 
-### Déploiement
-- **Le build Docker échouait** (`nginx.conf` exclu par `.dockerignore`) ; le `tmpfs /var/cache/nginx` du compose rendait nginx non-root inopérant. Corrigé : `nginx-main.conf` (tout dans `/tmp`), `/healthz`, image démarrée et testée `--read-only --cap-drop ALL` (≈3 Mo RAM).
-- **CI GitHub Actions** : audit npm, types, tests, build, smoke, E2E/journeys/audits navigateur, build + démarrage durci de l'image.
+### Déploiement & Release
+- **Dockerfile réparé & durci** : `node:22-alpine` → `nginx:1.29-alpine`, `nginx-main.conf` (tout dans `/tmp`), `/healthz`, contexte Docker optimisé (`.dockerignore`), image démarrée et testée `--read-only --cap-drop ALL` (uid≠0, ≈2.7 Mo RAM).
+- **CI GitHub Actions** (`ci.yml`) : audit npm, types, tests, build, smoke, E2E/journeys/audits navigateur, build + démarrage durci de l'image.
+- **Publication GHCR** (`release.yml`) : publication automatique de l'image Docker versionnée sur `ghcr.io/neosoda/sentineltools` sur tag `v*.*.*`.
 
 ### Tests
-- 36 → **188 tests** vitest, dont l'exécution réelle de 133 specs d'outils ; scripts `journeys`, `behavior-audit`, `file-audit` (Playwright) ; E2E étendu (15 interactions) ; 18 parcours fonctionnels.
+- 36 → **189 tests** vitest (dont 133 specs d'outils exécutées et parité UI FR/EN) ; scripts `journeys`, `behavior-audit`, `file-audit`, `a11y-audit` (15 pages × 2 thèmes) ; E2E complet exécuté à travers nginx + CSP.
 
 ## [1.0.0] — 2025 — Version initiale
 

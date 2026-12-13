@@ -4,9 +4,13 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Clock, Trash2, ArrowRight } from 'lucide-react';
 import { clearRecent, formatBytes, getRecent, type RecentItem } from '@/lib/storage';
+import { TOOL_BY_SLUG } from '@/data/catalog';
 import { CategoryIcon } from '@/components/Icons';
+import { useLang } from '@/lib/LangContext';
+import { localizeTool } from '@/lib/i18n';
 
 export default function RecentPage() {
+  const { lang, t } = useLang();
   const [items, setItems] = useState<RecentItem[]>([]);
 
   useEffect(() => {
@@ -21,7 +25,7 @@ export default function RecentPage() {
       <header className="border-b border-[var(--edge)] pb-6">
         <div className="flex items-end justify-between gap-4">
           <h1 className="text-[52px] leading-[0.86] font-extrabold tracking-[-0.04em] md:text-[80px]">
-            Recent
+            {t('recent')}
           </h1>
           {items.length > 0 && (
             <button
@@ -33,14 +37,12 @@ export default function RecentPage() {
               className="jk-btn text-[12px]"
             >
               <Trash2 className="size-3.5" />
-              Clear history
+              {t('clearHistory')}
             </button>
           )}
         </div>
         <p className="mt-4 max-w-[672px] text-[15px] leading-relaxed text-[var(--ink-2)] md:text-[17px]">
-          Files you opened and tools you used, remembered in this browser only. Names and
-          small thumbnails are kept; the files themselves are not, unless you turn that on
-          in Settings.
+          {t('recentIntro')}
         </p>
       </header>
 
@@ -51,43 +53,47 @@ export default function RecentPage() {
               <Clock className="size-5" strokeWidth={2.2} />
             </span>
             <h2 className="mt-4 text-[20px] font-extrabold tracking-[-0.02em]">
-              Nothing yet
+              {t('nothingYet')}
             </h2>
             <p className="mt-2 max-w-[512px] text-[15px] leading-relaxed text-[var(--ink-2)]">
-              Open a file in any tool and it will appear here.{' '}
+              {t('recentEmptyHint')}{' '}
               <Link
                 href="/"
                 prefetch={false}
                 className="text-[14px] font-bold text-[var(--ink)] underline decoration-2 underline-offset-4 hover:opacity-75"
               >
-                Drop something on the dashboard &rarr;
+                {t('dropDashboard')}
               </Link>
             </p>
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {items.map((item) => (
-              <Link prefetch={false}
-                key={item.id}
-                href={`/tools/${item.toolSlug}/`}
-                data-cat={item.category}
-                className="card card-interactive flex items-center gap-3.5 p-4"
-              >
-                <span className="flex size-10 shrink-0 items-center justify-center rounded-[8px] border border-[var(--edge)] bg-[var(--cat)] text-[#111]">
-                  <CategoryIcon category={item.category} className="size-5" />
-                </span>
-                <div className="min-w-0 flex-1">
-                  <div className="truncate text-[14.5px] font-extrabold text-[var(--ink)]">
-                    {item.fileName || item.toolName}
+            {items.map((item) => {
+              const def = TOOL_BY_SLUG[item.toolSlug];
+              const localizedName = def ? localizeTool(def, lang).name : item.toolName;
+              return (
+                <Link prefetch={false}
+                  key={item.id}
+                  href={`/tools/${item.toolSlug}/`}
+                  data-cat={item.category}
+                  className="card card-interactive flex items-center gap-3.5 p-4"
+                >
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-[8px] border border-[var(--edge)] bg-[var(--cat)] text-[#111]">
+                    <CategoryIcon category={item.category} className="size-5" />
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <div className="truncate text-[14.5px] font-extrabold text-[var(--ink)]">
+                      {item.fileName || localizedName}
+                    </div>
+                    <div className="mt-0.5 flex items-center gap-2 text-[12px] text-[var(--ink-3)]">
+                      <span className="truncate">{localizedName}</span>
+                      {item.fileSize ? <span>&middot; {formatBytes(item.fileSize)}</span> : null}
+                    </div>
                   </div>
-                  <div className="mt-0.5 flex items-center gap-2 text-[12px] text-[var(--ink-3)]">
-                    <span className="truncate">{item.toolName}</span>
-                    {item.fileSize ? <span>&middot; {formatBytes(item.fileSize)}</span> : null}
-                  </div>
-                </div>
-                <ArrowRight className="size-4 shrink-0 text-[var(--ink-3)]" />
-              </Link>
-            ))}
+                  <ArrowRight className="size-4 shrink-0 text-[var(--ink-3)]" />
+                </Link>
+              );
+            })}
           </div>
         )}
       </div>

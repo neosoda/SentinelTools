@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Upload, Download, Play, Copy, Check } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 import * as P from '@/lib/pdfops';
+import { useLang } from '@/lib/LangContext';
 
 type Val = Record<string, string>;
 type Row = [string, string];
@@ -130,6 +131,7 @@ export const PDF_SPECS: Record<string, Spec> = {
 };
 
 export function PdfSimpleEngine({ tool, initialFile }: ToolEngineProps) {
+  const { t } = useLang();
   const slug = tool.slug;
   const spec = PDF_SPECS[slug];
   const [vals, setVals] = useState<Val>({});
@@ -137,9 +139,20 @@ export function PdfSimpleEngine({ tool, initialFile }: ToolEngineProps) {
   const [file, setFile] = useState<File | null>(null);
   const [pdfData, setPdfData] = useState<Uint8Array | null>(null);
   const [out, setOut] = useState<Out | null>(null);
+  const [blobUrl, setBlobUrl] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [copied, setCopied] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (!out?.blob) {
+      setBlobUrl(null);
+      return;
+    }
+    const url = URL.createObjectURL(out.blob.blob);
+    setBlobUrl(url);
+    return () => URL.revokeObjectURL(url);
+  }, [out?.blob]);
 
   useEffect(() => {
     const v: Val = {};
@@ -182,9 +195,9 @@ export function PdfSimpleEngine({ tool, initialFile }: ToolEngineProps) {
       <div className="card p-5 space-y-4">
         {spec.needsPdf && (
           <div>
-            <label className="mb-1.5 block text-[12px] font-extrabold text-[var(--ink-2)]">PDF file</label>
+            <label className="mb-1.5 block text-[12px] font-extrabold text-[var(--ink-2)]">{t('pdfFile')}</label>
             <button type="button" onClick={() => fileRef.current?.click()} className="jk-btn inline-flex w-full items-center justify-center gap-2 border-dashed px-4 py-6 text-[13px]">
-              <Upload className="size-4" /> {file ? file.name : 'Choose a PDF…'}
+              <Upload className="size-4" /> {file ? file.name : t('choosePdf')}
             </button>
             <input ref={fileRef} type="file" accept="application/pdf" className="hidden" onChange={(e) => { const f = e.target.files?.[0]; if (f) void onFile(f); }} />
           </div>
@@ -208,30 +221,30 @@ export function PdfSimpleEngine({ tool, initialFile }: ToolEngineProps) {
           </div>
         ))}
         <button type="button" onClick={run} disabled={busy || (spec.needsPdf && !pdfData)} className="jk-btn jk-btn-primary inline-flex items-center gap-2 px-4 py-2 text-[13px]">
-          <Play className="size-3.5" /> {busy ? 'Processing…' : 'Run'}
+          <Play className="size-3.5" /> {busy ? t('processing') : t('run')}
         </button>
         {out?.error && <div className="rounded-[8px] border border-red-300 bg-red-50 p-3 text-[13px] text-red-700 dark:border-red-900 dark:bg-red-950 dark:text-red-300">{out.error}</div>}
       </div>
       <div className="card p-5 space-y-3">
         <div className="flex items-center justify-between">
-          <div className="text-[13px] font-extrabold">Result</div>
+          <div className="text-[13px] font-extrabold">{t('result')}</div>
           <div className="flex gap-2">
-            {out?.text && <button type="button" onClick={() => copy(out.text!)} className="jk-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]">{copied ? <Check className="size-3.5" /> : <Copy className="size-3.5" />} {copied ? 'Copied' : 'Copy'}</button>}
-            {out?.blob && <a className="jk-btn jk-btn-primary inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]" href={URL.createObjectURL(out.blob.blob)} download={out.blob.name}><Download className="size-3.5" /> Download</a>}
+            {out?.text && <button type="button" onClick={() => copy(out.text!)} className="jk-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]">{copied ? <Check className="size-3.5" /> : <Copy className="size-3.5" />} {copied ? t('copied') : t('copy')}</button>}
+            {out?.blob && blobUrl && <a className="jk-btn jk-btn-primary inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]" href={blobUrl} download={out.blob.name}><Download className="size-3.5" /> {t('download')}</a>}
           </div>
         </div>
         {out?.rows && out.rows.length > 0 && (
           <dl className="divide-y divide-[var(--edge)] overflow-hidden rounded-[10px] border border-[var(--edge)]">
             {out.rows.map(([k, v], i) => (
-              <div key={i} className="grid grid-cols-[220px_1fr] gap-3 bg-[var(--paper)] px-3.5 py-2.5">
-                <dt className="truncate text-[12px] font-bold text-[var(--ink-3)]">{k}</dt>
+              <div key={i} className="grid grid-cols-1 gap-0.5 sm:grid-cols-[180px_1fr] sm:gap-3 bg-[var(--paper)] px-3.5 py-2.5">
+                <dt className="text-[12px] font-bold text-[var(--ink-3)]">{k}</dt>
                 <dd className="break-all font-mono text-[12.5px]">{v}</dd>
               </div>
             ))}
           </dl>
         )}
         {out?.text && <pre className="max-h-[420px] overflow-auto rounded-[10px] border border-[var(--edge)] bg-[var(--paper)] p-3.5 font-mono text-[12.5px] whitespace-pre-wrap break-all">{out.text}</pre>}
-        {!out && <p className="text-[12.5px] text-[var(--ink-3)]">{spec.needsPdf ? 'Choose a PDF to start.' : 'Results appear here.'}</p>}
+        {!out && <p className="text-[12.5px] text-[var(--ink-3)]">{spec.needsPdf ? t('choosePdfToStart') : t('resultsAppearHere')}</p>}
       </div>
     </div>
   );

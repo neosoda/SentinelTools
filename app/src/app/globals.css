@@ -150,6 +150,7 @@
 [data-cat="social"] { --cat: var(--rose); }
 [data-cat="security"] { --cat: var(--cyan); }
 [data-cat="media"] { --cat: var(--magenta); }
+[data-cat="network"] { --cat: var(--cyan); }
 
 html {
   height: 100%;

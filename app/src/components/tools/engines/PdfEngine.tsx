@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 import { formatBytes } from '@/lib/storage';
+import { useLang } from '@/lib/LangContext';
 
 function downloadBytes(bytes: Uint8Array, filename: string, mime = 'application/pdf') {
   const ab = bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength) as ArrayBuffer;
@@ -49,6 +50,7 @@ function parsePageRange(input: string, maxPages: number): number[] {
 }
 
 export function PdfEngine({ tool, initialFile }: ToolEngineProps) {
+  const { t } = useLang();
   const slug = tool.slug;
   const isCreateFromText = ['text-to-pdf', 'markdown-to-pdf', 'html-to-pdf'].includes(slug);
   const isImagesToPdf = slug === 'images-to-pdf';
@@ -281,7 +283,7 @@ export function PdfEngine({ tool, initialFile }: ToolEngineProps) {
           }
         }
         downloadBytes(await doc.save(), files[0].name.replace(/\.(docx|pptx)$/i, '.pdf'));
-        setStatus('Converted to PDF locally (text only: images, tables and rich formatting are not rendered).');
+        setStatus(t('docxConvertedStatus'));
         return;
       }
 
@@ -578,31 +580,38 @@ export function PdfEngine({ tool, initialFile }: ToolEngineProps) {
           </button>
         </div>
       ) : (
-        <div
-          onDragOver={(e) => e.preventDefault()}
-          onDrop={(e) => {
-            e.preventDefault();
-            onFiles(e.dataTransfer.files);
-          }}
-          className="card-flat stripes flex flex-col items-center justify-center gap-3 p-6 text-center"
-        >
-          <input
-            ref={fileRef}
-            type="file"
-            accept={isImagesToPdf ? 'image/*' : slug === 'docx-to-pdf' ? '.docx' : slug === 'pptx-to-pdf' ? '.pptx' : 'application/pdf,.pdf'}
-            multiple={isMultiPdf || isImagesToPdf}
-            className="hidden"
-            onChange={(e) => onFiles(e.target.files)}
-          />
-          <button type="button" onClick={() => fileRef.current?.click()} className="jk-btn jk-btn-primary">
-            <Upload className="size-4" />
-            {isImagesToPdf ? 'Choose images' : isMultiPdf ? 'Choose PDF files' : isDocxOrPptx ? `Choose ${slug.split('-')[0].toUpperCase()} file` : 'Choose PDF file'}
-          </button>
-          <p className="text-[12.5px] text-[var(--ink-3)]">
-            {files.length > 0
-              ? files.map((f) => `${f.name} (${formatBytes(f.size)})`).join(' · ')
-              : 'Processed locally using pdf-lib & PDF.js — nothing leaves your device'}
-          </p>
+        <div className="space-y-3">
+          {isDocxOrPptx && (
+            <div className="rounded-[8px] border border-[var(--edge)] bg-[var(--paper-2)] px-4 py-3 text-[13px] text-[var(--ink-2)]">
+              {slug === 'docx-to-pdf' ? t('textOnlyNoticeDocx') : t('textOnlyNoticePptx')}
+            </div>
+          )}
+          <div
+            onDragOver={(e) => e.preventDefault()}
+            onDrop={(e) => {
+              e.preventDefault();
+              onFiles(e.dataTransfer.files);
+            }}
+            className="card-flat stripes flex flex-col items-center justify-center gap-3 p-6 text-center"
+          >
+            <input
+              ref={fileRef}
+              type="file"
+              accept={isImagesToPdf ? 'image/*' : slug === 'docx-to-pdf' ? '.docx' : slug === 'pptx-to-pdf' ? '.pptx' : 'application/pdf,.pdf'}
+              multiple={isMultiPdf || isImagesToPdf}
+              className="hidden"
+              onChange={(e) => onFiles(e.target.files)}
+            />
+            <button type="button" onClick={() => fileRef.current?.click()} className="jk-btn jk-btn-primary">
+              <Upload className="size-4" />
+              {isImagesToPdf ? 'Choose images' : isMultiPdf ? 'Choose PDF files' : isDocxOrPptx ? `Choose ${slug.split('-')[0].toUpperCase()} file` : 'Choose PDF file'}
+            </button>
+            <p className="text-[12.5px] text-[var(--ink-3)]">
+              {files.length > 0
+                ? files.map((f) => `${f.name} (${formatBytes(f.size)})`).join(' · ')
+                : t('localPdfHint')}
+            </p>
+          </div>
         </div>
       )}
 

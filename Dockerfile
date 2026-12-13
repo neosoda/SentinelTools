@@ -11,7 +11,7 @@ RUN npm ci --no-audit --no-fund
 COPY app/ ./
 RUN npm run build
 
-FROM nginx:1.27-alpine AS runtime
+FROM nginx:1.29-alpine AS runtime
 # Utilisateur non-root ; rien à chown : nginx écrit uniquement dans /tmp (voir nginx-main.conf)
 RUN addgroup -S sentinel && adduser -S sentinel -G sentinel \
  && rm -f /etc/nginx/conf.d/default.conf

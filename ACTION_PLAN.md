@@ -5,13 +5,11 @@
 Lots 1–10 livrés en v1.0.0 ; **v1.1.0 (2026-12-12)** : audit comportemental complet, corrections fonctionnelles/sécurité/déploiement, CI (voir CHANGELOG). La mention « 100 % vérifié » de la v1.0.0 était inexacte (build Docker cassé, 5 outils sans moteur) : elle est désormais **prouvée par des tests exécutables** (TESTING.md).
 
 ### Limites connues (v1.1.0)
-- Build Docker complet (`npm ci` dans BuildKit) non rejoué dans le bac à sable de développement (pas d'accès registry depuis BuildKit) : étage runtime validé localement, build complet couvert par la CI.
-- `font-inspector` : non couvert par l'audit fichiers (pas de fixture de police). `docx-to-pdf`/`pptx-to-pdf` : conversion **texte uniquement** (couverte par `journeys.mjs`).
-- Les libellés internes des moteurs (« Run », « Result », noms de champs) sont en anglais ; seuls l'interface du shell, les noms et descriptions des 686 outils sont traduits en français.
+- `font-inspector` : non couvert par l'audit fichiers automatisé (pas de fixture de police binaire).
+- `docx-to-pdf` / `pptx-to-pdf` : conversion **texte uniquement** (paragraphes, titres, 1 diapositive par page ; images, tableaux et mise en page riche non reproduits — indiqué dans le catalogue FR/EN et avant import dans l'interface).
+- Les libellés spécifiques à certains champs individuels de specs (ex. noms de colonnes/paramètres techniques) restent en anglais ; l'ensemble du shell, les pages principales (`Accueil`, `Favoris`, `Récents`, `Réglages`, `Confidentialité`, `Contact`, `404`), les contrôles communs des moteurs (`SimpleEngine`, `NetworkEngine`, `PdfSimpleEngine`, `PdfEngine`) et les 686 outils du catalogue sont traduits FR/EN (test de parité 100 %).
 - Web Workers non généralisés : les traitements lourds (gros PDF/vidéos) s'exécutent sur le thread principal avec chargement paresseux des bibliothèques.
-- La matrice `FEATURE_MATRIX.md` n'a pas pu être re-vérifiée contre les dépôts sources (accès GitHub limité à SentinelTools dans cette session).
-- Pas encore de test d'accessibilité automatisé (axe) ni de comparaison visuelle ; contrastes et navigation clavier à auditer.
-- `aria-label` de plusieurs boutons du shell encore en anglais seulement.
+- Déploiement Coolify sur `tools.techsentinel.fr` : l'image durcie (`nginx:1.29-alpine`, non-root, lecture seule) et le workflow GHCR (`release.yml`) sont prêts et testés ; la bascule finale dans Coolify requiert les accès d'administration Coolify.
 
 ## Lots exécutés
 
