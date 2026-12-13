@@ -1,48 +1,37 @@
+'use client';
+
 import React from 'react';
 import Link from 'next/link';
 import { ShieldCheck, Lock, WifiOff, Cpu, Trash2 } from 'lucide-react';
+import { useLang } from '@/lib/LangContext';
 
 export default function PrivacyPage() {
+  const { t } = useLang();
+
+  const cards = [
+    { icon: Cpu, title: t('privCard1Title'), body: t('privCard1Body') },
+    { icon: Lock, title: t('privCard2Title'), body: t('privCard2Body') },
+    { icon: WifiOff, title: t('privCard3Title'), body: t('privCard3Body') },
+    { icon: Trash2, title: t('privCard4Title'), body: t('privCard4Body') },
+  ];
+
   return (
     <div className="mx-auto w-full max-w-[920px] px-4 py-8 sm:px-6 md:px-10 md:py-10 space-y-8">
       <header className="max-w-[672px] border-b border-[var(--edge)] pb-6">
         <div className="inline-flex items-center gap-2 rounded-full border border-[var(--edge)] bg-[var(--mint)] px-3 py-1 text-[12px] font-bold text-[#111]">
           <ShieldCheck className="size-4" />
-          Privacy Center
+          {t('privacyCenter')}
         </div>
         <h1 className="mt-4 text-[48px] leading-[0.95] font-extrabold tracking-[-0.04em] md:text-[72px]">
-          Your files stay here.
+          {t('privacyHero')}
         </h1>
         <p className="mt-4 text-[16px] leading-relaxed text-[var(--ink-2)]">
-          Your files are processed inside this browser. Nothing is uploaded for processing.
-          No account is required. What is stored, is stored in this browser, and you can
-          erase it at any time.
+          {t('privacyIntro')}
         </p>
       </header>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        {[
-          {
-            icon: Cpu,
-            title: 'What happens to your files',
-            body: 'When you open a file, the browser gives this page read access to it in memory. Canvas, Web Audio, Web Crypto, PDF.js, and JSZip process every byte right on your device.',
-          },
-          {
-            icon: Lock,
-            title: 'Zero server uploads',
-            body: 'This entire application is a static bundle. There is no file upload endpoint, no cloud queue, and no external processing API.',
-          },
-          {
-            icon: WifiOff,
-            title: 'Offline capable',
-            body: 'Once the page is loaded, tools continue to process images, PDFs, audio, code, and text even if you disconnect from the network.',
-          },
-          {
-            icon: Trash2,
-            title: 'Full control over browser storage',
-            body: 'Only your pinned favorites, recent tool names, and theme preference are saved in localStorage. You can wipe everything in one click inside Settings.',
-          },
-        ].map((card) => {
+        {cards.map((card) => {
           const Icon = card.icon;
           return (
             <div key={card.title} className="card p-6">
@@ -58,10 +47,10 @@ export default function PrivacyPage() {
 
       <div className="flex flex-wrap gap-3">
         <Link prefetch={false} href="/settings/" className="jk-btn jk-btn-primary">
-          Open Settings
+          {t('openSettings')}
         </Link>
         <Link prefetch={false} href="/" className="jk-btn">
-          Back to Dashboard
+          {t('backToDashboard')}
         </Link>
       </div>
     </div>

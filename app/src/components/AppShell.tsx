@@ -12,7 +12,6 @@ import {
   ChevronDown,
   PanelLeftClose,
   PanelLeftOpen,
-  Coffee,
   Mail,
   Moon,
   Sun,
@@ -156,7 +155,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <div
         id="local-status-popover"
         role="dialog"
-        aria-label="Processing locally"
+        aria-label={t('processingLocally')}
         className={
           mobile
             ? 'fixed left-3 top-[60px] z-50 w-[320px] max-w-[calc(100vw-24px)] rounded-[var(--r-lg)] border border-[var(--edge)] bg-[var(--surface)] p-5 text-[var(--ink)] shadow-[var(--sh-xl)]'
@@ -168,22 +167,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <ShieldCheck className="size-4.5" strokeWidth={2.2} />
           </span>
           <h3 className="text-[15px] font-extrabold tracking-[-0.02em]">
-            Processing locally
+            {t('processingLocally')}
           </h3>
         </div>
         <p className="mt-3.5 text-[13.5px] leading-relaxed text-[var(--ink-2)]">
-          This operation runs inside your browser. Your file is not uploaded.
+          {t('processingLocallyBody')}
         </p>
         <p className="mt-2.5 text-[12.5px] leading-relaxed text-[var(--ink-3)]">
-          No account. Recent files and saved projects stay in this browser&rsquo;s
-          storage until you clear them.
+          {t('processingLocallySub')}
         </p>
         <Link prefetch={false}
           href="/privacy/"
           onClick={() => setLocalOpen(false)}
           className="mt-4 inline-block border-b-2 border-[var(--ink)] pb-0.5 text-[13px] font-bold text-[var(--ink)] hover:opacity-75"
         >
-          How it works &rarr;
+          {t('howItWorks')}
         </Link>
       </div>
     );
@@ -192,7 +190,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     langOpen && (
       <div
         role="dialog"
-        aria-label="Language"
+        aria-label={t('language')}
         className={
           mobile
             ? 'fixed left-1/2 top-[60px] z-50 w-[220px] -translate-x-1/2 overflow-hidden rounded-[var(--r-lg)] border border-[var(--edge)] bg-[var(--surface)] shadow-[var(--sh-xl)]'
@@ -200,7 +198,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         }
       >
         <div className="border-b border-[var(--edge)] px-3.5 py-2 text-[12px] font-semibold text-[var(--ink-3)]">
-          Language
+          {t('language')}
         </div>
         <div className="max-h-[calc(100dvh-160px)] md:max-h-[420px] overflow-y-auto p-1.5">
           {LANGUAGES.map((item) => {
@@ -237,12 +235,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-[var(--ink)] focus:px-3 focus:py-2 focus:text-xs focus:font-bold focus:text-[var(--paper)]"
       >
-        Skip to content
+        {t('skipToContent')}
       </a>
 
       {/* DESKTOP / TABLET SIDEBAR */}
       <aside
-        aria-label="Main navigation"
+        aria-label={t('mainNav')}
         className={`relative z-10 hidden h-full shrink-0 flex-col border-e border-[var(--edge)] bg-[var(--paper-2)] transition-[width] duration-150 md:flex ${
           sidebarCollapsed ? 'w-[68px]' : 'w-[var(--sidebar-width)]'
         }`}
@@ -446,14 +444,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {/* Sidebar Footer */}
         <div className="shrink-0 border-t border-[var(--edge)] p-3">
           <Link
-            href="/contact/"
+            href="/privacy/"
             prefetch={false}
-            className={`press flex h-9 w-full items-center justify-center gap-2 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--yellow)] text-[13px] font-extrabold text-[#111] shadow-[var(--sh-sm)] ${
+            className={`press flex h-9 w-full items-center justify-center gap-2 rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--mint)] text-[13px] font-extrabold text-[#111] shadow-[var(--sh-sm)] ${
               sidebarCollapsed ? 'px-0' : 'px-3'
             }`}
           >
-            <Coffee className="size-4 shrink-0" strokeWidth={2.3} />
-            {!sidebarCollapsed && <span>Buy me a coffee</span>}
+            <ShieldCheck className="size-4 shrink-0" strokeWidth={2.3} />
+            {!sidebarCollapsed && <span>{t('privacy')}</span>}
           </Link>
 
           {!sidebarCollapsed && (
@@ -466,14 +464,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 prefetch={false}
                 className={`hover:text-[var(--ink)] ${isContact ? 'text-[var(--ink)] underline' : ''}`}
               >
-                Contact
+                {t('contact')}
               </Link>
               <Link
                 href="/privacy/"
                 prefetch={false}
                 className={`hover:text-[var(--ink)] ${isPrivacy ? 'text-[var(--ink)] underline' : ''}`}
               >
-                Privacy
+                {t('privacy')}
               </Link>
               <Link
                 href="/settings/"
@@ -535,18 +533,18 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </div>
 
           <Link
-            href="/contact/"
+            href="/privacy/"
             prefetch={false}
-            aria-label="Buy me a coffee"
-            className="flex size-8 items-center justify-center rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--yellow)] text-[#111] shadow-[var(--sh-sm)]"
+            aria-label={t('privacy')}
+            className="flex size-8 items-center justify-center rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--mint)] text-[#111] shadow-[var(--sh-sm)]"
           >
-            <Coffee className="size-4" strokeWidth={2.2} />
+            <ShieldCheck className="size-4" strokeWidth={2.2} />
           </Link>
 
           <Link
             href="/contact/"
             prefetch={false}
-            aria-label="Contact"
+            aria-label={t('contact')}
             className="flex size-8 items-center justify-center rounded-[var(--r-sm)] border border-[var(--edge)] bg-[var(--surface)] text-[var(--ink)] shadow-[var(--sh-sm)]"
           >
             <Mail className="size-4" strokeWidth={2} />

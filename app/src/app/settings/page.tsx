@@ -10,8 +10,10 @@ import {
   type AppSettings,
   type ThemePref,
 } from '@/lib/storage';
+import { useLang } from '@/lib/LangContext';
 
 export default function SettingsPage() {
+  const { t } = useLang();
   const [settings, setSettings] = useState<AppSettings>({
     theme: 'light',
     rememberRecent: true,
@@ -32,26 +34,26 @@ export default function SettingsPage() {
     <div className="mx-auto w-full max-w-[920px] px-4 py-8 sm:px-6 md:px-10 md:py-10 space-y-8">
       <header className="max-w-[672px] border-b border-[var(--edge)] pb-6">
         <h1 className="text-[48px] leading-[0.95] font-extrabold tracking-[-0.04em] md:text-[72px]">
-          Settings
+          {t('settings')}
         </h1>
         <p className="mt-4 text-[15px] leading-relaxed text-[var(--ink-2)]">
-          Everything here is stored in this browser only. Nothing is synced or sent anywhere.
+          {t('settingsIntro')}
         </p>
       </header>
 
       <section className="card p-6 space-y-4">
         <div>
-          <h2 className="text-[18px] font-extrabold">Theme</h2>
+          <h2 className="text-[18px] font-extrabold">{t('theme')}</h2>
           <p className="mt-1 text-[13.5px] text-[var(--ink-3)]">
-            Light is the default. Dark keeps the same crisp borders and colors. System follows your device.
+            {t('themeDesc')}
           </p>
         </div>
         <div className="grid grid-cols-3 gap-2.5 max-w-md">
           {(
             [
-              { id: 'light', label: 'Light', icon: Sun },
-              { id: 'dark', label: 'Dark', icon: Moon },
-              { id: 'system', label: 'System', icon: Monitor },
+              { id: 'light', label: t('light'), icon: Sun },
+              { id: 'dark', label: t('dark'), icon: Moon },
+              { id: 'system', label: t('system'), icon: Monitor },
             ] as const
           ).map((opt) => {
             const Icon = opt.icon;
@@ -78,11 +80,11 @@ export default function SettingsPage() {
       <section className="card p-6 space-y-4">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <h2 className="text-[18px] font-extrabold">Recent files</h2>
+            <h2 className="text-[18px] font-extrabold">{t('recentFilesTitle')}</h2>
             <p className="mt-1 text-[13.5px] text-[var(--ink-3)]">
-              Remember the names, sizes and small thumbnails of files you opened in{' '}
+              {t('recentFilesDesc')}{' '}
               <Link prefetch={false} href="/recent/" className="underline">
-                Recent
+                {t('recent')}
               </Link>
               .
             </p>
@@ -90,7 +92,7 @@ export default function SettingsPage() {
           <button
             type="button"
             role="switch"
-            aria-label="Recent files"
+            aria-label={t('recentFilesTitle')}
             aria-checked={settings.rememberRecent}
             onClick={() =>
               setSettings(updateSettings({ rememberRecent: !settings.rememberRecent }))
@@ -110,9 +112,9 @@ export default function SettingsPage() {
 
       <section className="card p-6 space-y-4">
         <div>
-          <h2 className="text-[18px] font-extrabold">Browser storage</h2>
+          <h2 className="text-[18px] font-extrabold">{t('browserStorageTitle')}</h2>
           <p className="mt-1 text-[13.5px] text-[var(--ink-3)]">
-            Erase all favorites, recent history, and preferences stored locally in this browser.
+            {t('browserStorageDesc')}
           </p>
         </div>
         <div className="flex items-center gap-3">
@@ -127,11 +129,11 @@ export default function SettingsPage() {
             className="jk-btn border-[var(--danger)] text-[var(--danger)]"
           >
             <Trash2 className="size-4" />
-            Clear all local data
+            {t('clearAllData')}
           </button>
           {cleared && (
             <span className="inline-flex items-center gap-1 text-[13px] font-bold text-[var(--success)]">
-              <Check className="size-4" /> Cleared
+              <Check className="size-4" /> {t('cleared')}
             </span>
           )}
         </div>

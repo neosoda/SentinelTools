@@ -52,21 +52,30 @@ docker run -p 8080:8080 sentineltools
 - Boutons copier / télécharger / réinitialiser, exemples intégrés, glisser-déposer de fichiers directement sur une page d’outil.
 - Les seuls appels réseau autorisés : **DNS-over-HTTPS** vers une allowlist stricte (dns.google, cloudflare-dns.com, dns.quad9.net) pour les outils de diagnostic DNS. Tout le reste est hors-ligne.
 
-## Déploiement (Docker / Coolify)
+## Déploiement (Docker / GHCR / Coolify)
 
 ```bash
-docker build -t sentineltools .        # build multi-stage node → nginx
-docker run -p 8080:8080 sentineltools   # non-root, healthcheck inclus
+# Depuis l'image prébuildée (GHCR)
+docker pull ghcr.io/neosoda/sentineltools:1.1.0
+docker run -d --name sentineltools -p 8080:8080 \
+  --read-only --tmpfs /tmp --cap-drop ALL --security-opt no-new-privileges \
+  ghcr.io/neosoda/sentineltools:1.1.0
+
+# Ou build local
+docker build -t sentineltools .
+docker run -p 8080:8080 sentineltools
 ```
 
-Sur **Coolify** : créez une ressource « Dockerfile » pointant sur ce dépôt (racine). L’image expose le port **8080**. Variables d’environnement : aucune requise. Ressources recommandées au repos : ~128 Mo RAM, 0.5 CPU.
+Sur **Coolify** :
+1. Créez (ou mettez à jour) une ressource **Dockerfile** (ou **Docker Image** `ghcr.io/neosoda/sentineltools:1.1.0`) pointant sur `neosoda/SentinelTools` (branche `main`, contexte `/`).
+2. Domaine : `https://tools.techsentinel.fr` (port exposé **8080**, healthcheck HTTP sur `/healthz`).
+3. Variables d’environnement : **aucune requise**. Ressources recommandées : 128 Mo RAM, 0.5 CPU (~3 Mo RAM au repos).
+4. **Rollback** : redéployez le tag d'image précédent (`ghcr.io/neosoda/sentineltools:<tag>`) ou revenez au commit Git précédent dans Coolify (ou `docker compose up -d` avec le tag précédent).
 
-- `Dockerfile` — build `app/` puis image nginx 1.27-alpine, user non-root `sentinel`, `HEALTHCHECK` sur `/healthz`.
+- `Dockerfile` — build `app/` (`node:22-alpine`) puis image `nginx:1.29-alpine`, user non-root `sentinel`, `HEALTHCHECK` sur `/healthz`.
 - `nginx-main.conf` — nginx non-root : pid et fichiers temporaires dans `/tmp`, pas de journal d'accès, 1 worker (≈3 Mo RAM au repos).
-- `nginx.conf` + `security-headers.inc` — **CSP stricte** (`connect-src` limité aux 3 résolveurs DoH), `nosniff`, `Referrer-Policy: no-referrer`, `Permissions-Policy`, cache immuable pour `/_next/`, `no-cache` pour les pages, `/healthz`.
+- `nginx.conf` + `security-headers.inc` — **CSP stricte** (`connect-src` limité aux 3 résolveurs DoH), `nosniff`, `Referrer-Policy: no-referrer`, `Permissions-Policy`, cache immuable pour `/_next/`, `no-cache` pour les pages, `/healthz`, page `/404.html` dédiée.
 - `docker-compose.yml` — service durci (`read_only` + `tmpfs /tmp`, `cap_drop: ALL`, `no-new-privileges`, limites mémoire/CPU).
-
-Mise à jour : rebuild l’image et redéployer (`docker compose pull && docker compose up -d` avec une image prébuildée, ou rebuild local). Rollback : taguer les images (`sentineltools:vX.Y`) et redéployer le tag précédent.
 
 ## Développement
 
@@ -74,13 +83,13 @@ Mise à jour : rebuild l’image et redéployer (`docker compose pull && docker 
 app/
   src/
     data/catalog.ts        # registre central : catégories + 686 ToolDef + recherche
-    lib/                   # logique pure testable (network.ts, simple.ts, pdfops.ts, i18n*.ts…)
+    lib/                   # logique pure testable (network.ts, simple.ts, pdfops.ts, office.ts, sanitize.ts, i18n*.ts…)
     components/
       AppShell.tsx         # shell (sidebar, Ctrl+K, thème, langue)
       tools/ToolWorkspace.tsx  # routage slug → moteur
       tools/engines/       # moteurs par domaine + moteurs pilotés par specs (Simple/PdfSimple/Network)
-  tests/                   # vitest : logique + intégrité du catalogue (anti-placeholder)
-  scripts/smoke.mjs        # smoke test de l’export statique
+  tests/                   # vitest : logique + intégrité du catalogue + parité EN/FR
+  scripts/                 # smoke, check-pages, e2e-check, journeys, a11y-audit, behavior-audit, file-audit
 ```
 
 **Ajouter un outil** : 1) entrée dans `catalog.ts` (slug, name, desc EN, catégorie) ; 2) traduction FR dans `lib/fr-*.ts` ; 3) spec dans le moteur adapté (`SimpleEngine`/`simpleSpecsExtra.ts`, `PdfSimpleEngine`, `NetworkEngine`) ou composant dédié ; 4) `npm test` vérifie que chaque outil a un moteur et une traduction.
@@ -97,4 +106,10 @@ SentinelTools unifie : **TechSentinel Toolbox** (neosoda/Tools, pdf.techsentinel
 
 # SentinelTools (English)
 
-**The universal toolbox, 100 % local.** 686 online tools — PDF, images, data, code, text, network, security, media, business — in a single static app. No account, no upload, no tracking. Full UI in English and French. See sections above (French) for details; quick start: `cd app && npm ci && npm run dev`, tests `npm test`, production `docker build -t sentineltools . && docker run -p 8080:8080 sentineltools`.
+**The universal toolbox, 100 % local.** 686 browser tools across 14 categories — PDF, images, data, developer, text, design, career, files, utilities, business, social, security, media, and network/system — unified in a single static Next.js application.
+
+- **Privacy by design**: all sensitive processing (WebCrypto, Canvas, PDF.js, pdf-lib, JSZip) happens locally in your browser. Zero file uploads, zero accounts, zero analytics. The only allowed outbound network calls are DNS-over-HTTPS queries to a strict allowlist (`dns.google`, `cloudflare-dns.com`, `dns.quad9.net:5053`), enforced by nginx CSP.
+- **Bilingual EN / FR**: full UI chrome, core pages, 404 page, and all 686 tool titles/descriptions available in English and French, with light/dark themes and keyboard search (`Ctrl+K`).
+- **Quick start**: `cd app && npm ci && npm run dev` · Verify: `npm run verify` · Production Docker: `docker build -t sentineltools . && docker run -p 8080:8080 --read-only --tmpfs /tmp --cap-drop ALL --security-opt no-new-privileges sentineltools` (or pull `ghcr.io/neosoda/sentineltools:1.1.0`).
+- **Documentation**: see [ARCHITECTURE.md](ARCHITECTURE.md), [SECURITY.md](SECURITY.md), [TESTING.md](TESTING.md), [FEATURE_MATRIX.md](FEATURE_MATRIX.md), [CHANGELOG.md](CHANGELOG.md), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **License**: [AGPL-3.0](LICENSE).

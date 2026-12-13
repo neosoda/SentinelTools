@@ -35,7 +35,7 @@ Dépendances : `npm audit` = 0 vulnérabilité (override `postcss ≥ 8.5.23` po
 
 ### Conteneur (Dockerfile)
 
-- Build multi-stage : `node:22-alpine` (build) → `nginx:1.27-alpine` (runtime).
+- Build multi-stage : `node:22-alpine` (build) → `nginx:1.29-alpine` (runtime).
 - Utilisateur **non-root** dédié (`sentinel`) ; nginx n'écrit que dans `/tmp` → `read_only: true` + `tmpfs: /tmp` (vérifié : conteneur démarré en lecture seule, uid≠0, ≈3 Mo RAM).
 - `HEALTHCHECK` sur `/healthz` (port 8080). `cap_drop: ALL`, `no-new-privileges`, limites RAM/CPU dans `docker-compose.yml`.
 - Image alpine à jour, aucune dépendance runtime exotique.

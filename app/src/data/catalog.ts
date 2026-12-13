@@ -2551,8 +2551,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "docx-to-pdf",
-    "name": "Word to PDF",
-    "desc": "Convert Word documents (DOCX) to PDF with selectable text",
+    "name": "Word to PDF (Text)",
+    "desc": "Extract paragraphs and headings from Word (.docx) to PDF (text only, no layout or images)",
     "primaryCategory": "pdf",
     "categories": [
       "pdf"
@@ -2560,8 +2560,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "pptx-to-pdf",
-    "name": "PowerPoint to PDF",
-    "desc": "Convert PowerPoint slides (PPTX) to a PDF, one slide per page",
+    "name": "PowerPoint to PDF (Text)",
+    "desc": "Extract slide text from PowerPoint (.pptx) to PDF, one slide per page (text only, no layout)",
     "primaryCategory": "pdf",
     "categories": [
       "pdf"

@@ -6,6 +6,7 @@ import type { ToolEngineProps } from '../ToolShell';
 import * as S from '@/lib/simple';
 import { WORDLIST } from '@/lib/wordlist';
 import { SIMPLE_SPECS_EXTRA } from './simpleSpecsExtra';
+import { useLang } from '@/lib/LangContext';
 
 function randHex(bytes: number): string {
   const b = new Uint8Array(bytes);
@@ -220,6 +221,7 @@ function defaultVals(spec: Spec | undefined): Val {
 }
 
 export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps) {
+  const { t } = useLang();
   const slug = tool.slug;
   const spec = SIMPLE_SPECS[slug];
   // État initial calculé de façon synchrone : évite un premier run avec des champs vides (erreur transitoire).
@@ -227,9 +229,20 @@ export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps
   const [text, setText] = useState(() => spec?.textInput?.def ?? initialText ?? '');
   const [files, setFiles] = useState<File[]>(() => (initialFile ? [initialFile] : []));
   const [out, setOut] = useState<Out | null>(null);
+  const [blobUrl, setBlobUrl] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const [busy, setBusy] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (!out?.blob) {
+      setBlobUrl(null);
+      return;
+    }
+    const url = URL.createObjectURL(out.blob.blob);
+    setBlobUrl(url);
+    return () => URL.revokeObjectURL(url);
+  }, [out?.blob]);
 
   useEffect(() => {
     setVals(defaultVals(spec));
@@ -267,7 +280,7 @@ export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps
           <div>
             <label className="mb-1.5 block text-[12px] font-extrabold text-[var(--ink-2)]">{spec.fileInput.label}</label>
             <button type="button" onClick={() => fileRef.current?.click()} className="jk-btn inline-flex w-full items-center justify-center gap-2 border-dashed px-4 py-6 text-[13px]">
-              <Upload className="size-4" /> {files.length ? `${files.length} file(s) selected` : 'Choose file(s)…'}
+              <Upload className="size-4" /> {files.length ? `${files.length} ${t('filesSelected')}` : t('chooseFiles')}
             </button>
             <input ref={fileRef} type="file" accept={spec.fileInput.accept} multiple={spec.fileInput.multiple} className="hidden"
               onChange={(e) => { setFiles(Array.from(e.target.files ?? [])); setTimeout(run, 0); }} />
@@ -276,7 +289,7 @@ export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps
         )}
         {spec.textInput && (
           <div>
-            <label className="mb-1.5 block text-[12px] font-extrabold text-[var(--ink-2)]">{spec.textInput.label ?? 'Input'}</label>
+            <label className="mb-1.5 block text-[12px] font-extrabold text-[var(--ink-2)]">{spec.textInput.label ?? t('input')}</label>
             <textarea className="jk-input w-full font-mono text-[13px]" rows={spec.textInput.rows ?? 8}
               value={text} onChange={(e) => setText(e.target.value)} />
           </div>
@@ -295,19 +308,19 @@ export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps
           </div>
         ))}
         <div className="flex gap-2">
-          <button type="button" onClick={run} disabled={busy} className="jk-btn jk-btn-primary px-4 py-2 text-[13px]">{busy ? 'Working…' : 'Run'}</button>
+          <button type="button" onClick={run} disabled={busy} className="jk-btn jk-btn-primary px-4 py-2 text-[13px]">{busy ? t('working') : t('run')}</button>
           {['randomize-case', 'random-port', 'create-palindrome'].includes(slug) && (
-            <button type="button" onClick={run} className="jk-btn inline-flex items-center gap-2 px-4 py-2 text-[13px]"><Dices className="size-3.5" /> Again</button>
+            <button type="button" onClick={run} className="jk-btn inline-flex items-center gap-2 px-4 py-2 text-[13px]"><Dices className="size-3.5" /> {t('again')}</button>
           )}
         </div>
         {out?.error && <div className="rounded-[8px] border border-red-300 bg-red-50 p-3 text-[13px] text-red-700 dark:border-red-900 dark:bg-red-950 dark:text-red-300">{out.error}</div>}
       </div>
       <div className="card p-5 space-y-3">
         <div className="flex items-center justify-between">
-          <div className="text-[13px] font-extrabold">Result</div>
+          <div className="text-[13px] font-extrabold">{t('result')}</div>
           <div className="flex gap-2">
-            {out?.text && <button type="button" onClick={() => copy(out.text!)} className="jk-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]">{copied ? <Check className="size-3.5" /> : <Copy className="size-3.5" />} {copied ? 'Copied' : 'Copy'}</button>}
-            {out?.blob && <a className="jk-btn jk-btn-primary inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]" href={URL.createObjectURL(out.blob.blob)} download={out.blob.name}><Download className="size-3.5" /> Download</a>}
+            {out?.text && <button type="button" onClick={() => copy(out.text!)} className="jk-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]">{copied ? <Check className="size-3.5" /> : <Copy className="size-3.5" />} {copied ? t('copied') : t('copy')}</button>}
+            {out?.blob && blobUrl && <a className="jk-btn jk-btn-primary inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]" href={blobUrl} download={out.blob.name}><Download className="size-3.5" /> {t('download')}</a>}
           </div>
         </div>
         {out?.rows && out.rows.length > 0 && (
@@ -321,7 +334,7 @@ export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps
           </dl>
         )}
         {out?.text && <pre className="max-h-[420px] overflow-auto rounded-[10px] border border-[var(--edge)] bg-[var(--paper)] p-3.5 font-mono text-[12.5px] whitespace-pre-wrap break-all">{out.text}</pre>}
-        {!out && <p className="text-[12.5px] text-[var(--ink-3)]">Results appear here.</p>}
+        {!out && <p className="text-[12.5px] text-[var(--ink-3)]">{t('resultsAppearHere')}</p>}
       </div>
     </div>
   );

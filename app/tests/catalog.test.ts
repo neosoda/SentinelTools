@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { TOOLS, TOOL_BY_SLUG, CATEGORIES, searchTools } from '../src/data/catalog';
 import { FR_TOOLS } from '../src/lib/i18n.fr';
+import { UI } from '../src/lib/i18n';
 
 const engDir = path.resolve(__dirname, '../src/components/tools/engines');
 const read = (f: string) => fs.readFileSync(path.join(engDir, f), 'utf8');
@@ -52,5 +53,14 @@ describe('catalog integrity', () => {
     expect(ws).toContain('NetworkEngine');
     expect(ws).toContain('SimpleEngine');
     expect(ws).toContain('PdfSimpleEngine');
+  });
+  it('UI dictionary has 100% EN/FR key parity', () => {
+    const enKeys = Object.keys(UI.en).sort();
+    const frKeys = Object.keys(UI.fr).sort();
+    expect(frKeys).toEqual(enKeys);
+    for (const k of enKeys) {
+      expect(UI.en[k].trim().length, `UI.en.${k}`).toBeGreaterThan(0);
+      expect(UI.fr[k].trim().length, `UI.fr.${k}`).toBeGreaterThan(0);
+    }
   });
 });

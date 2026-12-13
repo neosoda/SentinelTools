@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Copy, Check, Dices, Play } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 import * as N from '@/lib/network';
+import { useLang } from '@/lib/LangContext';
 
 type Val = Record<string, string>;
 type Row = [string, string];
@@ -872,6 +873,7 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
     spec?.fields.forEach((f) => { v[f.id] = f.def ?? (f.type === 'select' ? f.options?.[0] ?? '' : ''); });
     return v;
   });
+  const { t } = useLang();
   const [out, setOut] = useState<Out | null>(null);
   const [copied, setCopied] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -951,11 +953,11 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
         ))}
         <div className="flex gap-2">
           <button type="button" onClick={run} disabled={busy} className="jk-btn jk-btn-primary inline-flex items-center gap-2 px-4 py-2 text-[13px]">
-            <Play className="size-3.5" /> {busy ? 'Working…' : 'Run'}
+            <Play className="size-3.5" /> {busy ? t('working') : t('run')}
           </button>
           {spec.fields.length === 0 && (
             <button type="button" onClick={run} className="jk-btn inline-flex items-center gap-2 px-4 py-2 text-[13px]">
-              <Dices className="size-3.5" /> Generate new
+              <Dices className="size-3.5" /> {t('generateNew')}
             </button>
           )}
         </div>
@@ -967,10 +969,10 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
       </div>
       <div className="card p-5 space-y-3">
         <div className="flex items-center justify-between">
-          <div className="text-[13px] font-extrabold">Result</div>
+          <div className="text-[13px] font-extrabold">{t('result')}</div>
           {out?.text && (
             <button type="button" onClick={() => copy(out.text!)} className="jk-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]">
-              {copied ? <Check className="size-3.5" /> : <Copy className="size-3.5" />} {copied ? 'Copied' : 'Copy'}
+              {copied ? <Check className="size-3.5" /> : <Copy className="size-3.5" />} {copied ? t('copied') : t('copy')}
             </button>
           )}
         </div>
@@ -987,7 +989,7 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
         {out?.text && (
           <pre className="max-h-[420px] overflow-auto rounded-[10px] border border-[var(--edge)] bg-[var(--paper)] p-3.5 font-mono text-[12.5px] whitespace-pre-wrap break-all">{out.text}</pre>
         )}
-        {!out && <p className="text-[12.5px] text-[var(--ink-3)]">Results appear here.</p>}
+        {!out && <p className="text-[12.5px] text-[var(--ink-3)]">{t('resultsAppearHere')}</p>}
       </div>
     </div>
   );
