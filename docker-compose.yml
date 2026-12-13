@@ -1,20 +1,19 @@
 services:
-  sentinelstudio:
+  sentineltools:
     build: .
     # or use a prebuilt image:
-    # image: ghcr.io/neosoda/sentinelstudio:latest
+    # image: ghcr.io/neosoda/sentineltools:latest
     ports:
       - "8080:8080"
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/"]
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
       interval: 30s
       timeout: 5s
       retries: 3
     read_only: true
     tmpfs:
       - /tmp
-      - /var/cache/nginx
     security_opt:
       - no-new-privileges:true
     cap_drop:

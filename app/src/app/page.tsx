@@ -200,12 +200,12 @@ export default function HomePage() {
         {/* Left Hero Column */}
         <div className="min-w-0">
           <div className="max-w-[544px]">
-            <p className="flex flex-wrap items-center gap-2.5 text-[12px] font-semibold text-[#3a372f]">
+            <p className="flex flex-wrap items-center gap-2.5 text-[12px] font-semibold text-[var(--ink-2)]">
               <span className="inline-flex items-center gap-1.5">
                 <span className="size-2.5 rounded-full bg-[var(--mint)] border border-[var(--success)]" />
                 {t('tagline')}
               </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--edge)] bg-white px-2.5 py-0.5 text-[11.5px] font-bold text-[#3a372f] shadow-[var(--sh-sm)]">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--edge)] bg-[var(--surface)] px-2.5 py-0.5 text-[11.5px] font-bold text-[var(--ink-2)] shadow-[var(--sh-sm)]">
                 <Users className="size-3.5" />
                 3,000,000+ runs
               </span>

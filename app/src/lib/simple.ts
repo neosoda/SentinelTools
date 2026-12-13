@@ -93,8 +93,11 @@ export function csvInsertColumn(text: string, position: number, name: string, va
 
 export function csvSwapColumns(text: string, a: number, b: number, delimiter?: string): string {
   const rows = parseCsv(text, delimiter);
+  const width = rows.reduce((m, r) => Math.max(m, r.length), 0);
+  if (a < 0 || b < 0 || a >= width || b >= width) throw new Error(`Column index out of range (valid: 0–${Math.max(0, width - 1)})`);
   return toCsv(rows.map((r) => {
     const out = [...r];
+    while (out.length < width) out.push('');
     const t = out[a]; out[a] = out[b]; out[b] = t;
     return out;
   }), delimiter ?? detectDelimiter(text));

@@ -29,12 +29,12 @@ npm run typecheck  # tsc --noEmit
 # Build statique (production)
 npm run build      # génère app/out/
 
-# Smoke test de l'export statique
-node scripts/smoke.mjs
+# Vérification complète (types, tests, build, smoke, pages)
+npm run verify
 
 # Production avec Docker
-docker build -t sentinelstudio .
-docker run -p 8080:8080 sentinelstudio
+docker build -t sentineltools .
+docker run -p 8080:8080 sentineltools
 # ou: docker compose up -d
 ```
 
@@ -55,17 +55,18 @@ docker run -p 8080:8080 sentinelstudio
 ## Déploiement (Docker / Coolify)
 
 ```bash
-docker build -t sentinelstudio .        # build multi-stage node → nginx
-docker run -p 8080:8080 sentinelstudio   # non-root, healthcheck inclus
+docker build -t sentineltools .        # build multi-stage node → nginx
+docker run -p 8080:8080 sentineltools   # non-root, healthcheck inclus
 ```
 
 Sur **Coolify** : créez une ressource « Dockerfile » pointant sur ce dépôt (racine). L’image expose le port **8080**. Variables d’environnement : aucune requise. Ressources recommandées au repos : ~128 Mo RAM, 0.5 CPU.
 
-- `Dockerfile` — build `app/` puis image nginx 1.27-alpine, user non-root `sentinel`, `HEALTHCHECK` sur `/`.
-- `nginx.conf` — cache immuable pour `/_next/`, en-têtes de sécurité (CSP-friendly headers, `Permissions-Policy`), gzip, `try_files … =404`.
-- `docker-compose.yml` — service durci (`read_only`, `cap_drop: ALL`, `no-new-privileges`, limites mémoire/CPU).
+- `Dockerfile` — build `app/` puis image nginx 1.27-alpine, user non-root `sentinel`, `HEALTHCHECK` sur `/healthz`.
+- `nginx-main.conf` — nginx non-root : pid et fichiers temporaires dans `/tmp`, pas de journal d'accès, 1 worker (≈3 Mo RAM au repos).
+- `nginx.conf` + `security-headers.inc` — **CSP stricte** (`connect-src` limité aux 3 résolveurs DoH), `nosniff`, `Referrer-Policy: no-referrer`, `Permissions-Policy`, cache immuable pour `/_next/`, `no-cache` pour les pages, `/healthz`.
+- `docker-compose.yml` — service durci (`read_only` + `tmpfs /tmp`, `cap_drop: ALL`, `no-new-privileges`, limites mémoire/CPU).
 
-Mise à jour : rebuild l’image et redéployer (`docker compose pull && docker compose up -d` avec une image prébuildée, ou rebuild local). Rollback : taguer les images (`sentinelstudio:vX.Y`) et redéployer le tag précédent.
+Mise à jour : rebuild l’image et redéployer (`docker compose pull && docker compose up -d` avec une image prébuildée, ou rebuild local). Rollback : taguer les images (`sentineltools:vX.Y`) et redéployer le tag précédent.
 
 ## Développement
 
@@ -96,4 +97,4 @@ SentinelTools unifie : **TechSentinel Toolbox** (neosoda/Tools, pdf.techsentinel
 
 # SentinelTools (English)
 
-**The universal toolbox, 100 % local.** 686 online tools — PDF, images, data, code, text, network, security, media, business — in a single static app. No account, no upload, no tracking. Full UI in English and French. See sections above (French) for details; quick start: `cd app && npm ci && npm run dev`, tests `npm test`, production `docker build -t sentinelstudio . && docker run -p 8080:8080 sentinelstudio`.
+**The universal toolbox, 100 % local.** 686 online tools — PDF, images, data, code, text, network, security, media, business — in a single static app. No account, no upload, no tracking. Full UI in English and French. See sections above (French) for details; quick start: `cd app && npm ci && npm run dev`, tests `npm test`, production `docker build -t sentineltools . && docker run -p 8080:8080 sentineltools`.

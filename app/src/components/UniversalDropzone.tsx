@@ -120,7 +120,7 @@ export function UniversalDropzone() {
             type="button"
             onClick={() => fileInputRef.current?.click()}
             aria-label="Drop or pick a file"
-            className="flex size-16 -rotate-3 items-center justify-center rounded-[12px] border border-[var(--edge)] bg-white text-[var(--ink)] shadow-[var(--sh)] transition-transform hover:rotate-0"
+            className="flex size-16 -rotate-3 items-center justify-center rounded-[12px] border border-[var(--edge)] bg-[var(--surface)] text-[var(--ink)] shadow-[var(--sh)] transition-transform hover:rotate-0"
           >
             <Plus className="size-7" strokeWidth={2.4} />
           </button>
@@ -174,10 +174,10 @@ export function UniversalDropzone() {
             <ClipboardPaste className="size-4 text-[var(--ink-2)]" />
             <span>Paste</span>
             <span className="inline-flex items-center gap-0.5">
-              <kbd className="rounded-[3px] border border-[var(--edge)] bg-white px-1 font-mono text-[10.5px] font-bold">
+              <kbd className="rounded-[3px] border border-[var(--edge)] bg-[var(--surface)] px-1 font-mono text-[10.5px] font-bold">
                 Ctrl
               </kbd>
-              <kbd className="rounded-[3px] border border-[var(--edge)] bg-white px-1 font-mono text-[10.5px] font-bold">
+              <kbd className="rounded-[3px] border border-[var(--edge)] bg-[var(--surface)] px-1 font-mono text-[10.5px] font-bold">
                 V
               </kbd>
             </span>

@@ -1,5 +1,6 @@
 'use client';
 
+import { formatMath } from '@/lib/safemath';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import QRCode from 'qrcode';
 import { Copy, Check, Download, Play, Pause, RotateCcw, Dices, RefreshCw } from 'lucide-react';
@@ -70,23 +71,6 @@ function factorial(n: number): string {
   return res.toLocaleString('en-US', { maximumFractionDigits: 4 });
 }
 
-function evalSciExpr(expr: string): string {
-  try {
-    const safe = expr
-      .replace(/π/g, 'Math.PI')
-      .replace(/\be\b/g, 'Math.E')
-      .replace(/\^/g, '**')
-      .replace(/\b(sin|cos|tan|sqrt|abs|log10|log|exp|round|floor|ceil)\b/g, 'Math.$1');
-    if (/[^0-9+\-*/().,%\sMathPIEsincoqrtablgexrundfl*]/.test(safe.replace(/Math\.\w+/g, ''))) {
-      return 'Invalid expression';
-    }
-    const val = Function(`"use strict"; return (${safe});`)();
-    return typeof val === 'number' && isFinite(val) ? String(Number(val.toPrecision(12))) : 'NaN';
-  } catch {
-    return 'Error';
-  }
-}
-
 export function UtilitiesEngine({ tool }: ToolEngineProps) {
   const slug = tool.slug;
   const [copied, setCopied] = useState(false);
@@ -122,7 +106,7 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
       ? 'BEGIN:VCARD\nVERSION:3.0\nN:Lovelace;Ada\nFN:Ada Lovelace\nEMAIL:ada@example.com\nEND:VCARD'
       : slug.includes('barcode')
       ? '5901234123457'
-      : 'https://sentinelstudio.local'
+      : 'https://sentineltools.local'
   );
   const [qrPng, setQrPng] = useState('');
   const [qrSvg, setQrSvg] = useState('');
@@ -186,7 +170,7 @@ export function UtilitiesEngine({ tool }: ToolEngineProps) {
 
   // 1. SCIENTIFIC CALCULATOR
   if (slug === 'scientific-calculator-pro' || slug === 'scientific-calculator') {
-    const val = evalSciExpr(expr);
+    const val = formatMath(expr);
     const btns = ['7', '8', '9', '/', 'sin(', '4', '5', '6', '*', 'cos(', '1', '2', '3', '-', 'tan(', '0', '.', '(', ')', '+', '^', 'sqrt(', 'log10(', 'π', 'C'];
     return (
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1fr_280px]">

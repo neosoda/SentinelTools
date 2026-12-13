@@ -24,7 +24,7 @@ interface Spec {
 
 const err = (m: string): Out => ({ error: m });
 
-const SPECS: Record<string, Spec> = {
+export const SPECS: Record<string, Spec> = {
   'ipv4-subnet-calculator': {
     fields: [{ id: 'cidr', label: 'CIDR block', def: '192.168.1.0/24', ph: '10.0.0.0/8' }],
     run: (v) => {
@@ -813,6 +813,57 @@ const SPECS: Record<string, Spec> = {
   },
 };
 
+// Slugs historiques du registre « développeur » : mêmes moteurs que leurs équivalents réseau, plus variantes dédiées.
+SPECS['subnet-calculator'] = {
+  fields: [{ id: 'cidr', label: 'IPv4 CIDR or "IP mask"', def: '192.168.1.42/24', ph: '10.0.0.0/8 or 10.0.0.0 255.0.0.0' }],
+  run: (v) => {
+    const m = v.cidr.trim().match(/^(\S+)\s+(\d+\.\d+\.\d+\.\d+)$/);
+    let input = v.cidr.trim();
+    if (m) {
+      const mask = N.parseIPv4(m[2]);
+      const pre = mask === null ? -1 : N.maskToPrefix(mask);
+      if (pre < 0) return err('Invalid subnet mask');
+      input = `${m[1]}/${pre}`;
+    }
+    return SPECS['ipv4-subnet-calculator'].run({ cidr: input });
+  },
+};
+SPECS['cidr-splitter'] = {
+  fields: [{ id: 'cidr', label: 'Network to split', def: '10.0.0.0/16' }, { id: 'count', label: 'Number of subnets', type: 'number', def: '4' }],
+  run: (v) => {
+    const n = parseInt(v.count, 10);
+    if (!Number.isFinite(n) || n < 1 || n > 65536) return err('Subnet count must be between 1 and 65536');
+    const res = N.splitCidr(v.cidr, n);
+    if (!res) return err('Cannot split: invalid CIDR or prefix would exceed /32');
+    return { text: res.join('\n'), rows: [['Subnets', String(res.length)], ['New prefix', res[0].slice(res[0].indexOf('/'))]] };
+  },
+};
+SPECS['ip-range-to-cidr'] = SPECS['ip-range-to-cidrs'];
+SPECS['ip-converter'] = {
+  fields: [{ id: 'ip', label: 'IPv4 address', def: '192.168.1.10' }],
+  run: (v) => {
+    const reps = N.ipRepresentations(v.ip);
+    if (!reps) return err('Enter a valid IPv4 address');
+    const mapped = N.ipv4ToIPv6Mapped(v.ip);
+    return { rows: [...reps.map((r): Row => [r.label, r.value]), ...(mapped ? [['IPv4-mapped IPv6', mapped] as Row] : [])] };
+  },
+};
+SPECS['ipv6-calculator'] = {
+  fields: [{ id: 'ip', label: 'IPv6 address or prefix', def: '2001:db8:0:0:0:0:0:1/64', ph: '2001:db8::/48' }],
+  run: (v) => {
+    const [addr, pre] = v.ip.trim().split('/');
+    const n = N.parseIPv6(addr);
+    if (n === null) return err('Enter a valid IPv6 address, e.g. 2001:db8::1 or 2001:db8::/48');
+    const rows: Row[] = [['Compressed', N.ipv6ToCompressed(n)], ['Expanded', N.ipv6ToExpanded(n)]];
+    if (pre !== undefined) {
+      const info = N.ipv6PrefixInfo(v.ip.trim());
+      if (!info) return err('Invalid prefix length (0-128)');
+      rows.push(['Network', info.network], ['Prefix length', `/${info.prefix}`], ['Range start', info.rangeStart], ['Range end', info.rangeEnd], ['Total addresses', info.total]);
+    }
+    return { rows };
+  },
+};
+
 export function NetworkEngine({ tool }: ToolEngineProps) {
   const slug = tool.slug;
   const spec = SPECS[slug];
@@ -926,7 +977,7 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
         {out?.rows && out.rows.length > 0 && (
           <dl className="divide-y divide-[var(--edge)] overflow-hidden rounded-[10px] border border-[var(--edge)]">
             {out.rows.map(([k, v], i) => (
-              <div key={i} className="grid grid-cols-[180px_1fr] gap-3 bg-[var(--paper)] px-3.5 py-2.5">
+              <div key={i} className="grid grid-cols-1 gap-0.5 sm:grid-cols-[180px_1fr] sm:gap-3 bg-[var(--paper)] px-3.5 py-2.5">
                 <dt className="text-[12px] font-bold text-[var(--ink-3)]">{k}</dt>
                 <dd className="break-all font-mono text-[12.5px]">{v}</dd>
               </div>

@@ -89,3 +89,13 @@ describe('DNS/DHCP builders', () => {
     expect(N.ttlHuman(90061)).toBe('1d 1h 1m 1s');
   });
 });
+
+describe('régressions réseau (audit comportemental)', () => {
+  it('generateULA produit un préfixe fd00::/8 valide', () => {
+    for (let i = 0; i < 20; i++) {
+      const u = N.generateULA();
+      expect(u).toMatch(/^fd[0-9a-f]{2}:[0-9a-f:]+$/);
+      expect(N.parseIPv6(u)).not.toBeNull();
+    }
+  });
+});

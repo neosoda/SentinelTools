@@ -1,5 +1,5 @@
 {
-  "name": "sentinelstudio",
+  "name": "sentineltools",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -11,13 +11,19 @@
     "typecheck": "tsc --noEmit",
     "smoke": "node scripts/smoke.mjs",
     "check:pages": "node scripts/check-pages.mjs",
-    "test:e2e": "node scripts/e2e-check.mjs"
+    "test:e2e": "node scripts/e2e-check.mjs",
+    "test:journeys": "node scripts/journeys.mjs",
+    "audit:behavior": "node scripts/behavior-audit.mjs",
+    "audit:files": "node scripts/file-audit.mjs",
+    "verify": "tsc --noEmit && vitest run && next build && node scripts/smoke.mjs && node scripts/check-pages.mjs",
+    "audit:a11y": "node scripts/a11y-audit.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.5",
+    "dompurify": "^3.5.1",
     "js-yaml": "^4.1.0",
     "jszip": "^3.10.1",
-    "katex": "^0.16.22",
+    "katex": "^0.19.1",
     "lucide-react": "^0.511.0",
     "marked": "^15.0.12",
     "next": "^15.3.2",
@@ -35,9 +41,13 @@
     "@types/qrcode": "^1.5.5",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
+    "axe-core": "^4.14.1",
     "playwright": "^1.65.2",
     "tailwindcss": "^4.1.7",
     "typescript": "^5.8.3",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "postcss": "^8.5.23"
   }
 }

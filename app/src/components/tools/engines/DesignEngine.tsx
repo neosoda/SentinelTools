@@ -1,5 +1,6 @@
 'use client';
 
+import { svgToDataUrl } from '@/lib/sanitize';
 import React, { useEffect, useRef, useState } from 'react';
 import { Copy, Check, Download, Upload } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
@@ -182,10 +183,11 @@ export function DesignEngine({ tool, initialFile, initialText }: ToolEngineProps
               </select>
             </label>
           </div>
-          <div
-            className="checker flex min-h-[260px] items-center justify-center rounded-[8px] border border-[var(--edge)] p-6"
-            dangerouslySetInnerHTML={{ __html: svgCode }}
-          />
+          <div className="checker flex min-h-[260px] items-center justify-center rounded-[8px] border border-[var(--edge)] p-6">
+            {/* <img> + data URL : le SVG est rendu comme image inerte (aucun script/événement exécutable) */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={svgToDataUrl(svgCode)} alt="SVG preview" className="max-h-[420px] max-w-full" />
+          </div>
         </div>
       </div>
     );

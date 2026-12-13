@@ -90,6 +90,7 @@ export default function SettingsPage() {
           <button
             type="button"
             role="switch"
+            aria-label="Recent files"
             aria-checked={settings.rememberRecent}
             onClick={() =>
               setSettings(updateSettings({ rememberRecent: !settings.rememberRecent }))

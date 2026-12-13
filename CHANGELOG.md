@@ -2,6 +2,35 @@
 
 Toutes les versions notables. Format : [SemVer](https://semver.org/), dates UTC.
 
+## [1.1.0] — 2026-12-12 — Audit comportemental, durcissement, CI
+
+Cette version corrige des écarts entre le catalogue (« 686 outils ») et la réalité observée par un audit navigateur de chaque outil.
+
+### Corrigé (fonctionnel)
+- **5 outils sans vrai moteur** : `subnet-calculator`, `cidr-splitter`, `ip-range-to-cidr`, `ip-converter`, `ipv6-calculator` (l'un affichait « registered but has no engine yet », quatre partageaient un faux bloc IPv4 générique). Moteurs dédiés dans `NetworkEngine`, testés.
+- **ULA Generator** : préfixe `253…` (décimal) au lieu de `fd…` → erreur BigInt.
+- **DMARC / DKIM** : les noms avec `_` (`_dmarc.…`) étaient rejetés par la validation DoH.
+- **SemVer Parser/Calculator, Conventional Commit Builder, Gitignore Generator** : implémentations réelles (SemVer 2.0.0 complet avec tri, 11 types de commit + scope + `!`, 20 modèles) au lieu de sorties statiques.
+- **Word/PowerPoint → PDF** : tous les paragraphes étaient fusionnés en un bloc, entités XML (`&amp;`) non décodées, plantage sur les caractères hors WinAnsi, PPTX sur une seule page malgré « une diapositive par page ». Réécrit (`lib/office.ts`) : paragraphes, titres, tabulations, tri numérique des diapositives, 1 diapositive = 1 page (paysage). Texte uniquement (images/tableaux non rendus, indiqué à l'utilisateur).
+- `json-diff` affichait `undefined` ; `csv-swap-columns` plantait hors limites ; `SimpleEngine` affichait une erreur transitoire au premier rendu.
+- Sélecteurs de **langue, thème et réglages** désormais disponibles sur **toutes** les pages (ils n'existaient que sur l'accueil) ; `aria-label` de la recherche (littéral `{t(…)}`).
+- **Mode sombre** : barre de recherche blanche à texte invisible (`bg-white` en dur), bannières de catégorie claires illisibles → tokens de thème ; résultats réseau/simples illisibles à 390 px (colonne de 180 px fixe) → empilés.
+- **Accessibilité** (axe-core, 0 violation A/AA sur 11 pages × 2 thèmes) : nom accessible garanti pour tous les champs/boutons des outils (`lib/a11yNames.ts`), contrastes, boutons icône, interrupteur des réglages.
+- Exemples de marque résiduels (`LocalKit`, `sentinelstudio`) remplacés.
+
+### Sécurité
+- **Aperçu Markdown assaini** (DOMPurify) — le HTML brut était injecté tel quel ; aperçu SVG inerte (`<img>`).
+- **Plus aucune évaluation dynamique** : calculatrice scientifique réécrite (descente récursive, tests d'injection), playground JS exécuté dans une iframe `sandbox`.
+- **CSP stricte** servie par nginx (`connect-src` = résolveurs DoH uniquement, pas de `unsafe-eval`) ; en-têtes présents sur toutes les `location` (nginx n'héritait pas des `add_header`).
+- `npm audit` : 3 vulnérabilités (dont 1 haute, postcss de Next) → **0** (override `postcss`, `katex` 0.19.1).
+
+### Déploiement
+- **Le build Docker échouait** (`nginx.conf` exclu par `.dockerignore`) ; le `tmpfs /var/cache/nginx` du compose rendait nginx non-root inopérant. Corrigé : `nginx-main.conf` (tout dans `/tmp`), `/healthz`, image démarrée et testée `--read-only --cap-drop ALL` (≈3 Mo RAM).
+- **CI GitHub Actions** : audit npm, types, tests, build, smoke, E2E/journeys/audits navigateur, build + démarrage durci de l'image.
+
+### Tests
+- 36 → **188 tests** vitest, dont l'exécution réelle de 133 specs d'outils ; scripts `journeys`, `behavior-audit`, `file-audit` (Playwright) ; E2E étendu (15 interactions) ; 18 parcours fonctionnels.
+
 ## [1.0.0] — 2025 — Version initiale
 
 ### Ajouté

@@ -331,7 +331,7 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
         <button type="button" onClick={() => copy(generated)} className="jk-btn jk-btn-primary">
           {copied ? <Check className="size-4" /> : <Copy className="size-4" />} Copy
         </button>
-        <button type="button" onClick={regenSecret} className="jk-btn">
+        <button type="button" onClick={regenSecret} className="jk-btn" aria-label="Regenerate" title="Regenerate">
           <RefreshCw className="size-4" />
         </button>
       </div>

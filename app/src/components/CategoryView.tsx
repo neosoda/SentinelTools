@@ -146,10 +146,8 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
 
         {/* Category Banner Header matching /images/ and /pdf/ screenshots */}
         <header
-          className="relative overflow-hidden rounded-[var(--r-lg)] border border-[var(--edge)] p-6 md:p-10 shadow-[var(--sh)]"
-          style={{
-            backgroundColor: meta.bannerBg,
-          }}
+          data-cat={meta.id}
+          className="relative overflow-hidden rounded-[var(--r-lg)] border border-[var(--edge)] bg-[var(--cat-tint)] p-6 md:p-10 shadow-[var(--sh)]"
         >
           <div
             aria-hidden="true"
@@ -159,8 +157,8 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
           </div>
 
           <div className="relative max-w-[672px]">
-            <p className="flex items-center gap-2 text-[12px] font-bold text-[var(--ink-3)]">
-              <span className="rounded border border-[var(--edge)] bg-white px-1.5 py-0.5 font-mono text-[11px] font-extrabold text-[var(--ink)]">
+            <p className="flex items-center gap-2 text-[12px] font-bold text-[var(--ink-2)]">
+              <span className="rounded border border-[var(--edge)] bg-[var(--surface)] px-1.5 py-0.5 font-mono text-[11px] font-extrabold text-[var(--ink)]">
                 {meta.index}
               </span>
               <span>Category</span>
@@ -339,7 +337,7 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
                   className={`rounded px-1 font-mono text-[10px] ${
                     formatFilter === f.id
                       ? 'bg-white/20 text-white'
-                      : 'bg-white text-[var(--ink-3)] border border-[var(--line-soft)]'
+                      : 'bg-[var(--surface)] text-[var(--ink-3)] border border-[var(--line-soft)]'
                   }`}
                 >
                   {f.count}
@@ -360,7 +358,7 @@ export function CategoryView({ meta, featured, popular, all }: CategoryViewProps
                 >
                   <div>
                     {badge && (
-                      <span className="mb-1.5 inline-block rounded-[3px] border border-[var(--edge)] bg-white px-1.5 py-[1px] font-mono text-[9.5px] font-bold uppercase tracking-wide text-[var(--ink-3)]">
+                      <span className="mb-1.5 inline-block rounded-[3px] border border-[var(--edge)] bg-[var(--surface)] px-1.5 py-[1px] font-mono text-[9.5px] font-bold uppercase tracking-wide text-[var(--ink-3)]">
                         {badge}
                       </span>
                     )}

@@ -343,7 +343,7 @@ export function ipv4ToNat64(ipv4: string, prefix = '64:ff9b::'): string | null {
 export function generateULA(): string {
   const rand = new Uint8Array(5);
   crypto.getRandomValues(rand);
-  const fd = 0xfd;
+  const fd = 'fd';
   const globalId = Array.from(rand).map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 10);
   const subnet = '0000';
   const iidBytes = new Uint8Array(8);
@@ -658,7 +658,7 @@ export async function dohQuery(name: string, type: string, resolverUrl?: string)
   const url = resolverUrl ?? DOH_RESOLVERS[0].url;
   if (!DOH_ALLOWLIST.has(new URL(url).origin)) throw new Error('Resolver not in allowlist');
   const nameClean = name.trim().replace(/\.$/, '');
-  if (!/^[a-z0-9.-]+$/i.test(nameClean) || nameClean.length > 253) throw new Error('Invalid domain name');
+  if (!/^[a-z0-9_.-]+$/i.test(nameClean) || nameClean.length > 253) throw new Error('Invalid domain name');
   const full = `${url}?name=${encodeURIComponent(nameClean)}&type=${encodeURIComponent(type)}`;
   const t0 = performance.now();
   const res = await fetch(full, { headers: { accept: 'application/dns-json' } });

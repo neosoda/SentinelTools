@@ -12,3 +12,4 @@ out/
 /feed.json
 /build-activity.log
 /usage.json
+*.tsbuildinfo
