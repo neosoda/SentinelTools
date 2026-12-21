@@ -21,6 +21,7 @@ export function prefixToMask(prefix: number): number {
 
 export function maskToPrefix(mask: number): number {
   let m = mask >>> 0;
+  if (m === 0) return 0;
   let zeros = 0;
   while (m !== 0 && (m & 1) === 0) { zeros++; m >>>= 1; }
   // remaining bits must all be 1 for a contiguous mask
@@ -45,7 +46,10 @@ export interface CidrInfo {
 }
 
 export function parseCidr(s: string): { ip: number; prefix: number } | null {
-  const [ipPart, prefixPart] = s.trim().split('/');
+  const parts = s.trim().split('/');
+  if (parts.length > 2) return null;
+  const [ipPart, prefixPart] = parts;
+  if (prefixPart !== undefined && !/^\d{1,2}$/.test(prefixPart)) return null;
   const ip = parseIPv4(ipPart ?? '');
   if (ip === null) return null;
   const prefix = prefixPart === undefined ? 32 : parseInt(prefixPart, 10);
@@ -115,12 +119,13 @@ export function rangeToCidrs(start: number, end: number): string[] {
   if (s > e) return out;
   while (s <= e) {
     let maxSize = 1;
-    while (maxSize * 2 <= e - s + 1 && (s & (maxSize * 2 - 1)) === 0 && maxSize < 2 ** 31) maxSize *= 2;
+    while (maxSize * 2 <= e - s + 1 && (s & (maxSize * 2 - 1)) === 0 && maxSize < 2 ** 32) maxSize *= 2;
     const prefix = 32 - Math.round(Math.log2(maxSize));
     const mask = prefixToMask(prefix);
     const blockStart = (s & mask) >>> 0;
     out.push(`${intToIPv4(blockStart)}/${prefix}`);
-    s = (blockStart + 2 ** (32 - prefix)) >>> 0;
+    // Keep the 2^32 sentinel as a Number; truncating to uint32 wraps to zero.
+    s = blockStart + 2 ** (32 - prefix);
   }
   return out;
 }
@@ -232,6 +237,7 @@ export function parseIPv6(s: string): bigint | null {
   const last = (tailGroups[tailGroups.length - 1] ?? headGroups[headGroups.length - 1] ?? '');
   let v4Tail: number[] = [];
   if (last.includes('.')) {
+    if (!str.endsWith(last)) return null;
     const ip = parseIPv4(last);
     if (ip === null) return null;
     v4Tail = [(ip >>> 16) & 0xffff, ip & 0xffff];
@@ -241,7 +247,7 @@ export function parseIPv6(s: string): bigint | null {
   const allHead = [...headGroups, ...(str.includes('::') ? [] : v4Tail.map((x) => x.toString(16)))];
   if (!str.includes('::') && allHead.length + (str.includes('::') ? 0 : 0) !== 8 && allHead.length + allTail.length !== 8) return null;
   const missing = 8 - allHead.length - allTail.length;
-  if (str.includes('::') && missing < 0) return null;
+  if (str.includes('::') && missing < 1) return null;
   const groups = str.includes('::') ? [...allHead, ...Array(missing).fill('0'), ...allTail] : [...allHead];
   if (groups.length !== 8) return null;
   let val = 0n;
@@ -264,7 +270,7 @@ export function ipv6ToCompressed(v: bigint): string {
     } else { curStart = -1; curLen = 0; }
   });
   if (bestLen >= 2) {
-    return [...groups.slice(0, bestStart), '', ...groups.slice(bestStart + bestLen)].join(':').replace(/^:|:$/g, (m) => m + ':');
+    return groups.slice(0, bestStart).join(':') + '::' + groups.slice(bestStart + bestLen).join(':');
   }
   return groups.join(':');
 }
@@ -276,7 +282,10 @@ export function ipv6ToExpanded(v: bigint): string {
 }
 
 export function ipv6PrefixInfo(input: string): { network: string; prefix: number; rangeStart: string; rangeEnd: string; total: string } | null {
-  const [addrPart, prefixPart] = input.trim().split('/');
+  const parts = input.trim().split('/');
+  if (parts.length > 2) return null;
+  const [addrPart, prefixPart] = parts;
+  if (prefixPart !== undefined && !/^\d{1,3}$/.test(prefixPart)) return null;
   const v = parseIPv6(addrPart ?? '');
   if (v === null) return null;
   const prefix = prefixPart === undefined ? 128 : parseInt(prefixPart, 10);
@@ -289,7 +298,7 @@ export function ipv6PrefixInfo(input: string): { network: string; prefix: number
     prefix,
     rangeStart: ipv6ToCompressed(network),
     rangeEnd: ipv6ToCompressed(network | ((1n << BigInt(hostBits)) - 1n)),
-    total: hostBits >= 64 ? '2^' + hostBits + ' (≈1.8×10^19+)' : (2n ** BigInt(hostBits)).toString(),
+    total: (2n ** BigInt(hostBits)).toString(),
   };
 }
 
@@ -652,19 +661,28 @@ export const DOH_RESOLVERS = [
   { name: 'Quad9', url: 'https://dns.quad9.net:5053/dns-query' },
 ] as const;
 
-const DOH_ALLOWLIST = new Set(DOH_RESOLVERS.map((r) => new URL(r.url).origin));
+const DOH_ALLOWLIST = new Set<string>(DOH_RESOLVERS.map((r) => r.url));
 
 export async function dohQuery(name: string, type: string, resolverUrl?: string): Promise<{ resolver: string; ms: number; data: Record<string, unknown> | null; error?: string }> {
   const url = resolverUrl ?? DOH_RESOLVERS[0].url;
-  if (!DOH_ALLOWLIST.has(new URL(url).origin)) throw new Error('Resolver not in allowlist');
+  if (!DOH_ALLOWLIST.has(url)) throw new Error('Resolver not in allowlist');
   const nameClean = name.trim().replace(/\.$/, '');
   if (!/^[a-z0-9_.-]+$/i.test(nameClean) || nameClean.length > 253) throw new Error('Invalid domain name');
   const full = `${url}?name=${encodeURIComponent(nameClean)}&type=${encodeURIComponent(type)}`;
   const t0 = performance.now();
-  const res = await fetch(full, { headers: { accept: 'application/dns-json' } });
+  const res = await fetch(full, {
+    headers: { accept: 'application/dns-json' },
+    credentials: 'omit', redirect: 'error', signal: AbortSignal.timeout(10000),
+  });
   const ms = Math.round(performance.now() - t0);
-  if (!res.ok) return { resolver: url, ms, data: null, error: `HTTP ${res.status}` };
-  return { resolver: url, ms, data: (await res.json()) as Record<string, unknown>, };
+  if (!res.ok) throw new Error(`DNS resolver HTTP ${res.status}`);
+  const data = await res.json() as Record<string, unknown> | null;
+  if (!data || typeof data.Status !== 'number' || (data.Answer !== undefined && !Array.isArray(data.Answer))) {
+    throw new Error('Invalid DNS resolver response');
+  }
+  // NXDOMAIN (3) is a valid negative result; SERVFAIL, REFUSED, etc. are not.
+  if (data.Status !== 0 && data.Status !== 3) throw new Error(`DNS resolver error (RCODE ${data.Status})`);
+  return { resolver: url, ms, data };
 }
 
 export async function dohMulti(name: string, type: string): Promise<{ resolver: string; answers: string[]; ms: number; error?: string }[]> {
@@ -685,7 +703,12 @@ export async function dnsblCheck(ip: string, zone = 'zen.spamhaus.org'): Promise
   if (v === null) throw new Error('Invalid IPv4');
   const o = [24, 16, 8, 0].map((sh) => (v >>> sh) & 255);
   const q = await dohQuery(`${o[3]}.${o[2]}.${o[1]}.${o[0]}.${zone}`, 'A');
-  const answers = ((q.data?.Answer as { data?: string }[] | undefined) ?? []).map((a) => a.data ?? '');
+  const records = (q.data?.Answer as { type?: number; data?: string }[] | undefined) ?? [];
+  const answers = records.filter((a) => a.type === 1).map((a) => a.data ?? '');
+  // Public resolvers can return DNSBL policy/error codes instead of listing evidence.
+  if (answers.some((a) => parseIPv4(a) === null || !a.startsWith('127.') || a.startsWith('127.255.255.'))) {
+    throw new Error('DNSBL returned a policy/error or unexpected address; listing status unknown');
+  }
   return { listed: answers.length > 0, resolver: 'dns.google', answers };
 }
 

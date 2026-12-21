@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi, afterEach } from 'vitest';
 import * as N from '../src/lib/network';
 
 describe('IPv4/CIDR', () => {
@@ -97,5 +97,56 @@ describe('régressions réseau (audit comportemental)', () => {
       expect(u).toMatch(/^fd[0-9a-f]{2}:[0-9a-f:]+$/);
       expect(N.parseIPv6(u)).not.toBeNull();
     }
+  });
+});
+
+describe('preproduction network regressions', () => {
+  afterEach(() => vi.unstubAllGlobals());
+  it('accepts /0 masks and rejects malformed IPv4 and IPv6 prefixes', () => {
+    expect(N.maskToPrefix(0)).toBe(0);
+    for (const prefix of ['24junk', '24/8', '24.5', '', '-1', '+24']) {
+      expect(N.parseCidr('192.0.2.1/' + prefix)).toBeNull();
+      expect(N.ipv6PrefixInfo('2001:db8::1/' + prefix)).toBeNull();
+    }
+    expect(N.parseIPv6('1:2:3:4:5:6:7::8')).toBeNull();
+    expect(N.parseIPv6('192.0.2.1::')).toBeNull();
+    expect(N.ipv6ToCompressed(0n)).toBe('::');
+    expect(N.ipv6PrefixInfo('::/0')?.total).toBe('340282366920938463463374607431768211456');
+    expect(N.ipv6PrefixInfo('::/0')?.network).toBe('::');
+    expect(N.parseIPv6('1:2:3:4:5:6:7:8')).not.toBeNull();
+  });
+  it('terminates at the IPv4 upper boundary and covers the full address space', () => {
+    expect(N.rangeToCidrs(0xffffffff, 0xffffffff)).toEqual(['255.255.255.255/32']);
+    expect(N.rangeToCidrs(0xfffffffe, 0xffffffff)).toEqual(['255.255.255.254/31']);
+    expect(N.rangeToCidrs(0, 0xffffffff)).toEqual(['0.0.0.0/0']);
+  });
+  it('rejects non-allowlisted paths without issuing a request', async () => {
+    const fetch = vi.fn();
+    vi.stubGlobal('fetch', fetch);
+    await expect(N.dohQuery('example.com', 'A', 'https://dns.google/other')).rejects.toThrow('allowlist');
+    expect(fetch).not.toHaveBeenCalled();
+  });
+  it('distinguishes resolver errors from negative DNS results', async () => {
+    const fetch = vi.fn()
+      .mockResolvedValueOnce(new Response('{}', { status: 503 }))
+      .mockResolvedValueOnce(Response.json({ Status: 2 }))
+      .mockResolvedValueOnce(Response.json({ Status: 3 }))
+      .mockResolvedValueOnce(Response.json({}));
+    vi.stubGlobal('fetch', fetch);
+    await expect(N.dohQuery('example.com', 'A')).rejects.toThrow('HTTP 503');
+    await expect(N.dohQuery('example.com', 'A')).rejects.toThrow('RCODE 2');
+    expect((await N.dohQuery('example.com', 'A')).data?.Status).toBe(3);
+    await expect(N.dohQuery('example.com', 'A')).rejects.toThrow('Invalid DNS');
+    expect(fetch.mock.calls[0][1]).toMatchObject({ credentials: 'omit', redirect: 'error' });
+  });
+  it('does not confuse DNSBL policy responses or aliases with listing evidence', async () => {
+    const fetch = vi.fn()
+      .mockResolvedValueOnce(Response.json({ Status: 0, Answer: [{ type: 1, data: '127.255.255.254' }] }))
+      .mockResolvedValueOnce(Response.json({ Status: 0, Answer: [{ type: 5, data: 'alias.example.com.' }] }))
+      .mockResolvedValueOnce(Response.json({ Status: 0, Answer: [{ type: 1, data: '127.0.0.2' }] }));
+    vi.stubGlobal('fetch', fetch);
+    await expect(N.dnsblCheck('192.0.2.1')).rejects.toThrow('listing status unknown');
+    expect((await N.dnsblCheck('192.0.2.1')).listed).toBe(false);
+    expect((await N.dnsblCheck('192.0.2.1')).listed).toBe(true);
   });
 });
