@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import { Copy, Check, RefreshCw, Lock, Unlock, KeyRound, ShieldAlert } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
+import { secureRandomIndices } from '@/lib/secureRandom';
 
 const WORDS = [
   'amber', 'anchor', 'breeze', 'canyon', 'cedar', 'cobalt', 'comet', 'coral', 'crystal', 'delta',
@@ -111,12 +112,11 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
 
   const regenSecret = () => {
     if (slug === 'passphrase-generator') {
-      const b = randomBytes(length);
-      setGenerated(Array.from(b, (x) => WORDS[x % WORDS.length]).join('-'));
+      setGenerated(secureRandomIndices(length, WORDS.length).map((x) => WORDS[x]).join('-'));
       return;
     }
     if (slug === 'pin-generator') {
-      setGenerated(Array.from(randomBytes(length), (x) => x % 10).join(''));
+      setGenerated(secureRandomIndices(length, 10).join(''));
       return;
     }
     if (slug === 'random-hex' || slug === 'secret-generator') {
@@ -131,8 +131,7 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
     if (useUpper) charset += 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
     if (useDigits) charset += '0123456789';
     if (useSymbols) charset += '!@#$%^&*()-_=+[]{}';
-    const b = randomBytes(length);
-    setGenerated(Array.from(b, (x) => charset[x % charset.length]).join(''));
+    setGenerated(secureRandomIndices(length, charset.length).map((x) => charset[x]).join(''));
   };
 
   useEffect(() => {
