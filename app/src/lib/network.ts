@@ -237,6 +237,7 @@ export function parseIPv6(s: string): bigint | null {
   const last = (tailGroups[tailGroups.length - 1] ?? headGroups[headGroups.length - 1] ?? '');
   let v4Tail: number[] = [];
   if (last.includes('.')) {
+    if (!str.endsWith(last)) return null;
     const ip = parseIPv4(last);
     if (ip === null) return null;
     v4Tail = [(ip >>> 16) & 0xffff, ip & 0xffff];
@@ -269,7 +270,7 @@ export function ipv6ToCompressed(v: bigint): string {
     } else { curStart = -1; curLen = 0; }
   });
   if (bestLen >= 2) {
-    return [...groups.slice(0, bestStart), '', ...groups.slice(bestStart + bestLen)].join(':').replace(/^:|:$/g, (m) => m + ':');
+    return groups.slice(0, bestStart).join(':') + '::' + groups.slice(bestStart + bestLen).join(':');
   }
   return groups.join(':');
 }
@@ -297,7 +298,7 @@ export function ipv6PrefixInfo(input: string): { network: string; prefix: number
     prefix,
     rangeStart: ipv6ToCompressed(network),
     rangeEnd: ipv6ToCompressed(network | ((1n << BigInt(hostBits)) - 1n)),
-    total: hostBits >= 64 ? '2^' + hostBits + ' (≈1.8×10^19+)' : (2n ** BigInt(hostBits)).toString(),
+    total: (2n ** BigInt(hostBits)).toString(),
   };
 }
 

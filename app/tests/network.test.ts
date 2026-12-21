@@ -109,6 +109,10 @@ describe('preproduction network regressions', () => {
       expect(N.ipv6PrefixInfo('2001:db8::1/' + prefix)).toBeNull();
     }
     expect(N.parseIPv6('1:2:3:4:5:6:7::8')).toBeNull();
+    expect(N.parseIPv6('192.0.2.1::')).toBeNull();
+    expect(N.ipv6ToCompressed(0n)).toBe('::');
+    expect(N.ipv6PrefixInfo('::/0')?.total).toBe('340282366920938463463374607431768211456');
+    expect(N.ipv6PrefixInfo('::/0')?.network).toBe('::');
     expect(N.parseIPv6('1:2:3:4:5:6:7:8')).not.toBeNull();
   });
   it('terminates at the IPv4 upper boundary and covers the full address space', () => {

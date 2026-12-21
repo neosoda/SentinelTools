@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { Copy, Check, RefreshCw, Lock, Unlock, KeyRound, ShieldAlert } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 import { secureRandomIndices } from '@/lib/secureRandom';
+import { FileCryptoEngine } from './FileCryptoEngine';
 
 const WORDS = [
   'amber', 'anchor', 'breeze', 'canyon', 'cedar', 'cobalt', 'comet', 'coral', 'crystal', 'delta',
@@ -97,7 +98,7 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
 
   // AES Encrypt / Decrypt state
   const [cipherInput, setCipherInput] = useState(initialText || 'Top secret note processed locally with AES-256-GCM.');
-  const [passphrase, setPassphrase] = useState('my-local-secret');
+  const [passphrase, setPassphrase] = useState('');
   const [cipherOut, setCipherOut] = useState('');
   const [cipherErr, setCipherErr] = useState('');
 
@@ -247,10 +248,13 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
     );
   }
 
-  // 4. AES-256-GCM ENCRYPT / DECRYPT (TEXT & FILE)
-  if (['encrypt-text', 'decrypt-text', 'encrypt-file', 'decrypt-file'].includes(slug)) {
+  // 4. AES-256-GCM ENCRYPT / DECRYPT
+  if (slug === 'encrypt-file' || slug === 'decrypt-file') return <FileCryptoEngine decrypt={slug === 'decrypt-file'} />;
+  if (['encrypt-text', 'decrypt-text'].includes(slug)) {
     const doEncrypt = async () => {
       setCipherErr('');
+      setCipherOut('');
+      if (!passphrase) { setCipherErr('Enter a passphrase'); return; }
       try {
         const salt = randomBytes(16);
         const iv = randomBytes(12);
@@ -268,8 +272,11 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
 
     const doDecrypt = async () => {
       setCipherErr('');
+      setCipherOut('');
+      if (!passphrase) { setCipherErr('Enter a passphrase'); return; }
       try {
         const raw = base64ToBytes(cipherInput);
+        if (raw.length < 44) throw new Error('Invalid ciphertext');
         const salt = raw.slice(0, 16);
         const iv = raw.slice(16, 28);
         const ct = raw.slice(28);
