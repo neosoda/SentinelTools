@@ -12,13 +12,22 @@ const pages = ['/', '/network/', '/pdf/', '/images/', '/developer/', '/data/', '
   ...dirs.map((d) => '/tools/' + d + '/')];
 
 const browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM, args: ['--no-sandbox'] } : {});
-const page = await browser.newPage();
 const errors = [];
-page.on('pageerror', (e) => errors.push('PAGEERROR ' + page.url() + ' :: ' + e.message.slice(0, 160)));
-page.on('console', (m) => { if (m.type() === 'error') errors.push('CONSOLE ' + page.url() + ' :: ' + m.text().slice(0, 160)); });
+// Les écouteurs sont attachés par onglet (pg) pour rester corrects après recyclage.
+const attach = (pg) => {
+  pg.on('pageerror', (e) => errors.push('PAGEERROR ' + pg.url() + ' :: ' + e.message.slice(0, 160)));
+  pg.on('console', (m) => { if (m.type() === 'error') errors.push('CONSOLE ' + pg.url() + ' :: ' + m.text().slice(0, 160)); });
+  return pg;
+};
+let page = attach(await browser.newPage());
 
 let visited = 0, httpBad = 0;
-for (const p of pages) {
+for (let i = 0; i < pages.length; i++) {
+  const p = pages[i];
+  // Recyclage de l'onglet toutes les 100 pages : sur 700+ chargements dans un même
+  // onglet, le tas JS s'accumule et sature les postes à mémoire limitée (constaté
+  // sous Windows). Toutes les pages restent visitées avec les mêmes contrôles.
+  if (i > 0 && i % 100 === 0) { await page.close(); page = attach(await browser.newPage()); }
   try {
     const resp = await page.goto(BASE + p, { waitUntil: 'domcontentloaded', timeout: 20000 });
     await page.waitForTimeout(120);
@@ -27,6 +36,7 @@ for (const p of pages) {
   } catch (e) {
     errors.push(`NAV FAIL ${p}: ${e.message.slice(0, 100)}`);
   }
+  if ((i + 1) % 50 === 0) console.log(`progression: ${i + 1}/${pages.length} pages visitées`);
 }
 console.log(`pages visitées: ${visited}/${pages.length} (HTTP>=400: ${httpBad})`);
 

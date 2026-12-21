@@ -16,7 +16,10 @@
     "audit:behavior": "node scripts/behavior-audit.mjs",
     "audit:files": "node scripts/file-audit.mjs",
     "verify": "tsc --noEmit && vitest run && next build && node scripts/smoke.mjs && node scripts/check-pages.mjs",
-    "audit:a11y": "node scripts/a11y-audit.mjs"
+    "audit:a11y": "node scripts/a11y-audit.mjs",
+    "serve:out": "node scripts/serve-out.mjs",
+    "audit:deps": "npm audit",
+    "verify:full": "node scripts/verify-full.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.5",

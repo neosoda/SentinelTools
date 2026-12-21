@@ -12,9 +12,9 @@
 | Vérification pages | node | `node scripts/check-pages.mjs` | 686/686 pages SSG contiennent le nom de leur outil ; aucune page manquante/orpheline |
 | Specs exécutées | vitest | `npm test` (`tests/spec-exec.test.ts`) | **chaque spec réseau (75) et simple (58) est exécutée avec ses valeurs par défaut** : aucune erreur interne (`undefined`, BigInt, `is not a function`…) |
 | E2E navigateur | Playwright | `npm run test:e2e` | 701/701 pages, 0 erreur console/pageerror, 0 HTTP≥400 + 15 interactions : Ctrl+K, FR, base64, IPv4, calculatrice (+ rejet d'injection), XSS Markdown/SVG neutralisés, bac à sable JS, thème, favoris, responsive 390 px |
-| Parcours fonctionnels | Playwright | `npm run test:journeys` | 18 assertions sur les outils à sortie non textuelle : PDF générés valides (pdf-lib), DOCX/PPTX → PDF (1 diapositive = 1 page), QR régénérés, aller-retour AES-GCM, générateurs mock, playgrounds, canvas |
+| Parcours fonctionnels | Playwright | `npm run test:journeys` | 21 assertions sur les outils à sortie non textuelle : PDF générés valides (pdf-lib), DOCX/PPTX → PDF (1 diapositive = 1 page), QR régénérés, aller-retour AES-GCM texte et **binaire** (encrypt-file/decrypt-file), générateurs mock, playgrounds, canvas |
 | Audit comportemental | Playwright | `npm run audit:behavior` | **686 outils** : aucun message d'erreur interne à l'état initial ni après saisie, la sortie réagit à l'entrée, aucune sortie identique à l'entrée (détecte les outils factices) |
-| Audit fichiers réels | Playwright | `npm run audit:files` | 213 outils à entrée fichier alimentés avec de vrais PNG/JPEG/PDF/WAV/WebM/ZIP ; les téléchargements sont **validés** (PDF rechargé avec pdf-lib, signatures PNG/JPEG/ZIP) |
+| Audit fichiers réels | Playwright | `npm run audit:files` | 215 outils à entrée fichier alimentés avec de vrais PNG/JPEG/PDF/WAV/WebM/ZIP ; les téléchargements sont **validés** (PDF rechargé avec pdf-lib, signatures PNG/JPEG/ZIP) |
 | Accessibilité | Playwright + axe-core | `npm run audit:a11y` | 15 pages représentatives, thèmes clair et sombre, règles WCAG 2.0/2.1 A+AA : **0 violation** (corrigées en v1.1.0 : champs sans nom, contrastes, mode sombre illisible) |
 | Conteneur | Docker | voir « Docker » ci-dessous | image runtime démarrée `--read-only --cap-drop ALL`, uid≠0, `/healthz`, CSP, puis E2E complet **à travers nginx + CSP** |
 
@@ -22,9 +22,14 @@
 
 ```bash
 cd app
-npm run verify                       # tsc + vitest + build + smoke + check-pages
-(cd out && python3 -m http.server 8899 &)   # puis, navigateur :
-npm run test:e2e && npm run test:journeys && npm run audit:behavior && npm run audit:a11y && npm run audit:files
+npm run verify:full                  # chaîne complète : tsc + vitest + build + smoke + check-pages
+                                     # + serveur de recette automatisé (scripts/serve-out.mjs,
+                                     #   127.0.0.1:8899, en-têtes et CSP de production, /healthz)
+                                     # + e2e + journeys + behavior + files + a11y
+                                     # + arrêt garanti du serveur + résumé OK/FAIL par étape.
+                                     # Code de sortie non nul si une seule étape échoue.
+npm run verify:full -- --skip-build  # sans refaire tsc/vitest/build (déjà acquis)
+npm run serve:out                    # serveur seul pour exploration manuelle (http://127.0.0.1:8899)
 # Chromium système au lieu de celui de Playwright : PW_CHROMIUM=/chemin/chromium
 ```
 
@@ -53,7 +58,7 @@ BASE_URL=http://localhost:8080 npm run test:journeys
 
 ## Tests Playwright / visuels
 
-`app/scripts/e2e-check.mjs` (Playwright, Chromium headless) valide automatiquement : les **701 pages** (accueil, 14 catégories, 686 outils) sans aucune erreur console/pageerror ni HTTP≥400, plus des interactions réelles (Ctrl+K, recherche, changement de langue FR, encodage base64, calculateur de sous-réseau). Lancer : `npm run build`, servir `app/out/` (ex. `python -m http.server 8899` dans `out/`), puis `node scripts/e2e-check.mjs`. Les parcours restants à couvrir manuellement : favoris persistés, thèmes clair/sombre, responsive 390 px, glisser-déposer de fichiers.
+`app/scripts/e2e-check.mjs` (Playwright, Chromium headless) valide automatiquement : les **701 pages** (accueil, 14 catégories, 686 outils) sans aucune erreur console/pageerror ni HTTP≥400, plus des interactions réelles (Ctrl+K, recherche, changement de langue FR, encodage base64, calculateur de sous-réseau, favoris persistés, thèmes clair/sombre, responsive 390 px). Lancer : `npm run verify:full` (ou `npm run build` puis `npm run serve:out` dans un terminal et `npm run test:e2e` dans un autre). L'onglet est recyclé toutes les 100 pages pour borner la mémoire ; reste manuel : glisser-déposer de fichiers et revue visuelle des captures.
 
 ## Cas limites testés (sélection)
 
