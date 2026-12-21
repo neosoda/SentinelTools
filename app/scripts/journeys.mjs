@@ -45,6 +45,7 @@ for (const slug of ['qr-generator', 'wifi-qr', 'vcard-qr']) {
 
 // Chiffrement : aller-retour AES-GCM
 await open('encrypt-text');
+await page.locator('main input[type=password]').fill('sentinel-test-only');
 await ta(0).fill('Message secret 123');
 await page.getByRole('button', { name: /^Encrypt/ }).click(); await page.waitForTimeout(800);
 const cipher = await ta(1).inputValue().catch(() => '');
@@ -52,6 +53,31 @@ check('encrypt-text : produit un chiffré base64 distinct', cipher.length > 20 &
 await ta(0).fill(cipher);
 await page.getByRole('button', { name: /^Decrypt/ }).click(); await page.waitForTimeout(800);
 check('encrypt-text : déchiffrement restitue le message', (await ta(1).inputValue()).includes('Message secret 123'));
+
+// File crypto: real downloads, wrong-password rejection and byte equality.
+const filePlain = Buffer.from([0, 1, 2, 0xff, 0x80, 10, 0, 42]);
+const fixturePassword = 'sentinel-file-test-only';
+await open('encrypt-file');
+await page.locator('main input[type=file]').setInputFiles({ name: 'fixture.bin', mimeType: 'application/octet-stream', buffer: filePlain });
+await page.locator('main input[type=password]').fill(fixturePassword);
+await page.getByRole('button', { name: /^Encrypt$/ }).click();
+const encLink = main().locator('a[download]');
+await encLink.waitFor({ timeout: 15000 });
+const [encDownload] = await Promise.all([page.waitForEvent('download'), encLink.click()]);
+const encBytes = readFileSync(await encDownload.path());
+check('encrypt-file: binary envelope + .enc filename', encBytes.length === filePlain.length + 44 && !encBytes.equals(filePlain) && encDownload.suggestedFilename() === 'fixture.bin.enc');
+await open('decrypt-file');
+await page.locator('main input[type=file]').setInputFiles({ name: 'fixture.bin.enc', mimeType: 'application/octet-stream', buffer: encBytes });
+await page.locator('main input[type=password]').fill('incorrect-password');
+await page.getByRole('button', { name: /^Decrypt$/ }).click();
+await main().getByRole('alert').waitFor({ timeout: 15000 });
+check('decrypt-file: rejects wrong password without a downloadable result', await main().locator('a[download]').count() === 0);
+await page.locator('main input[type=password]').fill(fixturePassword);
+await page.getByRole('button', { name: /^Decrypt$/ }).click();
+const decLink = main().locator('a[download]');
+await decLink.waitFor({ timeout: 15000 });
+const [decDownload] = await Promise.all([page.waitForEvent('download'), decLink.click()]);
+check('decrypt-file: exact binary round trip', readFileSync(await decDownload.path()).equals(filePlain) && decDownload.suggestedFilename() === 'fixture.bin');
 
 // Générateurs
 await open('lorem-ipsum');

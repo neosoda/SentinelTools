@@ -5,6 +5,7 @@ import { Copy, Check, Dices, Upload, Download } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 import * as S from '@/lib/simple';
 import { WORDLIST } from '@/lib/wordlist';
+import { secureRandomIndices } from '@/lib/secureRandom';
 import { SIMPLE_SPECS_EXTRA } from './simpleSpecsExtra';
 import { useLang } from '@/lib/LangContext';
 
@@ -21,17 +22,11 @@ function randB64(bytes: number): string {
 }
 
 function randChars(charset: string, length: number): string {
-  const b = new Uint32Array(length);
-  crypto.getRandomValues(b);
-  return Array.from(b).map((n) => charset[n % charset.length]).join('');
+  return secureRandomIndices(length, charset.length).map((n) => charset[n]).join('');
 }
 
 function pickWords(count: number): string[] {
-  const out: string[] = [];
-  const b = new Uint32Array(count);
-  crypto.getRandomValues(b);
-  for (let i = 0; i < count; i++) out.push(WORDLIST[b[i] % WORDLIST.length]);
-  return out;
+  return secureRandomIndices(count, WORDLIST.length).map((n) => WORDLIST[n]);
 }
 
 type Val = Record<string, string>;
@@ -134,7 +129,7 @@ export const SIMPLE_SPECS: Record<string, Spec> = {
   // ---- Generators (GenSentinel) ----
   'passphrase-generator': {
     fields: [
-      { id: 'count', label: 'Word count', type: 'number', def: '5' },
+      { id: 'count', label: 'Word count', type: 'number', def: '8' },
       { id: 'sep', label: 'Separator', def: '-' },
       { id: 'nums', label: 'Append a number 0-99', type: 'select', options: ['no', 'yes'], def: 'yes' },
     ],
@@ -143,9 +138,7 @@ export const SIMPLE_SPECS: Record<string, Spec> = {
       const words = pickWords(n);
       let out = words.join(v.sep || '-');
       if (v.nums === 'yes') {
-        const b = new Uint8Array(1);
-        crypto.getRandomValues(b);
-        out = out + (v.sep || '-') + String(b[0] % 100);
+        out = out + (v.sep || '-') + String(secureRandomIndices(1, 100)[0]);
       }
       return { text: out };
     },

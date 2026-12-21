@@ -36,7 +36,12 @@ La CI (`.github/workflows/ci.yml`) exécute exactement cette chaîne, plus `npm 
 docker build -t sentineltools .
 docker run -d -p 8080:8080 --read-only --tmpfs /tmp --cap-drop ALL --security-opt no-new-privileges sentineltools
 curl -fs localhost:8080/healthz && curl -sI localhost:8080/ | grep -i content-security-policy
-BASE_URL=http://localhost:8080 npm run test:e2e   # vérifie qu'aucune page ne viole la CSP
+cd app
+# Extraire l'export de la même image pour que les scripts connaissent ses routes.
+# Remplacer <container> par l'identifiant du conteneur de recette.
+docker cp <container>:/usr/share/nginx/html out
+BASE_URL=http://localhost:8080 npm run test:e2e
+BASE_URL=http://localhost:8080 npm run test:journeys
 ```
 
 ## Règles de qualité bloquantes

@@ -27,6 +27,14 @@ const fx = {};
   const zip = new JSZip(); zip.file('hello.txt', 'hello'); zip.file('data/a.csv', 'a,b\n1,2');
   fx.zip = join(dir, 'sample.zip'); writeFileSync(fx.zip, await zip.generateAsync({ type: 'nodebuffer' }));
   fx.txt = join(dir, 'sample.txt'); writeFileSync(fx.txt, 'Hello SentinelTools\nline 2\n');
+  // Independent AES-GCM fixture for the decrypt-file audit.
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const material = await crypto.subtle.importKey('raw', new TextEncoder().encode('sentinel-file-test-only'), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 100000, hash: 'SHA-256' }, material, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
+  const ciphertext = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new Uint8Array(readFileSync(fx.txt)));
+  fx.enc = join(dir, 'sample.txt.enc');
+  writeFileSync(fx.enc, Buffer.concat([salt, iv, Buffer.from(ciphertext)]));
   // WAV 1 s, 440 Hz, 16-bit mono 22.05 kHz
   const sr = 22050, n = sr, buf = Buffer.alloc(44 + n * 2);
   buf.write('RIFF', 0); buf.writeUInt32LE(36 + n * 2, 4); buf.write('WAVEfmt ', 8); buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(1, 22);
@@ -89,7 +97,10 @@ async function audit(page, slug) {
   await page.goto(`${BASE}/tools/${slug}/`, { waitUntil: 'domcontentloaded', timeout: 20000 }); await page.waitForTimeout(500);
   const input = page.locator('main input[type=file]').first();
   const accept = (await input.getAttribute('accept')) || '';
-  const file = pick(accept);
+  // The binary crypto pair has a byte-for-byte browser journey; also supply valid inputs here.
+  const cryptoTool = slug === 'encrypt-file' || slug === 'decrypt-file';
+  const file = slug === 'decrypt-file' ? fx.enc : pick(accept);
+  if (cryptoTool) await page.locator('main input[type=password]').fill('sentinel-file-test-only');
   if (!file) { skipped.push(`${slug} (${accept})`); page.off('pageerror', onErr); page.off('download', onDl); return; }
   if (!file) return;
   const before = await snapshot(page);
