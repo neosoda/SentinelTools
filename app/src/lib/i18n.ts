@@ -69,7 +69,7 @@ export const UI: Record<Lang, Record<string, string>> = {
     // Home showcase
     heroSub: '686 free tools to edit photos, compress images, merge and sign PDFs, inspect networks, format code, and convert files. No sign-up, no install.',
     popularTools: 'Quick access — Popular tools',
-    poweredByTechSentinel: 'TechSentinel Local Engine',
+    poweredByTechSentinel: 'Local Engine',
     zeroUploadToolkit: 'Zero-upload browser toolkit',
     suggestToolTitle: 'Want to suggest a tool?',
     getInTouch: 'Get in touch →',
@@ -133,7 +133,7 @@ export const UI: Record<Lang, Record<string, string>> = {
     // Home showcase
     heroSub: '686 outils gratuits pour retoucher vos photos, compresser vos images, fusionner et signer vos PDF, diagnostiquer vos réseaux, formater du code et convertir des fichiers. Sans inscription ni installation.',
     popularTools: 'Accès rapide — Outils populaires',
-    poweredByTechSentinel: 'Moteur local TechSentinel',
+    poweredByTechSentinel: 'Moteur local',
     zeroUploadToolkit: 'Boîte à outils 100 % navigateur',
     suggestToolTitle: 'Suggérer un outil ?',
     getInTouch: 'Nous contacter →',

@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://tools.techsentinel.fr'),
   applicationName: 'SentinelTools',
   title: {
-    default: 'SentinelTools — 686 Free Local Browser Tools (TechSentinel)',
+    default: 'SentinelTools — 686 Free Local Browser Tools',
     template: '%s — SentinelTools',
   },
   description:
     '686 free online tools for PDFs, images, video, design, code, data, security, and network diagnostics. Privacy-first: no sign-up, no upload, everything runs locally in your browser.',
   keywords: [
-    'SentinelTools', 'TechSentinel', 'local tools', 'privacy-first', 'PDF tools',
+    'SentinelTools', 'local tools', 'privacy-first', 'PDF tools',
     'image converter', 'network calculator', 'CIDR', 'DNS-over-HTTPS', 'developer tools',
   ],
   manifest: '/manifest.webmanifest',
