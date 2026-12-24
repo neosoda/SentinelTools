@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">SentinelTools — Everything you need, right in your browser.</title>
+  <desc id="desc">686 tools, 14 categories, no file uploads. Free and open source.</desc>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="#f7f5f0" stroke="#dedad1" stroke-width="2"/>
+  <g font-family="Inter, Arial, Helvetica, sans-serif" fill="#2a2723">
+    <g transform="translate(52 40)">
+      <rect width="44" height="44" rx="10" fill="#181715"/>
+      <rect x="6" y="6" width="14" height="14" rx="3" fill="#f3b1a8"/>
+      <rect x="24" y="6" width="14" height="14" rx="3" fill="#a9b5ef"/>
+      <rect x="6" y="24" width="14" height="14" rx="3" fill="#f6dc84"/>
+      <rect x="24" y="24" width="14" height="14" rx="3" fill="#aee3c6"/>
+    </g>
+    <text x="109" y="68" font-size="16" font-weight="700" letter-spacing="2">TECHSENTINEL / OPEN SOURCE</text>
+    <text x="49" y="160" font-size="70" font-weight="800" letter-spacing="-3">SentinelTools</text>
+    <text x="52" y="205" font-size="29" font-weight="600" letter-spacing="-0.6">Everything you need,</text>
+    <text x="52" y="239" font-size="29" font-weight="600" letter-spacing="-0.6">right in your browser.</text>
+    <path d="M52 265H658" stroke="#d8d3c9"/>
+    <text x="52" y="299" font-size="25" font-weight="800">686</text>
+    <text x="52" y="321" font-size="13" fill="#625e56">TOOLS</text>
+    <text x="189" y="299" font-size="25" font-weight="800">14</text>
+    <text x="189" y="321" font-size="13" fill="#625e56">CATEGORIES</text>
+    <text x="327" y="299" font-size="25" font-weight="800">0</text>
+    <text x="327" y="321" font-size="13" fill="#625e56">FILE UPLOADS</text>
+    <text x="487" y="299" font-size="25" font-weight="800">FR / EN</text>
+    <text x="487" y="321" font-size="13" fill="#625e56">LANGUAGES</text>
+  </g>
+  <g transform="translate(720 40)" font-family="Inter, Arial, Helvetica, sans-serif" fill="#181715">
+    <rect x="0" y="0" width="207" height="134" rx="15" fill="#f3b1a8"/>
+    <rect x="220" y="0" width="207" height="134" rx="15" fill="#a9b5ef"/>
+    <rect x="0" y="147" width="207" height="134" rx="15" fill="#f6dc84"/>
+    <rect x="220" y="147" width="207" height="134" rx="15" fill="#aee3c6"/>
+    <g fill="none" stroke="#181715" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23 18h29l13 13v37H23z M52 18v13h13 M32 48h23 M32 56h17"/>
+      <rect x="243" y="18" width="46" height="49" rx="6"/><circle cx="256" cy="31" r="4"/><path d="m245 61 14-14 8 8 8-11 12 17"/>
+      <path d="m35 183-12 12 12 12 M55 183l12 12-12 12 M48 178l-7 34"/>
+      <rect x="243" y="179" width="18" height="18" rx="3"/><rect x="271" y="210" width="18" height="18" rx="3"/><rect x="243" y="210" width="18" height="18" rx="3"/><path d="M252 197v13 M261 188h19v22"/>
+    </g>
+    <g font-size="20" font-weight="700" letter-spacing="-0.4">
+      <text x="22" y="111">PDF &amp; files</text>
+      <text x="242" y="111">Images &amp; media</text>
+      <text x="22" y="258">Code &amp; data</text>
+      <text x="242" y="258">Network &amp; security</text>
+    </g>
+  </g>
+</svg>

@@ -1,115 +1,209 @@
+<div align="center">
+
+<a href="https://tools.techsentinel.fr/">
+  <img src=".github/assets/sentineltools-banner.svg" alt="SentinelTools — 686 browser tools, 14 categories, zero file uploads, English and French" width="100%">
+</a>
+
 # SentinelTools
 
-**La boîte à outils universelle, 100 % locale.** 686 outils en ligne — PDF, images, données, code, texte, réseau, sécurité, média, business — réunis dans une seule application statique, sans compte, sans upload, sans télémétrie.
+**One toolbox. Hundreds of possibilities. Your data stays yours.**
 
-🇬🇧 English below · 🇫🇷 Français en premier.
+Free, open-source tools for PDFs, images, development, data, networking and everyday work.<br>
+No account. No file uploads. No tracking.
 
-## Sommaire
+[**Launch SentinelTools ↗**](https://tools.techsentinel.fr/) · [All tools](TOOL_CATALOG.md) · [Self-host](#self-hosting) · [Français](#français)
 
-- [Démarrage rapide](#démarrage-rapide)
-- [Philosophie](#philosophie)
-- [Fonctionnalités](#fonctionnalités)
-- [Déploiement (Docker / Coolify)](#déploiement-docker--coolify)
-- [Développement](#développement)
-- [Sources fusionnées](#sources-fusionnées)
-- [Licence](#licence)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-2a2723?style=flat-square)](LICENSE)
+[![Tools](https://img.shields.io/badge/tools-686-aee3c6?style=flat-square)](TOOL_CATALOG.md)
+[![CI](https://github.com/neosoda/SentinelTools/actions/workflows/ci.yml/badge.svg)](https://github.com/neosoda/SentinelTools/actions/workflows/ci.yml)
+[![Docker](https://img.shields.io/badge/Docker-self--hosted-a9b5ef?style=flat-square)](#self-hosting)
 
-## Démarrage rapide
-
-```bash
-# Développement
-cd app
-npm ci
-npm run dev        # http://localhost:3000
-
-# Tests
-npm test           # vitest (unitaires + intégrité catalogue)
-npm run typecheck  # tsc --noEmit
-
-# Build statique (production)
-npm run build      # génère app/out/
-
-# Vérification complète (types, tests, build, smoke, pages)
-npm run verify
-
-# Production avec Docker
-docker build -t sentineltools .
-docker run -p 8080:8080 sentineltools
-# ou: docker compose up -d
-```
-
-## Philosophie
-
-- **Privacy by design** : PDF, images, secrets, clés et données personnelles sont traités **dans le navigateur** (WebCrypto, canvas, WASM, Web Workers). Aucun fichier n’est envoyé sur un serveur.
-- **Un seul dépôt, une seule app** : un catalogue centralisé (`app/src/data/catalog.ts`), un registre d’outils, une recherche globale (Ctrl+K), des favoris et un historique récents en `localStorage`.
-- **Statique** : l’app est exportée en HTML/JS pur (`output: "export"`), servie par nginx, déployable n’importe où (Coolify, NAS, CDN).
-- **EN + FR** : toute l’interface et les 686 outils sont traduits (sélecteur de langue en haut de la barre latérale).
-
-## Fonctionnalités
-
-- **14 catégories, 686 outils** : images, PDF, données, développeur, texte, design, carrière, fichiers, utilitaires, business, réseaux sociaux, sécurité, média, **réseau & système** (CIDR, IPv6, DNS, DHCP, DNSSEC, diagnostics DNS-over-HTTPS).
-- Recherche instantanée multilingue, palette de commandes **Ctrl+K**, favoris, outils récents, thèmes clair/sombre, URLs directes `/tools/<slug>/`.
-- Boutons copier / télécharger / réinitialiser, exemples intégrés, glisser-déposer de fichiers directement sur une page d’outil.
-- Les seuls appels réseau autorisés : **DNS-over-HTTPS** vers une allowlist stricte (dns.google, cloudflare-dns.com, dns.quad9.net) pour les outils de diagnostic DNS. Tout le reste est hors-ligne.
-
-## Déploiement (Docker / GHCR / Coolify)
-
-```bash
-# Depuis l'image prébuildée (GHCR)
-docker pull ghcr.io/neosoda/sentineltools:1.1.0
-docker run -d --name sentineltools -p 8080:8080 \
-  --read-only --tmpfs /tmp --cap-drop ALL --security-opt no-new-privileges \
-  ghcr.io/neosoda/sentineltools:1.1.0
-
-# Ou build local
-docker build -t sentineltools .
-docker run -p 8080:8080 sentineltools
-```
-
-Sur **Coolify** :
-1. Créez (ou mettez à jour) une ressource **Dockerfile** (ou **Docker Image** `ghcr.io/neosoda/sentineltools:1.1.0`) pointant sur `neosoda/SentinelTools` (branche `main`, contexte `/`).
-2. Domaine : `https://tools.techsentinel.fr` (port exposé **8080**, healthcheck HTTP sur `/healthz`).
-3. Variables d’environnement : **aucune requise**. Ressources recommandées : 128 Mo RAM, 0.5 CPU (~3 Mo RAM au repos).
-4. **Rollback** : redéployez le tag d'image précédent (`ghcr.io/neosoda/sentineltools:<tag>`) ou revenez au commit Git précédent dans Coolify (ou `docker compose up -d` avec le tag précédent).
-
-- `Dockerfile` — build `app/` (`node:22-alpine`) puis image `nginx:1.29-alpine`, user non-root `sentinel`, `HEALTHCHECK` sur `/healthz`.
-- `nginx-main.conf` — nginx non-root : pid et fichiers temporaires dans `/tmp`, pas de journal d'accès, 1 worker (≈3 Mo RAM au repos).
-- `nginx.conf` + `security-headers.inc` — **CSP stricte** (`connect-src` limité aux 3 résolveurs DoH), `nosniff`, `Referrer-Policy: no-referrer`, `Permissions-Policy`, cache immuable pour `/_next/`, `no-cache` pour les pages, `/healthz`, page `/404.html` dédiée.
-- `docker-compose.yml` — service durci (`read_only` + `tmpfs /tmp`, `cap_drop: ALL`, `no-new-privileges`, limites mémoire/CPU).
-
-## Développement
-
-```
-app/
-  src/
-    data/catalog.ts        # registre central : catégories + 686 ToolDef + recherche
-    lib/                   # logique pure testable (network.ts, simple.ts, pdfops.ts, office.ts, sanitize.ts, i18n*.ts…)
-    components/
-      AppShell.tsx         # shell (sidebar, Ctrl+K, thème, langue)
-      tools/ToolWorkspace.tsx  # routage slug → moteur
-      tools/engines/       # moteurs par domaine + moteurs pilotés par specs (Simple/PdfSimple/Network)
-  tests/                   # vitest : logique + intégrité du catalogue + parité EN/FR
-  scripts/                 # smoke, check-pages, e2e-check, journeys, a11y-audit, behavior-audit, file-audit
-```
-
-**Ajouter un outil** : 1) entrée dans `catalog.ts` (slug, name, desc EN, catégorie) ; 2) traduction FR dans `lib/fr-*.ts` ; 3) spec dans le moteur adapté (`SimpleEngine`/`simpleSpecsExtra.ts`, `PdfSimpleEngine`, `NetworkEngine`) ou composant dédié ; 4) `npm test` vérifie que chaque outil a un moteur et une traduction.
-
-## Sources fusionnées
-
-SentinelTools unifie : **TechSentinel Toolbox** (neosoda/Tools, pdf.techsentinel.fr), **networking-toolbox** (neosoda/networking-toolbox), **browserytools** (aghyad97/browserytools), **GenSentinel** (neosoda/GenSentinel) et **BentoPDF** (goodtab/bentopdf). Voir `FEATURE_MATRIX.md` (510 fonctionnalités : 444 intégrées, 66 exclusions justifiées — modèles ML cloud, sockets raw, décodeurs propriétaires) et `THIRD_PARTY_NOTICES.md`.
-
-## Licence
-
-[AGPL-3.0](LICENSE) — choisie car le code dérivé de browserytools (AGPL-3.0) est réutilisé. Voir `THIRD_PARTY_NOTICES.md` pour les composants MIT/Apache-2.0.
+</div>
 
 ---
 
-# SentinelTools (English)
+## A better way to get things done
 
-**The universal toolbox, 100 % local.** 686 browser tools across 14 categories — PDF, images, data, developer, text, design, career, files, utilities, business, social, security, media, and network/system — unified in a single static Next.js application.
+Need to merge a PDF, inspect a JWT, compress an image or calculate a subnet? SentinelTools brings these everyday tasks together in one place, without sending your files to a remote processing service.
 
-- **Privacy by design**: all sensitive processing (WebCrypto, Canvas, PDF.js, pdf-lib, JSZip) happens locally in your browser. Zero file uploads, zero accounts, zero analytics. The only allowed outbound network calls are DNS-over-HTTPS queries to a strict allowlist (`dns.google`, `cloudflare-dns.com`, `dns.quad9.net:5053`), enforced by nginx CSP.
-- **Bilingual EN / FR**: full UI chrome, core pages, 404 page, and all 686 tool titles/descriptions available in English and French, with light/dark themes and keyboard search (`Ctrl+K`).
-- **Quick start**: `cd app && npm ci && npm run dev` · Verify: `npm run verify` · Production Docker: `docker build -t sentineltools . && docker run -p 8080:8080 --read-only --tmpfs /tmp --cap-drop ALL --security-opt no-new-privileges sentineltools` (or pull `ghcr.io/neosoda/sentineltools:1.1.0`).
-- **Documentation**: see [ARCHITECTURE.md](ARCHITECTURE.md), [SECURITY.md](SECURITY.md), [TESTING.md](TESTING.md), [FEATURE_MATRIX.md](FEATURE_MATRIX.md), [CHANGELOG.md](CHANGELOG.md), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-- **License**: [AGPL-3.0](LICENSE).
+Built for developers, sysadmins, creators and anyone who needs a useful tool without installing another application.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Private by design**
+
+Sensitive operations run inside your browser. Your files are not uploaded and there is no analytics or account system.
+
+</td>
+<td width="50%" valign="top">
+
+**One consistent workspace**
+
+Instant multilingual search, keyboard shortcuts, drag and drop, favorites, recent tools and light/dark themes.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Open source, self-hostable**
+
+A static Next.js application. No application server, database or API key to manage. Deploy with Docker or any suitable static web server.
+
+</td>
+<td width="50%" valign="top">
+
+**Made for everyday work**
+
+English and French interface and catalog, automatic browser language detection, and the freedom to choose your language manually.
+
+</td>
+</tr>
+</table>
+
+## Explore the toolbox
+
+14 categories cover everything from creative workflows to infrastructure diagnostics.
+
+| Category | What you can do |
+| :--- | :--- |
+| [Images](https://tools.techsentinel.fr/images/) | Edit, resize, convert, compress, watermark and remove metadata |
+| [PDF](https://tools.techsentinel.fr/pdf/) | Merge, split, compress, reorder and extract pages |
+| [Data](https://tools.techsentinel.fr/data/) | Work with CSV and JSON, clean and analyze data |
+| [Developer](https://tools.techsentinel.fr/developer/) | Format code, test regex, decode JWT, compare text, encode data |
+| [Text](https://tools.techsentinel.fr/text/) | Edit Markdown, count words, clean text and extract links |
+| [Design](https://tools.techsentinel.fr/design/) | Generate palettes, check contrast and create CSS styles |
+| [Career](https://tools.techsentinel.fr/career/) | Career and document utilities |
+| [Files](https://tools.techsentinel.fr/files/) | Inspect files, create and extract ZIP archives |
+| [Utilities](https://tools.techsentinel.fr/utilities/) | Calculators, unit converters, QR codes and timestamps |
+| [Business](https://tools.techsentinel.fr/business/) | Create invoices and receipts, calculate margins and costs |
+| [Social](https://tools.techsentinel.fr/social/) | Resize social images, prepare captions and check text lengths |
+| [Security](https://tools.techsentinel.fr/security/) | Password generation, cryptography and security utilities |
+| [Media](https://tools.techsentinel.fr/media/) | Inspect audio and video, extract frames and work with media |
+| [Network](https://tools.techsentinel.fr/network/) | IPv4/IPv6, CIDR, DNS, DHCP and network diagnostics |
+
+**Popular tools:** [Merge PDF](https://tools.techsentinel.fr/tools/pdf-merge/) · [Image compressor](https://tools.techsentinel.fr/tools/image-compress/) · [Subnet calculator](https://tools.techsentinel.fr/tools/ipv4-subnet-calculator/) · [DNS lookup](https://tools.techsentinel.fr/tools/dns-lookup/) · [JSON formatter](https://tools.techsentinel.fr/tools/json-formatter/) · [Password generator](https://tools.techsentinel.fr/tools/password-generator/)
+
+[Browse the complete catalog of 686 tools →](TOOL_CATALOG.md)
+
+## Privacy without compromise
+
+SentinelTools has no application backend or upload endpoint. File processing uses browser-native APIs and local libraries such as Web Crypto, Canvas, PDF.js, pdf-lib and JSZip.
+
+Preferences, favorites and recent activity are stored in your browser. You can erase them from Settings at any time.
+
+**Network exception:** DNS diagnostic tools send DNS-over-HTTPS queries to a strict allowlist (Google, Cloudflare and Quad9). These queries are not offline. Most other tools can continue working offline once their required assets are loaded.
+
+See the [security documentation](SECURITY.md) for the threat model and security controls.
+
+## Self-hosting
+
+Run your own instance in minutes. No database or application secrets are required.
+
+### Docker Compose
+
+```bash
+git clone https://github.com/neosoda/SentinelTools.git
+cd SentinelTools
+docker compose up -d --build
+```
+
+Open [http://localhost:8080](http://localhost:8080).
+
+### Docker image
+
+Build from source:
+
+```bash
+docker build -t sentineltools .
+docker run -d --name sentineltools -p 8080:8080 \
+  --read-only --tmpfs /tmp --cap-drop ALL \
+  --security-opt no-new-privileges sentineltools
+```
+
+Tagged images are also published through the [GHCR release workflow](.github/workflows/release.yml). See [releases](https://github.com/neosoda/SentinelTools/releases) for available versions.
+
+<details>
+<summary><strong>Deploy with Coolify</strong></summary>
+
+- Repository: `neosoda/SentinelTools`, branch `main`, root directory `/`.
+- Build pack: Dockerfile (or Docker Image with an existing GHCR tag).
+- Internal port: `8080`; health endpoint: `/healthz`.
+- Environment variables: none required.
+- Rollback: redeploy the previous image tag or Git commit.
+
+The supplied container runs nginx as a non-root user. Compose includes read-only filesystem, dropped capabilities, temporary storage and resource limits.
+
+</details>
+
+## Development
+
+Built with Next.js, React, TypeScript, Tailwind CSS and nginx. Static export keeps production deployment simple.
+
+```bash
+git clone https://github.com/neosoda/SentinelTools.git
+cd SentinelTools/app
+npm ci
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+```bash
+npm test           # Unit tests and catalog integrity
+npm run typecheck  # TypeScript
+npm run build      # Static export in app/out/
+npm run verify     # Types, tests, build, smoke and page checks
+```
+
+Every tool is registered in the central catalog, linked to a real engine and provided with a French translation. See [AGENTS.md](AGENTS.md) for contribution guidelines.
+
+## Project documentation
+
+| Reference | Contents |
+| :--- | :--- |
+| [Architecture](ARCHITECTURE.md) | Static application, tool engines and data flow |
+| [Security](SECURITY.md) | Privacy model, deployment controls and reporting |
+| [Testing](TESTING.md) | Test strategy and verification scripts |
+| [Tool catalog](TOOL_CATALOG.md) | Complete tool inventory |
+| [Feature matrix](FEATURE_MATRIX.md) | Source projects, integration coverage and exclusions |
+| [Changelog](CHANGELOG.md) | Project history |
+| [Third-party notices](THIRD_PARTY_NOTICES.md) | Credits and dependency licenses |
+
+## Contributing
+
+Found a bug or missing a useful tool? [Open an issue](https://github.com/neosoda/SentinelTools/issues/new). Contributions are welcome; keep them focused, privacy-first and consistent with the existing architecture. For security reports, follow [SECURITY.md](SECURITY.md).
+
+## Français
+
+**La boîte à outils universelle, directement dans votre navigateur.**
+
+SentinelTools rassemble 686 outils gratuits dans 14 catégories : PDF, images, développement, données, réseau, cybersécurité et bien plus encore.
+
+Aucun compte, aucun envoi de fichiers, aucune télémétrie. Les traitements se font localement dans le navigateur ; seuls les outils de diagnostic DNS utilisent des requêtes DNS-over-HTTPS vers des résolveurs autorisés.
+
+L'interface et le catalogue sont disponibles en français et en anglais, avec détection automatique de la langue du navigateur, recherche rapide (`Ctrl+K`), favoris et thèmes clair/sombre.
+
+Vous pouvez utiliser le service directement ou héberger votre propre instance avec Docker, sans serveur applicatif ni base de données.
+
+[**Accéder à SentinelTools ↗**](https://tools.techsentinel.fr/) · [Catalogue](TOOL_CATALOG.md) · [Installation](#self-hosting) · [Documentation](#project-documentation)
+
+## Credits & license
+
+SentinelTools consolidates the work of [TechSentinel Toolbox](https://github.com/neosoda/Tools), [networking-toolbox](https://github.com/neosoda/networking-toolbox), [browserytools](https://github.com/aghyad97/browserytools), [GenSentinel](https://github.com/neosoda/GenSentinel) and [BentoPDF](https://github.com/goodtab/bentopdf). See the [feature matrix](FEATURE_MATRIX.md) and [third-party notices](THIRD_PARTY_NOTICES.md) for details.
+
+Distributed under the [GNU Affero General Public License v3.0](LICENSE).
+
+---
+
+<div align="center">
+
+<img src="app/public/icon.svg" width="30" height="30" alt="">
+
+**SentinelTools** · An open-source project by [TechSentinel](https://techsentinel.fr/)
+
+[Website](https://tools.techsentinel.fr/) · [Issues](https://github.com/neosoda/SentinelTools/issues) · [Source code](https://github.com/neosoda/SentinelTools)
+
+</div>
