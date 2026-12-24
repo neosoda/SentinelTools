@@ -45,7 +45,7 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Servir l'export
         run: |
-          (cd out && python3 -m http.server 8899 >/dev/null 2>&1 &)
+          (node scripts/serve-out.mjs >/dev/null 2>&1 &)   # en-têtes, CSP et redirections de production
           for i in $(seq 1 20); do curl -fs localhost:8899/ >/dev/null && break || sleep 1; done
       - name: E2E (718 pages + interactions)
         run: npm run test:e2e
