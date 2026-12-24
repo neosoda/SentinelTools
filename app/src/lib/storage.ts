@@ -1,3 +1,5 @@
+import type { LanguagePreference } from './locale';
+
 export type ThemePref = 'light' | 'dark' | 'system';
 
 export interface RecentItem {
@@ -15,7 +17,7 @@ export interface AppSettings {
   theme: ThemePref;
   rememberRecent: boolean;
   keepFiles: boolean;
-  language: string;
+  language: LanguagePreference;
 }
 
 const KEYS = {
@@ -29,7 +31,7 @@ const DEFAULT_SETTINGS: AppSettings = {
   theme: 'light',
   rememberRecent: true,
   keepFiles: false,
-  language: 'en',
+  language: 'system',
 };
 
 function safeRead<T>(key: string, fallback: T): T {

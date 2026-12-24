@@ -42,7 +42,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const [searchOpen, setSearchOpen] = useState(false);
   const [localOpen, setLocalOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
-  const { lang, setLang: setLangCtx, t } = useLang();
+  const { lang, preference, setLang: setLangCtx, t } = useLang();
   const [dark, setDark] = useState(false);
 
   const localRef = useRef<HTMLDivElement>(null);
@@ -127,11 +127,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   };
 
   const selectLang = (code: string) => {
-    setLangCtx(code === 'fr' ? 'fr' : 'en');
-    updateSettings({ language: code });
-    if (typeof document !== 'undefined') {
-      document.documentElement.lang = code;
-    }
+    if (code === 'system' || code === 'fr' || code === 'en') setLangCtx(code);
     setLangOpen(false);
   };
 
@@ -201,13 +197,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           {t('language')}
         </div>
         <div className="max-h-[calc(100dvh-160px)] md:max-h-[420px] overflow-y-auto p-1.5">
-          {LANGUAGES.map((item) => {
-            const selected = item.code === lang;
+          {[{ code: 'system', native: t('system'), short: 'AUTO' }, ...LANGUAGES].map((item) => {
+            const selected = item.code === preference;
             return (
               <button
                 key={item.code}
                 type="button"
                 onClick={() => selectLang(item.code)}
+                aria-pressed={selected}
                 className={`flex w-full items-center justify-between rounded-[var(--r-sm)] px-2.5 py-2 text-left text-[13.5px] font-bold transition-colors ${
                   selected
                     ? 'bg-[var(--ink)] text-[var(--paper)]'
