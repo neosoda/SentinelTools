@@ -4,30 +4,10 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Copy, Check, Dices, Upload, Download } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 import * as S from '@/lib/simple';
-import { WORDLIST } from '@/lib/wordlist';
-import { secureRandomIndices } from '@/lib/secureRandom';
+import * as G from '@/lib/generators';
+import { netLabel } from '@/lib/netLabels';
 import { SIMPLE_SPECS_EXTRA } from './simpleSpecsExtra';
 import { useLang } from '@/lib/LangContext';
-
-function randHex(bytes: number): string {
-  const b = new Uint8Array(bytes);
-  crypto.getRandomValues(b);
-  return Array.from(b).map((x) => x.toString(16).padStart(2, '0')).join('');
-}
-
-function randB64(bytes: number): string {
-  const b = new Uint8Array(bytes);
-  crypto.getRandomValues(b);
-  return btoa(String.fromCharCode(...b));
-}
-
-function randChars(charset: string, length: number): string {
-  return secureRandomIndices(length, charset.length).map((n) => charset[n]).join('');
-}
-
-function pickWords(count: number): string[] {
-  return secureRandomIndices(count, WORDLIST.length).map((n) => WORDLIST[n]);
-}
 
 type Val = Record<string, string>;
 type Row = [string, string];
@@ -41,6 +21,11 @@ interface Spec {
 }
 
 const err = (m: string): Out => ({ error: m });
+
+const COUNT: Field = { id: 'count', label: 'How many', type: 'number', def: '4' };
+/** Plusieurs propositions, une par ligne, avec l'entropie de chacune. */
+const secret = (v: Val, make: () => string, bits: number): Out => ({ text: G.many(G.clampInt(v.count, 1, 100, 4), make), rows: [['Entropy', `~${Math.floor(bits)} bits`]] });
+const REGENERATE = new Set(['randomize-case', 'random-port', 'create-palindrome', 'api-key-generator', 'hex-key-generator', 'django-secret-key', 'mongodb-objectid', 'wifi-password-generator', 'alphanumeric-token', 'jwt-secret-generator']);
 
 export const SIMPLE_SPECS: Record<string, Spec> = {
   // ---- CSV ----
@@ -127,81 +112,41 @@ export const SIMPLE_SPECS: Record<string, Spec> = {
 
   // ---- Generators (GenSentinel) ----
   // ---- Generators (GenSentinel) ----
-  'passphrase-generator': {
-    fields: [
-      { id: 'count', label: 'Word count', type: 'number', def: '8' },
-      { id: 'sep', label: 'Separator', def: '-' },
-      { id: 'nums', label: 'Append a number 0-99', type: 'select', options: ['no', 'yes'], def: 'yes' },
-    ],
-    run: (v) => {
-      const n = Math.max(2, Math.min(10, parseInt(v.count, 10) || 4));
-      const words = pickWords(n);
-      let out = words.join(v.sep || '-');
-      if (v.nums === 'yes') {
-        out = out + (v.sep || '-') + String(secureRandomIndices(1, 100)[0]);
-      }
-      return { text: out };
-    },
-  },
   'api-key-generator': {
-    fields: [
-      { id: 'prefix', label: 'Prefix', def: 'sk' },
-      { id: 'len', label: 'Random chars', type: 'number', def: '32' },
-      { id: 'charset', label: 'Charset', type: 'select', options: ['alphanumeric', 'hex', 'base64url'], def: 'alphanumeric' },
-    ],
+    fields: [{ id: 'prefix', label: 'Prefix', def: 'sk_live_' }, { id: 'len', label: 'Random characters', type: 'number', def: '32' }, { id: 'charset', label: 'Characters', type: 'select', options: ['alphanumeric', 'hex', 'base64url'], def: 'alphanumeric' }, COUNT],
     run: (v) => {
-      const len = Math.max(8, Math.min(128, parseInt(v.len, 10) || 32));
-      let cs = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
-      if (v.charset === 'hex') cs = '0123456789abcdef';
-      if (v.charset === 'base64url') cs = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
-      const p = (v.prefix || '').replace(/[^a-zA-Z0-9_-]/g, '');
-      return { text: (p ? p + '_' : '') + randChars(cs, len) };
+      const set = v.charset === 'hex' ? '0123456789abcdef' : v.charset === 'base64url' ? `${G.ALNUM}-_` : G.ALNUM;
+      const n = G.clampInt(v.len, 16, 128, 32), prefix = v.prefix.replace(/[^a-zA-Z0-9_-]/g, '');
+      return secret(v, () => prefix + G.randomString(n, set), n * Math.log2(set.length));
     },
   },
   'hex-key-generator': {
-    fields: [{ id: 'bytes', label: 'Bytes', type: 'number', def: '32' }],
+    fields: [{ id: 'bytes', label: 'Random bytes', type: 'number', def: '32' }, { id: 'format', label: 'Format', type: 'select', options: ['hex', 'HEX', 'base64', 'base64url'], def: 'hex' }, COUNT],
     run: (v) => {
-      const n = Math.max(4, Math.min(64, parseInt(v.bytes, 10) || 32));
-      return { text: randHex(n) };
+      const n = G.clampInt(v.bytes, 4, 128, 32);
+      const make = () => v.format === 'base64' ? G.randomBase64(n) : v.format === 'base64url' ? G.randomBase64(n).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '') : v.format === 'HEX' ? G.randomHex(n).toUpperCase() : G.randomHex(n);
+      return secret(v, make, n * 8);
     },
   },
   'django-secret-key': {
-    fields: [{ id: 'len', label: 'Length', type: 'number', def: '50' }],
-    run: (v) => {
-      const n = Math.max(32, Math.min(100, parseInt(v.len, 10) || 50));
-      return { text: randChars('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*(-_=+)', n) };
-    },
+    fields: [{ id: 'len', label: 'Length', type: 'number', def: '50' }, COUNT],
+    run: (v) => { const n = G.clampInt(v.len, 32, 128, 50); return secret(v, () => G.randomString(n, G.DJANGO), n * Math.log2(G.DJANGO.length)); },
   },
-  'mongodb-objectid': {
-    fields: [],
-    run: () => {
-      const b = new Uint8Array(12);
-      crypto.getRandomValues(b);
-      const t = Math.floor(Date.now() / 1000);
-      b[0] = (t >> 24) & 255; b[1] = (t >> 16) & 255; b[2] = (t >> 8) & 255; b[3] = t & 255;
-      return { text: Array.from(b).map((x) => x.toString(16).padStart(2, '0')).join('') };
-    },
-  },
+  'mongodb-objectid': { fields: [COUNT], run: (v) => secret(v, () => G.mongoObjectId(), 64) },
   'wifi-password-generator': {
-    fields: [{ id: 'len', label: 'Length', type: 'number', def: '12' }],
+    fields: [{ id: 'len', label: 'Length', type: 'number', def: '20' }, { id: 'charset', label: 'Characters', type: 'select', options: ['easy to read', 'letters, digits and symbols'], def: 'easy to read' }, COUNT],
     run: (v) => {
-      const n = Math.max(8, Math.min(63, parseInt(v.len, 10) || 12));
-      return { text: randChars('ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789', n) };
+      const n = G.clampInt(v.len, 8, 63, 20), set = v.charset === 'easy to read' ? G.WIFI_READABLE : G.ALNUM + G.WIFI_SYMBOLS;
+      return secret(v, () => G.randomString(n, set), n * Math.log2(set.length));
     },
   },
   'alphanumeric-token': {
-    fields: [{ id: 'len', label: 'Length', type: 'number', def: '24' }],
-    run: (v) => {
-      const n = Math.max(4, Math.min(256, parseInt(v.len, 10) || 24));
-      return { text: randChars('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789', n) };
-    },
+    fields: [{ id: 'len', label: 'Length', type: 'number', def: '32' }, COUNT],
+    run: (v) => { const n = G.clampInt(v.len, 4, 256, 32); return secret(v, () => G.randomString(n, G.ALNUM), n * Math.log2(G.ALNUM.length)); },
   },
   'jwt-secret-generator': {
-    fields: [{ id: 'bytes', label: 'Bytes', type: 'number', def: '32' }],
-    run: (v) => {
-      const n = Math.max(16, Math.min(64, parseInt(v.bytes, 10) || 32));
-      return { text: randB64(n) };
-    },
+    fields: [{ id: 'bytes', label: 'Random bytes', type: 'number', def: '32' }, COUNT],
+    run: (v) => { const n = G.clampInt(v.bytes, 16, 128, 32); return secret(v, () => G.randomBase64(n), n * 8); },
   },
 };
 
@@ -214,7 +159,7 @@ function defaultVals(spec: Spec | undefined): Val {
 }
 
 export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const slug = tool.slug;
   const spec = SIMPLE_SPECS[slug];
   // État initial calculé de façon synchrone : évite un premier run avec des champs vides (erreur transitoire).
@@ -289,7 +234,7 @@ export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps
         )}
         {spec.fields?.map((f) => (
           <div key={f.id}>
-            <label className="mb-1.5 block text-[12px] font-extrabold text-[var(--ink-2)]">{f.label}</label>
+            <label className="mb-1.5 block text-[12px] font-extrabold text-[var(--ink-2)]">{netLabel(f.label, lang)}</label>
             {f.type === 'select' ? (
               <select className="jk-select w-full" value={vals[f.id] ?? ''} onChange={(e) => setVals((s) => ({ ...s, [f.id]: e.target.value }))}>
                 {f.options?.map((o) => <option key={o} value={o}>{o}</option>)}
@@ -302,7 +247,7 @@ export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps
         ))}
         <div className="flex gap-2">
           <button type="button" onClick={run} disabled={busy} className="jk-btn jk-btn-primary px-4 py-2 text-[13px]">{busy ? t('working') : t('run')}</button>
-          {['randomize-case', 'random-port', 'create-palindrome'].includes(slug) && (
+          {REGENERATE.has(slug) && (
             <button type="button" onClick={run} className="jk-btn inline-flex items-center gap-2 px-4 py-2 text-[13px]"><Dices className="size-3.5" /> {t('again')}</button>
           )}
         </div>
@@ -320,7 +265,7 @@ export function SimpleEngine({ tool, initialFile, initialText }: ToolEngineProps
           <dl className="divide-y divide-[var(--edge)] overflow-hidden rounded-[10px] border border-[var(--edge)]">
             {out.rows.map(([k, v], i) => (
               <div key={i} className="grid grid-cols-1 gap-0.5 sm:grid-cols-[180px_1fr] sm:gap-3 bg-[var(--paper)] px-3.5 py-2.5">
-                <dt className="text-[12px] font-bold text-[var(--ink-3)]">{k}</dt>
+                <dt className="text-[12px] font-bold text-[var(--ink-3)]">{netLabel(k, lang)}</dt>
                 <dd className="break-all font-mono text-[12.5px]">{v}</dd>
               </div>
             ))}

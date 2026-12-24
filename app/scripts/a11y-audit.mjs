@@ -8,7 +8,7 @@ const axeSrc = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const BASE = process.env.BASE_URL || 'http://localhost:8899';
 const shotsIdx = process.argv.indexOf('--shots'); const shots = shotsIdx > 0 ? process.argv[shotsIdx + 1] : null;
 if (shots) mkdirSync(shots, { recursive: true });
-const pages = ['/', '/network/', '/pdf/', '/tools/base64/', '/tools/ipv4-subnet-calculator/', '/tools/pdf-merge/', '/tools/docx-to-pdf/', '/tools/json-formatter/', '/tools/password-generator/', '/tools/image-compress/', '/favorites/', '/recent/', '/settings/', '/privacy/', '/contact/'];
+const pages = ['/', '/network/', '/pdf/', '/tools/base64/', '/tools/ipv4-subnet-calculator/', '/tools/pdf-merge/', '/tools/docx-to-pdf/', '/tools/json-formatter/', '/tools/password-generator/', '/tools/dns-record-generator/', '/tools/http-headers-analyzer/', '/tools/port-reference/', '/tools/image-compress/', '/favorites/', '/recent/', '/settings/', '/privacy/', '/contact/'];
 const browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM, args: ['--no-sandbox'] } : {});
 const agg = new Map();
 for (const dark of [false, true]) {

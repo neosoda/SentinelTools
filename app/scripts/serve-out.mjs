@@ -7,11 +7,17 @@
 // Usage : node scripts/serve-out.mjs  (PORT=8899 par défaut, HOST=127.0.0.1)
 import http from 'node:http';
 import { readFile } from 'node:fs/promises';
-import { existsSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../out', import.meta.url));
+// Mêmes redirections que legacy-redirects.conf (outils fusionnés, anciennes adresses).
+const legacy = JSON.parse(readFileSync(new URL('../src/data/legacy-routes.json', import.meta.url), 'utf8'));
+const REDIRECTS = new Map([
+  ...Object.entries(legacy.aliases).map(([a, b]) => [`/tools/${a}`, `/tools/${b}/`]),
+  ...Object.entries(legacy.networkingToolbox),
+]);
 const PORT = Number(process.env.PORT || 8899);
 const HOST = process.env.HOST || '127.0.0.1';
 
@@ -86,6 +92,13 @@ const server = http.createServer(async (req, res) => {
   if (urlPath === '/healthz') {
     res.writeHead(200, { ...SECURITY_HEADERS, 'content-type': 'text/plain; charset=utf-8' });
     res.end('ok\n');
+    return;
+  }
+
+  const target = REDIRECTS.get(urlPath.split('?')[0].replace(/(.)\/$/, '$1'));
+  if (target) {
+    res.writeHead(301, { ...SECURITY_HEADERS, location: target });
+    res.end();
     return;
   }
 

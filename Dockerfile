@@ -17,6 +17,7 @@ RUN addgroup -S sentinel && adduser -S sentinel -G sentinel \
  && rm -f /etc/nginx/conf.d/default.conf
 COPY nginx-main.conf /etc/nginx/nginx.conf
 COPY nginx.conf /etc/nginx/conf.d/sentineltools.conf
+COPY legacy-redirects.conf /etc/nginx/conf.d/legacy-redirects.conf
 COPY security-headers.inc /etc/nginx/conf.d/security-headers.inc
 COPY --from=build /app/out /usr/share/nginx/html
 USER sentinel

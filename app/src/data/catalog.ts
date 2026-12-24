@@ -1,6 +1,6 @@
 import { FR_TOOLS } from '@/lib/i18n.fr';
 
-// Auto-generated complete catalog of all 686 tools and 14 categories.
+// Auto-generated complete catalog of all 703 tools and 14 categories.
 
 export type CategoryId =
   | 'images'
@@ -174,7 +174,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "image-opacity",
       "image-recolor",
       "transparent-bg",
-      "photo-collage",
+      "photo-collage"
     ]
   },
   {
@@ -278,7 +278,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "pdf-pages-to-zip",
       "pdf-to-epub",
       "pdf-to-markdown",
-      "svg-to-pdf",
+      "svg-to-pdf"
     ]
   },
   {
@@ -348,7 +348,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "csv-insert-column",
       "csv-swap-columns",
       "csv-incomplete",
-      "chart-maker",
+      "chart-maker"
     ]
   },
   {
@@ -469,11 +469,11 @@ export const CATEGORIES: CategoryMeta[] = [
       "regex-splitter",
       "regex-match-extractor",
       "jwt-generator",
-      "subnet-calculator",
+      "ipv4-subnet-calculator",
       "cidr-splitter",
-      "ip-range-to-cidr",
-      "ipv6-calculator",
-      "ip-converter",
+      "ip-range-to-cidrs",
+      "ipv6-subnet-calculator",
+      "ip-representations",
       "chmod-calculator",
       "code-to-image",
       "favicon-generator",
@@ -509,7 +509,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "golden-ratio",
       "number-base-converter",
       "random-string",
-      "secret-generator",
+      "hex-key-generator",
       "file-hash",
       "totp-generator",
       "key-pair-generator",
@@ -520,7 +520,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "mcp-config-generator",
       "context-window",
       "model-comparison",
-      "airgap-transfer",
+      "airgap-transfer"
     ]
   },
   {
@@ -630,7 +630,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "anagram-solver",
       "emoji-picker",
       "prompt-library",
-      "ai-instruction-diff",
+      "ai-instruction-diff"
     ]
   },
   {
@@ -713,12 +713,20 @@ export const CATEGORIES: CategoryMeta[] = [
     "colorVar": "--blue",
     "bgHex": "#93c5fd",
     "bannerBg": "#e4eefa",
-    "sidebarQuick": [],
+    "sidebarQuick": [
+
+    ],
     "isCareer": true,
     "count": 1,
-    "featuredSlugs": [],
-    "popularSlugs": [],
-    "toolSlugs": []
+    "featuredSlugs": [
+
+    ],
+    "popularSlugs": [
+
+    ],
+    "toolSlugs": [
+
+    ]
   },
   {
     "id": "files",
@@ -739,7 +747,9 @@ export const CATEGORIES: CategoryMeta[] = [
       "file-inspector",
       "zip-tool"
     ],
-    "popularSlugs": [],
+    "popularSlugs": [
+
+    ],
     "toolSlugs": [
       "file-inspector",
       "zip-tool",
@@ -890,7 +900,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "bingo-card-generator",
       "periodic-table",
       "notepad",
-      "todo-list",
+      "todo-list"
     ]
   },
   {
@@ -950,7 +960,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "barcode-generator",
       "amount-in-words",
       "ai-cost-calculator",
-      "habit-tracker",
+      "habit-tracker"
     ]
   },
   {
@@ -1055,12 +1065,10 @@ export const CATEGORIES: CategoryMeta[] = [
       "hash-generator",
       "passphrase-generator",
       "random-string",
-      "secret-generator",
+      "hex-key-generator",
       "exif-viewer",
       "exif-remover",
       "jwt-inspect",
-      "random-hex",
-      "random-base64",
       "pin-generator",
       "file-hash",
       "encrypt-file",
@@ -1079,14 +1087,16 @@ export const CATEGORIES: CategoryMeta[] = [
       "pdf-restrict",
       "jwt-generator",
       "file-inspector",
-      "passphrase-generator",
       "api-key-generator",
-      "hex-key-generator",
       "django-secret-key",
       "mongodb-objectid",
       "wifi-password-generator",
       "alphanumeric-token",
       "jwt-secret-generator",
+      "sshfp-generator",
+      "tlsa-generator",
+      "http-headers-analyzer",
+      "certificate-decoder"
     ]
   },
   {
@@ -1155,7 +1165,7 @@ export const CATEGORIES: CategoryMeta[] = [
       "video-converter",
       "gif-maker",
       "merge-audio",
-      "subtitle-studio",
+      "subtitle-studio"
     ]
   },
   {
@@ -1167,12 +1177,12 @@ export const CATEGORIES: CategoryMeta[] = [
     "colorVar": "--cyan",
     "bgHex": "#a8dde3",
     "bannerBg": "#e2f2f4",
-    "count": 75,
+    "count": 95,
     "sidebarQuick": [
       "ipv4-subnet-calculator",
       "dns-record-generator",
       "dns-lookup",
-      "ip-converter"
+      "ip-representations"
     ],
     "featuredSlugs": [
       "ipv4-subnet-calculator",
@@ -1198,7 +1208,6 @@ export const CATEGORIES: CategoryMeta[] = [
       "cidr-contains",
       "cidr-overlap",
       "cidr-diff",
-      "cidr-union",
       "cidr-gaps",
       "cidr-allocator",
       "cidr-next-available",
@@ -1258,11 +1267,32 @@ export const CATEGORIES: CategoryMeta[] = [
       "dns-mx-health",
       "dns-dnssec-check",
       "dnsbl-check",
-      "subnet-calculator",
       "cidr-splitter",
-      "ip-converter",
-      "ip-range-to-cidr",
-      "ipv6-calculator"
+      "cidr-alignment",
+      "cidr-deaggregate",
+      "cidr-cheatsheet",
+      "dns-delegation-check",
+      "spf-flatten",
+      "sshfp-generator",
+      "tlsa-generator",
+      "dnssec-cds-cdnskey",
+      "dnssec-rrsig-planner",
+      "ptr-coverage-planner",
+      "dhcp-option-decoder",
+      "dhcp-option-43",
+      "dhcp-pxe-profile",
+      "dhcp-fingerprint",
+      "dhcpv6-options",
+      "asn-lookup",
+      "http-headers-analyzer",
+      "certificate-decoder",
+      "network-command-builder",
+      "mtu-mss-calculator",
+      "port-reference",
+      "ip-ranges-reference",
+      "icmp-reference",
+      "multicast-reference",
+      "network-concepts"
     ]
   }
 ];
@@ -3770,49 +3800,9 @@ export const TOOLS: ToolDef[] = [
     ]
   },
   {
-    "slug": "subnet-calculator",
-    "name": "Subnet / CIDR Calculator",
-    "desc": "Network, broadcast, host range and mask for any IPv4 CIDR",
-    "primaryCategory": "developer",
-    "categories": [
-      "network",
-      "developer"
-    ]
-  },
-  {
     "slug": "cidr-splitter",
     "name": "Subnet Splitter",
     "desc": "Divide a network into equal smaller subnets",
-    "primaryCategory": "developer",
-    "categories": [
-      "network",
-      "developer"
-    ]
-  },
-  {
-    "slug": "ip-range-to-cidr",
-    "name": "IP Range to CIDR",
-    "desc": "The smallest set of CIDR blocks covering a range",
-    "primaryCategory": "developer",
-    "categories": [
-      "network",
-      "developer"
-    ]
-  },
-  {
-    "slug": "ipv6-calculator",
-    "name": "IPv6 Calculator",
-    "desc": "Compress, expand and analyse IPv6 addresses and prefixes",
-    "primaryCategory": "developer",
-    "categories": [
-      "network",
-      "developer"
-    ]
-  },
-  {
-    "slug": "ip-converter",
-    "name": "IP Address Converter",
-    "desc": "IPv4 as integer, hex, binary and IPv4-mapped IPv6",
     "primaryCategory": "developer",
     "categories": [
       "network",
@@ -4057,16 +4047,6 @@ export const TOOLS: ToolDef[] = [
     "slug": "random-string",
     "name": "Random String Generator",
     "desc": "Random strings from any character set",
-    "primaryCategory": "developer",
-    "categories": [
-      "developer",
-      "security"
-    ]
-  },
-  {
-    "slug": "secret-generator",
-    "name": "Secret Key Generator",
-    "desc": "256-bit keys as hex, Base64 or Base64URL",
     "primaryCategory": "developer",
     "categories": [
       "developer",
@@ -6004,24 +5984,6 @@ export const TOOLS: ToolDef[] = [
     ]
   },
   {
-    "slug": "random-hex",
-    "name": "Random Hex Generator",
-    "desc": "Secure random hexadecimal strings",
-    "primaryCategory": "security",
-    "categories": [
-      "security"
-    ]
-  },
-  {
-    "slug": "random-base64",
-    "name": "Random Base64 / Key Generator",
-    "desc": "Secure random bytes as hex, Base64 and Base64URL",
-    "primaryCategory": "security",
-    "categories": [
-      "security"
-    ]
-  },
-  {
     "slug": "pin-generator",
     "name": "PIN Generator",
     "desc": "Random numeric PINs",
@@ -6365,8 +6327,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "supernet-calculator",
-    "name": "Supernet / Aggregate Calculator",
-    "desc": "Merge CIDRs into the smallest covering prefix",
+    "name": "Supernet Calculator",
+    "desc": "Smallest prefix covering several networks, and the extra addresses it adds",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6392,8 +6354,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "cidr-summarize",
-    "name": "CIDR Summarize",
-    "desc": "Full breakdown of a CIDR block",
+    "name": "CIDR Aggregator",
+    "desc": "Merge addresses, CIDR blocks and ranges into the shortest list, IPv4 and IPv6",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6430,15 +6392,6 @@ export const TOOLS: ToolDef[] = [
     "slug": "cidr-diff",
     "name": "CIDR Difference",
     "desc": "Subtract CIDR ranges and list resulting blocks",
-    "primaryCategory": "network",
-    "categories": [
-      "network"
-    ]
-  },
-  {
-    "slug": "cidr-union",
-    "name": "CIDR Union / Deaggregate",
-    "desc": "Merge a list of CIDRs into minimal covering blocks",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6608,8 +6561,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "random-ip",
-    "name": "Random IP",
-    "desc": "Random IPv4 or IPv6 address",
+    "name": "Random IP Generator",
+    "desc": "Random addresses inside any IPv4 or IPv6 network",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6662,8 +6615,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "ip-representations",
-    "name": "IP Representations",
-    "desc": "Decimal, hex, octal, binary and URL forms",
+    "name": "IP Address Converter",
+    "desc": "IPv4 and IPv6 as integer, hex, octal, binary, mapped and PTR forms",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6717,7 +6670,7 @@ export const TOOLS: ToolDef[] = [
   {
     "slug": "dkim-keygen",
     "name": "DKIM Key Generator",
-    "desc": "RSA keypair plus ready-to-publish DNS TXT record",
+    "desc": "RSA key pair with a ready-to-publish DNS record and private key",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6789,7 +6742,7 @@ export const TOOLS: ToolDef[] = [
   {
     "slug": "reverse-zone",
     "name": "Reverse Zone Generator",
-    "desc": "in-addr.arpa / ip6.arpa zone name and PTR for an IP",
+    "desc": "Complete in-addr.arpa or ip6.arpa zone files with PTR records from a network",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6806,8 +6759,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "dns-edns-size",
-    "name": "EDNS Buffer Size",
-    "desc": "Recommended EDNS0 UDP payload sizes",
+    "name": "DNS Response Size Estimator",
+    "desc": "Estimate the size of a DNS answer and its truncation or fragmentation risk",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6842,8 +6795,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "dhcp-option-encoder",
-    "name": "DHCPv4 Option Encoder",
-    "desc": "Encode options 3/6/51/60/61/82/119/121 etc. to hex",
+    "name": "DHCP Option Encoder",
+    "desc": "Encode any DHCPv4 option, including 43, 61, 82, 119 and 121",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6878,8 +6831,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "dhcp-snippets",
-    "name": "DHCP Config Snippets",
-    "desc": "Kea and ISC dhcpd snippets for a subnet/pool",
+    "name": "DHCP Server Snippets",
+    "desc": "Scope configuration for Kea, ISC dhcpd, dnsmasq and Windows Server",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6932,8 +6885,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "dns-spf-check",
-    "name": "SPF Check",
-    "desc": "Fetch and explain the SPF record of a domain",
+    "name": "SPF Check (DoH)",
+    "desc": "Evaluate an SPF policy recursively: lookups, authorised networks and errors",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6941,8 +6894,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "dns-caa-check",
-    "name": "CAA Check",
-    "desc": "List Certificate Authority Authorization records",
+    "name": "Effective CAA Check (DoH)",
+    "desc": "CAA policy that applies to a domain, inherited from parents if needed",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -6959,8 +6912,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "dns-dnssec-check",
-    "name": "DNSSEC Check",
-    "desc": "AD flag and DNSKEY presence via DoH",
+    "name": "DNSSEC Check (DoH)",
+    "desc": "Validation status and DS to DNSKEY match, computed locally",
     "primaryCategory": "network",
     "categories": [
       "network"
@@ -7265,8 +7218,8 @@ export const TOOLS: ToolDef[] = [
   },
   {
     "slug": "hex-key-generator",
-    "name": "Hex Key Generator",
-    "desc": "Random cryptographic key in hex",
+    "name": "Secret Key Generator (Hex, Base64)",
+    "desc": "Random keys of 4 to 128 bytes as hex, Base64 or Base64URL",
     "primaryCategory": "security",
     "categories": [
       "security"
@@ -7594,6 +7547,235 @@ export const TOOLS: ToolDef[] = [
     "primaryCategory": "business",
     "categories": [
       "business"
+    ]
+  },
+  {
+    "slug": "cidr-alignment",
+    "name": "CIDR Alignment Checker",
+    "desc": "Check whether addresses sit on a prefix boundary, with the nearest aligned blocks",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "cidr-deaggregate",
+    "name": "CIDR Deaggregator",
+    "desc": "Split networks into equal subnets of a chosen prefix length, IPv4 and IPv6",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "cidr-cheatsheet",
+    "name": "CIDR and Mask Cheat Sheet",
+    "desc": "Every IPv4 prefix with mask, wildcard and host count, plus usual IPv6 prefix lengths",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "dns-delegation-check",
+    "name": "DNS Delegation, NS and SOA Check",
+    "desc": "Trace the delegation chain, name servers, glue, SOA serial and timers via DoH",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "spf-flatten",
+    "name": "SPF Flattener",
+    "desc": "Resolve every include into IP networks to stay under the 10-lookup limit",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "sshfp-generator",
+    "name": "SSHFP Record Generator",
+    "desc": "SSH host key fingerprints for DNS from a public key or ssh-keyscan output",
+    "primaryCategory": "network",
+    "categories": [
+      "network",
+      "security"
+    ]
+  },
+  {
+    "slug": "tlsa-generator",
+    "name": "TLSA / DANE Record Generator",
+    "desc": "TLSA record computed locally from a PEM certificate or public key",
+    "primaryCategory": "network",
+    "categories": [
+      "network",
+      "security"
+    ]
+  },
+  {
+    "slug": "dnssec-cds-cdnskey",
+    "name": "CDS and CDNSKEY Builder",
+    "desc": "Automate DS updates at the parent zone, including the DNSSEC delete request",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "dnssec-rrsig-planner",
+    "name": "RRSIG Validity Planner",
+    "desc": "Plan DNSSEC signature inception, expiration and renewal dates",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "ptr-coverage-planner",
+    "name": "PTR Coverage Planner",
+    "desc": "Find missing or misnamed reverse DNS records in a network",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "dhcp-option-decoder",
+    "name": "DHCP Option Decoder",
+    "desc": "Decode captured DHCP options: 43, 55, 61, 82, 119, 121 and more",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "dhcp-option-43",
+    "name": "DHCP Option 43 for Wi-Fi Controllers",
+    "desc": "Cisco, Meraki, Ruckus, Aruba, UniFi and Extreme values with server snippets",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "dhcp-pxe-profile",
+    "name": "PXE Boot Profile Generator",
+    "desc": "BIOS and UEFI network boot (options 66, 67, 93) for ISC, Kea, dnsmasq and Windows Server",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "dhcp-fingerprint",
+    "name": "DHCP Fingerprint Identifier",
+    "desc": "Identify a device type from DHCP options 55 and 60, using a built-in database",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "dhcpv6-options",
+    "name": "DHCPv6 Option Encoder",
+    "desc": "DNS servers, domain search, prefix delegation and FQDN options (23, 24, 25, 39)",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "asn-lookup",
+    "name": "ASN and BGP Prefix Lookup",
+    "desc": "Origin AS, announced prefix, registry and country of an IP address, over DNS (DoH)",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "http-headers-analyzer",
+    "name": "HTTP Headers Analyzer",
+    "desc": "Audit pasted response headers: security, cookies, CORS, compression and redirects",
+    "primaryCategory": "network",
+    "categories": [
+      "network",
+      "security"
+    ]
+  },
+  {
+    "slug": "certificate-decoder",
+    "name": "TLS Certificate Decoder",
+    "desc": "Read PEM certificates and chains: names, dates, key and fingerprint, without upload",
+    "primaryCategory": "network",
+    "categories": [
+      "network",
+      "security"
+    ]
+  },
+  {
+    "slug": "network-command-builder",
+    "name": "Network Diagnostic Commands",
+    "desc": "Ready-to-run commands for TLS, ports, mail, AXFR, RDAP and IPv6 checks a browser cannot do",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "mtu-mss-calculator",
+    "name": "MTU and MSS Calculator",
+    "desc": "Usable MTU and TCP MSS behind PPPoE, GRE, VXLAN, WireGuard or IPsec",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "port-reference",
+    "name": "TCP and UDP Port Reference",
+    "desc": "Common ports with protocol, encryption status and purpose",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "ip-ranges-reference",
+    "name": "Special IP Ranges Reference",
+    "desc": "Private, CGNAT, documentation, multicast and reserved ranges, with address lookup",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "icmp-reference",
+    "name": "ICMP and ICMPv6 Type Reference",
+    "desc": "Message types and codes with their meaning in troubleshooting",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "multicast-reference",
+    "name": "Multicast Address Reference",
+    "desc": "Well-known IPv4 and IPv6 multicast groups and scopes",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
+    ]
+  },
+  {
+    "slug": "network-concepts",
+    "name": "Networking Concepts Explained",
+    "desc": "Short notes on CIDR, VLSM, CGNAT, ARP and NDP, ASN, reverse DNS and IPv6 privacy",
+    "primaryCategory": "network",
+    "categories": [
+      "network"
     ]
   },
 ];

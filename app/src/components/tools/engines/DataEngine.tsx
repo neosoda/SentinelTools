@@ -19,7 +19,7 @@ const SAMPLE_JSON = JSON.stringify(
     version: 2,
     localOnly: true,
     tags: ['privacy', 'browser', 'fast'],
-    metrics: { tools: 686, uploads: 0 },
+    metrics: { tools: 703, uploads: 0 },
     items: [
       { id: 1, name: 'Ada', score: 98 },
       { id: 2, name: 'Grace', score: 95 },

@@ -3,39 +3,11 @@
 import React, { useEffect, useState } from 'react';
 import { Copy, Check, RefreshCw, Lock, Unlock, KeyRound, ShieldAlert } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
-import { secureRandomIndices } from '@/lib/secureRandom';
+import * as G from '@/lib/generators';
+import { base64ToBytes, bytesToBase64 } from '@/lib/bytes';
+import { useLang } from '@/lib/LangContext';
+import { netLabel } from '@/lib/netLabels';
 import { FileCryptoEngine } from './FileCryptoEngine';
-
-const WORDS = [
-  'amber', 'anchor', 'breeze', 'canyon', 'cedar', 'cobalt', 'comet', 'coral', 'crystal', 'delta',
-  'ember', 'falcon', 'fjord', 'forest', 'glacier', 'harbor', 'horizon', 'ivory', 'jasper', 'lagoon',
-  'lantern', 'maple', 'meadow', 'nebula', 'obsidian', 'olive', 'opal', 'orchard', 'pebble', 'prism',
-  'quartz', 'raven', 'ridge', 'river', 'saffron', 'sequoia', 'silver', 'solstice', 'summit', 'timber',
-  'topaz', 'tundra', 'velvet', 'voyage', 'willow', 'zephyr',
-];
-
-function randomBytes(len: number): Uint8Array {
-  const b = new Uint8Array(len);
-  crypto.getRandomValues(b);
-  return b;
-}
-
-function bytesToHex(b: Uint8Array): string {
-  return Array.from(b, (x) => x.toString(16).padStart(2, '0')).join('');
-}
-
-function bytesToBase64(b: Uint8Array): string {
-  let s = '';
-  b.forEach((x) => (s += String.fromCharCode(x)));
-  return btoa(s);
-}
-
-function base64ToBytes(s: string): Uint8Array {
-  const bin = atob(s.trim());
-  const out = new Uint8Array(bin.length);
-  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
-  return out;
-}
 
 async function deriveAesKey(password: string, salt: Uint8Array): Promise<CryptoKey> {
   const mat = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
@@ -77,6 +49,8 @@ async function computeTotp(secret: string): Promise<string> {
 
 export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
   const slug = tool.slug;
+  const { lang } = useLang();
+  const tr = (s: string) => netLabel(s, lang);
   const [copied, setCopied] = useState(false);
   const copy = (s: string) => {
     navigator.clipboard?.writeText(s);
@@ -85,11 +59,16 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
   };
 
   // Password / Secret Generator state
-  const [length, setLength] = useState(slug === 'pin-generator' ? 6 : slug === 'passphrase-generator' ? 5 : 20);
+  const [length, setLength] = useState(slug === 'pin-generator' ? 6 : slug === 'passphrase-generator' ? 8 : 20);
+  const [useLower, setUseLower] = useState(true);
   const [useUpper, setUseUpper] = useState(true);
   const [useDigits, setUseDigits] = useState(true);
   const [useSymbols, setUseSymbols] = useState(true);
-  const [generated, setGenerated] = useState('');
+  const [copiedAt, setCopiedAt] = useState(-1);
+  const [separator, setSeparator] = useState('-');
+  const [addNumber, setAddNumber] = useState(true);
+  const [customSet, setCustomSet] = useState('');
+  const [generated, setGenerated] = useState<string[]>([]);
 
   // Redactor state
   const [redactText, setRedactText] = useState(
@@ -111,36 +90,22 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
   const [pubKey, setPubKey] = useState('');
   const [privKey, setPrivKey] = useState('');
 
+  const pools = customSet && slug === 'random-string'
+    ? [[...new Set(customSet)].join('')]
+    : [useLower && G.LOWER, useUpper && G.UPPER, useDigits && G.DIGITS, useSymbols && G.SYMBOLS].filter((x): x is string => !!x);
+  const isGenerator = ['password-generator', 'passphrase-generator', 'pin-generator', 'random-string'].includes(slug);
+
   const regenSecret = () => {
-    if (slug === 'passphrase-generator') {
-      setGenerated(secureRandomIndices(length, WORDS.length).map((x) => WORDS[x]).join('-'));
-      return;
-    }
-    if (slug === 'pin-generator') {
-      setGenerated(secureRandomIndices(length, 10).join(''));
-      return;
-    }
-    if (slug === 'random-hex' || slug === 'secret-generator') {
-      setGenerated(bytesToHex(randomBytes(32)));
-      return;
-    }
-    if (slug === 'random-base64') {
-      setGenerated(bytesToBase64(randomBytes(32)));
-      return;
-    }
-    let charset = 'abcdefghijklmnopqrstuvwxyz';
-    if (useUpper) charset += 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-    if (useDigits) charset += '0123456789';
-    if (useSymbols) charset += '!@#$%^&*()-_=+[]{}';
-    setGenerated(secureRandomIndices(length, charset.length).map((x) => charset[x]).join(''));
+    const make = slug === 'passphrase-generator' ? () => G.passphrase(length, separator) + (addNumber ? separator + G.randomInt(100) : '')
+      : slug === 'pin-generator' ? () => G.randomString(length, G.DIGITS)
+      : () => G.password(length, pools);
+    setGenerated(Array.from({ length: 4 }, make));
   };
 
   useEffect(() => {
-    if (['password-generator', 'passphrase-generator', 'pin-generator', 'random-string', 'random-hex', 'random-base64', 'secret-generator'].includes(slug)) {
-      regenSecret();
-    }
+    if (isGenerator) regenSecret();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [slug, length, useUpper, useDigits, useSymbols]);
+  }, [slug, length, separator, addNumber, customSet, useLower, useUpper, useDigits, useSymbols]);
 
   useEffect(() => {
     if (slug !== 'totp-generator') return;
@@ -256,8 +221,8 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
       setCipherOut('');
       if (!passphrase) { setCipherErr('Enter a passphrase'); return; }
       try {
-        const salt = randomBytes(16);
-        const iv = randomBytes(12);
+        const salt = G.randomBytes(16);
+        const iv = G.randomBytes(12);
         const key = await deriveAesKey(passphrase, salt);
         const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv as BufferSource }, key, new TextEncoder().encode(cipherInput)));
         const combined = new Uint8Array(salt.length + iv.length + ct.length);
@@ -320,56 +285,59 @@ export function SecurityEngine({ tool, initialText }: ToolEngineProps) {
     );
   }
 
-  // 5. PASSWORD / PASSPHRASE / SECRET / PIN / RANDOM STRING GENERATOR
-  const entropy =
-    slug === 'passphrase-generator'
-      ? Math.round(length * Math.log2(WORDS.length))
-      : slug === 'pin-generator'
-      ? Math.round(length * Math.log2(10))
-      : slug === 'random-hex' || slug === 'secret-generator' || slug === 'random-base64'
-      ? 256
-      : Math.round(length * Math.log2(26 + (useUpper ? 26 : 0) + (useDigits ? 10 : 0) + (useSymbols ? 18 : 0)));
+  // 5. PASSWORD / PASSPHRASE / PIN / RANDOM STRING GENERATOR
+  const words = slug === 'passphrase-generator';
+  const entropy = Math.floor(length * (words ? G.PASSPHRASE_BITS : Math.log2(slug === 'pin-generator' ? 10 : (pools.join('') || G.LOWER).length)) + (words && addNumber ? Math.log2(100) : 0));
+  const toggles: [string, boolean, (b: boolean) => void][] = [
+    ['Lowercase (a-z)', useLower, setUseLower], ['Uppercase (A-Z)', useUpper, setUseUpper], ['Digits (0-9)', useDigits, setUseDigits], ['Symbols (!@#$)', useSymbols, setUseSymbols],
+  ];
 
   return (
     <div className="card p-6 space-y-5 max-w-2xl">
-      <div className="flex flex-wrap items-center gap-3 rounded-[10px] border border-[var(--edge)] bg-[var(--paper)] p-4">
-        <code className="min-w-0 flex-1 break-all font-mono text-[20px] font-black">{generated}</code>
-        <button type="button" onClick={() => copy(generated)} className="jk-btn jk-btn-primary">
-          {copied ? <Check className="size-4" /> : <Copy className="size-4" />} Copy
-        </button>
-        <button type="button" onClick={regenSecret} className="jk-btn" aria-label="Regenerate" title="Regenerate">
-          <RefreshCw className="size-4" />
-        </button>
-      </div>
+      <ul className="divide-y divide-[var(--edge)] rounded-[10px] border border-[var(--edge)] bg-[var(--paper)]">
+        {generated.map((g, i) => (
+          <li key={i} className="flex items-center gap-3 px-4 py-2.5">
+            <code className="min-w-0 flex-1 break-all font-mono text-[15px] font-bold">{g}</code>
+            <button type="button" onClick={() => { copy(g); setCopiedAt(i); }} className="jk-btn" aria-label={`${tr('Copy')} ${i + 1}`} title={tr('Copy')}>
+              {copied && copiedAt === i ? <Check className="size-4" /> : <Copy className="size-4" />}
+            </button>
+          </li>
+        ))}
+      </ul>
 
       <div className="flex flex-wrap items-center gap-3 text-[12.5px] font-bold">
+        <button type="button" onClick={regenSecret} className="jk-btn jk-btn-primary"><RefreshCw className="size-4" /> {tr('Regenerate')}</button>
         <span className="rounded-full bg-[var(--success-soft)] px-3 py-1 text-[var(--success)]">
-          Entropy: ~{entropy} bits ({entropy >= 80 ? 'Very Strong' : entropy >= 50 ? 'Strong' : 'Moderate'})
+          {tr('Entropy')}: ~{entropy} bits ({tr(entropy >= 80 ? 'very strong' : entropy >= 50 ? 'strong' : entropy >= 36 ? 'moderate' : 'weak')})
         </span>
       </div>
 
-      {!['random-hex', 'secret-generator', 'random-base64'].includes(slug) && (
-        <div className="space-y-3">
+      <div className="space-y-3">
+        <label className="block text-[12.5px] font-bold">
+          {tr('Length')}: {length} {tr(words ? 'words' : 'characters')}
+          <input type="range" min={words ? 2 : 4} max={words ? 12 : slug === 'pin-generator' ? 16 : 128} value={length} onChange={(e) => setLength(Number(e.target.value))} className="mt-1 w-full" />
+        </label>
+        {words && (
           <label className="block text-[12.5px] font-bold">
-            Length: {length} {slug === 'passphrase-generator' ? 'words' : 'characters'}
-            <input
-              type="range"
-              min={slug === 'passphrase-generator' ? 3 : 4}
-              max={slug === 'passphrase-generator' ? 12 : 64}
-              value={length}
-              onChange={(e) => setLength(Number(e.target.value))}
-              className="mt-1 w-full"
-            />
+            {tr('Separator')}
+            <select value={separator} onChange={(e) => setSeparator(e.target.value)} className="jk-select mt-1 w-full">
+              {([['-', 'Hyphen (-)'], ['_', 'Underscore (_)'], ['.', 'Dot (.)'], [' ', 'Space'], ['', 'None']] as const).map(([v, l]) => <option key={l} value={v}>{tr(l)}</option>)}
+            </select>
           </label>
-          {slug !== 'passphrase-generator' && slug !== 'pin-generator' && (
-            <div className="flex flex-wrap gap-4 text-[13px] font-semibold">
-              <label className="flex items-center gap-1.5"><input type="checkbox" checked={useUpper} onChange={(e) => setUseUpper(e.target.checked)} /> Uppercase (A-Z)</label>
-              <label className="flex items-center gap-1.5"><input type="checkbox" checked={useDigits} onChange={(e) => setUseDigits(e.target.checked)} /> Digits (0-9)</label>
-              <label className="flex items-center gap-1.5"><input type="checkbox" checked={useSymbols} onChange={(e) => setUseSymbols(e.target.checked)} /> Symbols (!@#$)</label>
-            </div>
-          )}
-        </div>
-      )}
+        )}
+        {words && <label className="flex items-center gap-1.5 text-[13px] font-semibold"><input type="checkbox" checked={addNumber} onChange={(e) => setAddNumber(e.target.checked)} /> {tr('Add a number')}</label>}
+        {slug === 'random-string' && (
+          <label className="block text-[12.5px] font-bold">
+            {tr('Custom characters (optional)')}
+            <input value={customSet} onChange={(e) => setCustomSet(e.target.value)} className="jk-input mt-1 w-full px-3 py-2 font-mono" />
+          </label>
+        )}
+        {!words && slug !== 'pin-generator' && !(slug === 'random-string' && customSet) && (
+          <div className="flex flex-wrap gap-4 text-[13px] font-semibold">
+            {toggles.map(([label, on, set]) => <label key={label} className="flex items-center gap-1.5"><input type="checkbox" checked={on} onChange={(e) => set(e.target.checked)} /> {tr(label)}</label>)}
+          </div>
+        )}
+      </div>
     </div>
   );
 }

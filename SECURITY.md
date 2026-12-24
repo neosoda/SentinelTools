@@ -11,7 +11,7 @@ SentinelTools est une **application 100 % statique et 100 % client-side**. Il n'
   - `https://dns.google/resolve`
   - `https://cloudflare-dns.com/dns-query`
   - `https://dns.quad9.net:5053/dns-query`
-  Ces appels ne transportent que des noms de domaine demandés par l'utilisateur dans les outils de diagnostic DNS. Aucun contenu de fichier, aucune donnée personnelle.
+  Ces appels ne transportent que des noms de domaine (ou des adresses IP inversées, pour le DNS inverse, les listes noires et la recherche d'ASN dans les zones DNS de Team Cymru) demandés par l'utilisateur. **Ils partent uniquement au clic sur « Exécuter », jamais pendant la saisie.** Aucun contenu de fichier, aucune donnée personnelle.
 - **Pas de télémétrie** : aucun analytics, aucun beacon, aucun log serveur de données utilisateur.
 - **Stockage local uniquement** : préférences, favoris, récents, langue et thème dans `localStorage`.
 

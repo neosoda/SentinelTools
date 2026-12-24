@@ -20,7 +20,7 @@ export const UI: Record<Lang, Record<string, string>> = {
     copy: 'Copy', copied: 'Copied', download: 'Download', reset: 'Reset', run: 'Run', input: 'Input', output: 'Output', result: 'Result',
     clear: 'Clear', examples: 'Example', recentTools: 'Recently used', favoriteTools: 'Your favorites', emptyRecent: 'Tools you use will appear here.',
     emptyFav: 'Star a tool to pin it here.', overview: 'Overview', toolsCount: 'free browser tools', tagline: 'Every tool runs locally — no upload, no account, no tracking.',
-    searchPlaceholder: 'Search 686 tools…', openSearch: 'Search', close: 'Close', menu: 'Menu', allCategories: 'Browse categories',
+    searchPlaceholder: 'Search 703 tools…', openSearch: 'Search', toolsLabel: 'Tools', close: 'Close', menu: 'Menu', allCategories: 'Browse categories',
     hero1: 'Everything', hero2: 'you need.', hero3: 'Right in your', hero4: 'browser.', heroLead: 'Images. PDFs. Data. Code. Files.', heroStrong: 'All processed directly inside your browser', heroTail: ', your files never leave this device.', footerLine: 'Nothing leaves your device.',
     privacyTitle: 'Privacy first', privacyBody: 'SentinelTools processes files and data directly in your browser. Nothing is uploaded unless a tool explicitly says so (DNS-over-HTTPS lookups only).',
     // Shell & navigation
@@ -32,7 +32,7 @@ export const UI: Record<Lang, Record<string, string>> = {
     // Engines common
     working: 'Working…', processing: 'Processing…', again: 'Again', generateNew: 'Generate new',
     chooseFiles: 'Choose file(s)…', choosePdf: 'Choose a PDF…', pdfFile: 'PDF file',
-    filesSelected: 'file(s) selected', resultsAppearHere: 'Results appear here.', choosePdfToStart: 'Choose a PDF to start.',
+    filesSelected: 'file(s) selected', resultsAppearHere: 'Results appear here.', networkRunHint: 'Press Run to send the DNS query (DoH). Nothing is sent while you type.', choosePdfToStart: 'Choose a PDF to start.',
     localPdfHint: 'Processed locally using pdf-lib & PDF.js — nothing leaves your device',
     textOnlyNoticeDocx: 'Text-only conversion: paragraphs and headings are extracted into a clean PDF locally. Images, tables, and rich Word layout are not rendered.',
     textOnlyNoticePptx: 'Text-only conversion: slide text is extracted (one slide per landscape page) locally. Slide layouts, images, charts, and animations are not rendered.',
@@ -65,10 +65,10 @@ export const UI: Record<Lang, Record<string, string>> = {
     clearHistory: 'Clear history', recentIntro: 'Files you opened and tools you used, remembered in this browser only. Names and small thumbnails are kept; the files themselves are not.',
     nothingYet: 'Nothing yet', recentEmptyHint: 'Open a file in any tool and it will appear here.', dropDashboard: 'Drop something on the dashboard →',
     // 404 page
-    notFoundTitle: 'Page not found', notFoundBody: 'This page or tool URL does not exist. Try searching the 686 local tools or return to the dashboard.',
+    notFoundTitle: 'Page not found', notFoundBody: 'This page or tool URL does not exist. Try searching the 703 local tools or return to the dashboard.',
     notFoundHome: 'Return to Dashboard',
     // Home showcase
-    heroSub: '686 free tools to edit photos, compress images, merge and sign PDFs, inspect networks, format code, and convert files. No sign-up, no install.',
+    heroSub: '703 free tools to edit photos, compress images, merge and sign PDFs, inspect networks, format code, and convert files. No sign-up, no install.',
     popularTools: 'Quick access — Popular tools',
     poweredByTechSentinel: 'Local Engine',
     zeroUploadToolkit: 'Zero-upload browser toolkit',
@@ -84,7 +84,7 @@ export const UI: Record<Lang, Record<string, string>> = {
     copy: 'Copier', copied: 'Copié', download: 'Télécharger', reset: 'Réinitialiser', run: 'Exécuter', input: 'Entrée', output: 'Sortie', result: 'Résultat',
     clear: 'Effacer', examples: 'Exemple', recentTools: 'Utilisés récemment', favoriteTools: 'Vos favoris', emptyRecent: 'Les outils utilisés apparaîtront ici.',
     emptyFav: 'Épinglez un outil pour le retrouver ici.', overview: 'Vue d’ensemble', toolsCount: 'outils gratuits dans le navigateur', tagline: 'Chaque outil s’exécute localement — aucun envoi, aucun compte, aucun pistage.',
-    searchPlaceholder: 'Rechercher parmi 686 outils…', openSearch: 'Rechercher', close: 'Fermer', menu: 'Menu', allCategories: 'Parcourir les catégories',
+    searchPlaceholder: 'Rechercher parmi 703 outils…', openSearch: 'Rechercher', toolsLabel: 'Outils', close: 'Fermer', menu: 'Menu', allCategories: 'Parcourir les catégories',
     hero1: 'Tout ce', hero2: 'dont vous avez besoin.', hero3: 'Directement dans votre', hero4: 'navigateur.', heroLead: 'Images. PDF. Données. Code. Fichiers.', heroStrong: 'Tout est traité directement dans votre navigateur', heroTail: ', vos fichiers ne quittent jamais cet appareil.', footerLine: 'Rien ne quitte votre appareil.',
     privacyTitle: 'Confidentialité dès la conception', privacyBody: 'SentinelTools traite fichiers et données directement dans votre navigateur. Rien n’est envoyé, sauf si un outil l’indique explicitement (requêtes DNS-over-HTTPS uniquement).',
     // Shell & navigation
@@ -96,7 +96,7 @@ export const UI: Record<Lang, Record<string, string>> = {
     // Engines common
     working: 'Calcul en cours…', processing: 'Traitement…', again: 'Relancer', generateNew: 'Générer à nouveau',
     chooseFiles: 'Choisir un ou plusieurs fichiers…', choosePdf: 'Choisir un PDF…', pdfFile: 'Fichier PDF',
-    filesSelected: 'fichier(s) sélectionné(s)', resultsAppearHere: 'Les résultats apparaissent ici.', choosePdfToStart: 'Choisissez un PDF pour commencer.',
+    filesSelected: 'fichier(s) sélectionné(s)', resultsAppearHere: 'Les résultats apparaissent ici.', networkRunHint: 'Appuyez sur Exécuter pour envoyer la requête DNS (DoH). Rien n’est envoyé pendant la saisie.', choosePdfToStart: 'Choisissez un PDF pour commencer.',
     localPdfHint: 'Traité localement via pdf-lib et PDF.js — rien ne quitte votre appareil',
     textOnlyNoticeDocx: 'Conversion texte uniquement : les paragraphes et titres sont extraits dans un PDF localement. Les images, tableaux et la mise en page Word ne sont pas reproduits.',
     textOnlyNoticePptx: 'Conversion texte uniquement : le texte de chaque diapositive est extrait (une diapositive par page paysage) localement. Les mises en page, images et graphiques ne sont pas reproduits.',
@@ -129,10 +129,10 @@ export const UI: Record<Lang, Record<string, string>> = {
     clearHistory: 'Effacer l’historique', recentIntro: 'Fichiers ouverts et outils utilisés, mémorisés dans ce navigateur uniquement. Seuls les noms et métadonnées sont conservés, jamais les fichiers eux-mêmes.',
     nothingYet: 'Rien pour l’instant', recentEmptyHint: 'Ouvrez un fichier ou utilisez un outil pour le voir apparaître ici.', dropDashboard: 'Déposer un fichier sur l’accueil →',
     // 404 page
-    notFoundTitle: 'Page introuvable', notFoundBody: 'Cette page ou cet outil n’existe pas. Essayez la recherche parmi les 686 outils locaux ou retournez à l’accueil.',
+    notFoundTitle: 'Page introuvable', notFoundBody: 'Cette page ou cet outil n’existe pas. Essayez la recherche parmi les 703 outils locaux ou retournez à l’accueil.',
     notFoundHome: 'Retour à l’accueil',
     // Home showcase
-    heroSub: '686 outils gratuits pour retoucher vos photos, compresser vos images, fusionner et signer vos PDF, diagnostiquer vos réseaux, formater du code et convertir des fichiers. Sans inscription ni installation.',
+    heroSub: '703 outils gratuits pour retoucher vos photos, compresser vos images, fusionner et signer vos PDF, diagnostiquer vos réseaux, formater du code et convertir des fichiers. Sans inscription ni installation.',
     popularTools: 'Accès rapide — Outils populaires',
     poweredByTechSentinel: 'Moteur local',
     zeroUploadToolkit: 'Boîte à outils 100 % navigateur',

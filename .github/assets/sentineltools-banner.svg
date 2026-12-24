@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">SentinelTools — Everything you need, right in your browser.</title>
-  <desc id="desc">686 tools, 14 categories, no file uploads. Free and open source.</desc>
+  <desc id="desc">703 tools, 14 categories, no file uploads. Free and open source.</desc>
   <rect x="1" y="1" width="1198" height="358" rx="24" fill="#f7f5f0" stroke="#dedad1" stroke-width="2"/>
   <g font-family="Inter, Arial, Helvetica, sans-serif" fill="#2a2723">
     <g transform="translate(52 40)">
@@ -15,7 +15,7 @@
     <text x="52" y="205" font-size="29" font-weight="600" letter-spacing="-0.6">Everything you need,</text>
     <text x="52" y="239" font-size="29" font-weight="600" letter-spacing="-0.6">right in your browser.</text>
     <path d="M52 265H658" stroke="#d8d3c9"/>
-    <text x="52" y="299" font-size="25" font-weight="800">686</text>
+    <text x="52" y="299" font-size="25" font-weight="800">703</text>
     <text x="52" y="321" font-size="13" fill="#625e56">TOOLS</text>
     <text x="189" y="299" font-size="25" font-weight="800">14</text>
     <text x="189" y="321" font-size="13" fill="#625e56">CATEGORIES</text>

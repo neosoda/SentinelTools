@@ -210,8 +210,6 @@ export default {
   'exif-viewer': ['Visionneuse EXIF', 'Lire toutes les métadonnées EXIF'],
   'exif-remover': ['Suppression EXIF', 'Retirer les métadonnées EXIF'],
   'jwt-inspect': ['Inspecteur JWT', 'Header, payload, signature, expiration'],
-  'random-hex': ['Hex aléatoire', 'Chaîne hexadécimale aléatoire'],
-  'random-base64': ['Base64 aléatoire', 'Chaîne base64 aléatoire'],
   'pin-generator': ['Générateur de code PIN', 'Code PIN numérique aléatoire'],
   'audio-inspector': ['Inspecteur audio', 'Durée, débit, canaux, format'],
   'audio-trimmer': ['Découpeur audio', 'Couper le début/fin d’un audio'],
