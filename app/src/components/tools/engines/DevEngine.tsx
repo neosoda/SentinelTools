@@ -145,7 +145,7 @@ export function DevEngine({ tool, initialText }: ToolEngineProps) {
         : slug === 'gitignore-generator'
         ? 'node, nextjs, macos, vscode'
         : slug.includes('jwt')
-        ? 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkFkYSBMb3ZlbGFjZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c'
+        ? [btoa(JSON.stringify({ alg: 'none', typ: 'JWT' })), btoa(JSON.stringify({ sub: 'demo', example: true })), ''].map((part) => part.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')).join('.')
         : slug.includes('url') || slug.includes('utm') || slug.includes('query') || slug.includes('github')
         ? 'https://example.com/blog/local-tools?utm_source=newsletter&utm_medium=email&fbclid=abc123&page=2'
         : slug.includes('sql')
