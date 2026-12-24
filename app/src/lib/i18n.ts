@@ -3,11 +3,12 @@ import { getSettings } from './storage';
 import type { ToolDef } from '@/data/catalog';
 import { FR_TOOLS } from './i18n.fr';
 
-export type Lang = 'en' | 'fr';
+import { browserLanguages, resolveLanguage, type Lang } from './locale';
+
+export type { Lang } from './locale';
 
 export function getLang(): Lang {
-  const s = getSettings();
-  return s.language === 'fr' ? 'fr' : 'en';
+  return resolveLanguage(getSettings().language, browserLanguages());
 }
 
 export const UI: Record<Lang, Record<string, string>> = {

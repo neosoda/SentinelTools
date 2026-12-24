@@ -18,7 +18,7 @@ export default function SettingsPage() {
     theme: 'light',
     rememberRecent: true,
     keepFiles: false,
-    language: 'en',
+    language: 'system',
   });
   const [cleared, setCleared] = useState(false);
 
