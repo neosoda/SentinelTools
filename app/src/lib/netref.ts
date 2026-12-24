@@ -1,0 +1,203 @@
+// Références réseau bilingues. Données : IANA / RFC, organisation reprise de networking-toolbox (MIT, (c) 2026 Alicia Sykes).
+import type { Lang } from './locale';
+
+type Bi = [en: string, fr: string];
+export const L = (t: Bi, lang: Lang): string => t[lang === 'fr' ? 1 : 0];
+
+export const PORTS: [port: string, proto: string, service: string, secure: 'yes' | 'no' | '-', note: Bi][] = [
+  ['20', 'TCP', 'FTP data', 'no', ['Data channel (active mode)', 'Canal de données (mode actif)']],
+  ['21', 'TCP', 'FTP', 'no', ['File transfer, control', 'Transfert de fichiers, contrôle']],
+  ['22', 'TCP', 'SSH / SFTP', 'yes', ['Remote shell and file transfer', 'Accès distant et transfert de fichiers']],
+  ['23', 'TCP', 'Telnet', 'no', ['Remote shell in clear text', 'Accès distant en clair']],
+  ['25', 'TCP', 'SMTP', '-', ['Mail between servers, STARTTLS optional', 'Courrier entre serveurs, STARTTLS facultatif']],
+  ['49', 'TCP', 'TACACS+', '-', ['Network device authentication', 'Authentification des équipements réseau']],
+  ['53', 'TCP/UDP', 'DNS', 'no', ['Name resolution', 'Résolution de noms']],
+  ['67-68', 'UDP', 'DHCP', 'no', ['Server 67, client 68', 'Serveur 67, client 68']],
+  ['69', 'UDP', 'TFTP', 'no', ['PXE boot, device firmware', 'Démarrage PXE, firmware d’équipements']],
+  ['80', 'TCP', 'HTTP', 'no', ['Web in clear text', 'Web en clair']],
+  ['88', 'TCP/UDP', 'Kerberos', 'yes', ['Active Directory authentication', 'Authentification Active Directory']],
+  ['110', 'TCP', 'POP3', 'no', ['Mailbox download', 'Relève de courrier']],
+  ['111', 'TCP/UDP', 'rpcbind', 'no', ['NFS port mapper', 'Annuaire de ports NFS']],
+  ['123', 'UDP', 'NTP', 'no', ['Time synchronisation', 'Synchronisation horaire']],
+  ['135', 'TCP', 'MS RPC', '-', ['Windows RPC endpoint mapper', 'Annuaire RPC Windows']],
+  ['137-139', 'TCP/UDP', 'NetBIOS', 'no', ['Legacy Windows naming and sharing', 'Noms et partages Windows historiques']],
+  ['143', 'TCP', 'IMAP', 'no', ['Mailbox access', 'Accès à la messagerie']],
+  ['161-162', 'UDP', 'SNMP', '-', ['Monitoring 161, traps 162; encrypted in v3 only', 'Supervision 161, traps 162 ; chiffré en v3 seulement']],
+  ['179', 'TCP', 'BGP', '-', ['Routing between autonomous systems', 'Routage entre systèmes autonomes']],
+  ['389', 'TCP/UDP', 'LDAP', 'no', ['Directory', 'Annuaire']],
+  ['443', 'TCP/UDP', 'HTTPS / QUIC', 'yes', ['Encrypted web, HTTP/3 over UDP', 'Web chiffré, HTTP/3 en UDP']],
+  ['445', 'TCP', 'SMB', '-', ['Windows file sharing', 'Partage de fichiers Windows']],
+  ['465', 'TCP', 'SMTPS', 'yes', ['Mail submission, implicit TLS', 'Envoi de courrier, TLS implicite']],
+  ['500', 'UDP', 'IKE', 'yes', ['IPsec key exchange', 'Échange de clés IPsec']],
+  ['514', 'UDP', 'Syslog', 'no', ['Log collection', 'Collecte de journaux']],
+  ['515', 'TCP', 'LPD', 'no', ['Printing', 'Impression']],
+  ['546-547', 'UDP', 'DHCPv6', 'no', ['Client 546, server 547', 'Client 546, serveur 547']],
+  ['554', 'TCP', 'RTSP', 'no', ['Video streams, IP cameras', 'Flux vidéo, caméras IP']],
+  ['587', 'TCP', 'Submission', 'yes', ['Mail submission with STARTTLS', 'Envoi de courrier avec STARTTLS']],
+  ['631', 'TCP', 'IPP', '-', ['Internet printing', 'Impression IPP']],
+  ['636', 'TCP', 'LDAPS', 'yes', ['Directory over TLS', 'Annuaire sur TLS']],
+  ['853', 'TCP/UDP', 'DoT / DoQ', 'yes', ['Encrypted DNS', 'DNS chiffré']],
+  ['873', 'TCP', 'rsync', 'no', ['File synchronisation', 'Synchronisation de fichiers']],
+  ['989-990', 'TCP', 'FTPS', 'yes', ['FTP over TLS', 'FTP sur TLS']],
+  ['993', 'TCP', 'IMAPS', 'yes', ['Mailbox access over TLS', 'Messagerie sur TLS']],
+  ['995', 'TCP', 'POP3S', 'yes', ['Mailbox download over TLS', 'Relève de courrier sur TLS']],
+  ['1194', 'UDP', 'OpenVPN', 'yes', ['VPN', 'VPN']],
+  ['1433', 'TCP', 'SQL Server', '-', ['Database', 'Base de données']],
+  ['1521', 'TCP', 'Oracle', '-', ['Database', 'Base de données']],
+  ['1701', 'UDP', 'L2TP', 'no', ['VPN tunnel, used with IPsec', 'Tunnel VPN, associé à IPsec']],
+  ['1723', 'TCP', 'PPTP', 'no', ['Obsolete VPN', 'VPN obsolète']],
+  ['1812-1813', 'UDP', 'RADIUS', '-', ['802.1X authentication 1812, accounting 1813', 'Authentification 802.1X 1812, comptabilité 1813']],
+  ['1883', 'TCP', 'MQTT', 'no', ['IoT messaging, TLS on 8883', 'Messagerie IoT, TLS sur 8883']],
+  ['2049', 'TCP/UDP', 'NFS', '-', ['Unix file sharing', 'Partage de fichiers Unix']],
+  ['3128', 'TCP', 'Proxy', 'no', ['Squid web proxy', 'Proxy web Squid']],
+  ['3268-3269', 'TCP', 'Global Catalog', '-', ['Active Directory; TLS on 3269', 'Active Directory ; TLS sur 3269']],
+  ['3306', 'TCP', 'MySQL / MariaDB', '-', ['Database', 'Base de données']],
+  ['3389', 'TCP/UDP', 'RDP', 'yes', ['Windows remote desktop', 'Bureau à distance Windows']],
+  ['4500', 'UDP', 'IPsec NAT-T', 'yes', ['IPsec through NAT', 'IPsec à travers le NAT']],
+  ['5060-5061', 'TCP/UDP', 'SIP', '-', ['VoIP signalling; TLS on 5061', 'Signalisation VoIP ; TLS sur 5061']],
+  ['5353', 'UDP', 'mDNS', 'no', ['Local discovery (Bonjour)', 'Découverte locale (Bonjour)']],
+  ['5355', 'UDP', 'LLMNR', 'no', ['Local Windows name resolution', 'Résolution de noms locale Windows']],
+  ['5432', 'TCP', 'PostgreSQL', '-', ['Database', 'Base de données']],
+  ['5900', 'TCP', 'VNC', 'no', ['Remote screen', 'Écran distant']],
+  ['5985-5986', 'TCP', 'WinRM', '-', ['PowerShell remoting; TLS on 5986', 'PowerShell à distance ; TLS sur 5986']],
+  ['6379', 'TCP', 'Redis', '-', ['Cache and data store', 'Cache et stockage de données']],
+  ['8080', 'TCP', 'HTTP alt', 'no', ['Web applications, proxies', 'Applications web, proxys']],
+  ['8443', 'TCP', 'HTTPS alt', 'yes', ['Administration consoles', 'Consoles d’administration']],
+  ['9100', 'TCP', 'JetDirect', 'no', ['Raw network printing', 'Impression réseau brute']],
+  ['27017', 'TCP', 'MongoDB', '-', ['Database', 'Base de données']],
+  ['51820', 'UDP', 'WireGuard', 'yes', ['VPN', 'VPN']],
+];
+
+export const RANGES: [net: string, rfc: string, use: Bi][] = [
+  ['0.0.0.0/8', 'RFC 1122', ['This network, unspecified address', 'Ce réseau, adresse non spécifiée']],
+  ['10.0.0.0/8', 'RFC 1918', ['Private', 'Privé']],
+  ['100.64.0.0/10', 'RFC 6598', ['Carrier-grade NAT', 'NAT opérateur (CGNAT)']],
+  ['127.0.0.0/8', 'RFC 1122', ['Loopback', 'Bouclage local']],
+  ['169.254.0.0/16', 'RFC 3927', ['Link-local (APIPA)', 'Lien local (APIPA)']],
+  ['172.16.0.0/12', 'RFC 1918', ['Private', 'Privé']],
+  ['192.0.0.0/24', 'RFC 6890', ['IETF protocol assignments', 'Affectations de protocoles IETF']],
+  ['192.0.2.0/24', 'RFC 5737', ['Documentation (TEST-NET-1)', 'Documentation (TEST-NET-1)']],
+  ['192.168.0.0/16', 'RFC 1918', ['Private', 'Privé']],
+  ['198.18.0.0/15', 'RFC 2544', ['Benchmarking', 'Tests de performance']],
+  ['198.51.100.0/24', 'RFC 5737', ['Documentation (TEST-NET-2)', 'Documentation (TEST-NET-2)']],
+  ['203.0.113.0/24', 'RFC 5737', ['Documentation (TEST-NET-3)', 'Documentation (TEST-NET-3)']],
+  ['224.0.0.0/4', 'RFC 5771', ['Multicast (former class D)', 'Multicast (ancienne classe D)']],
+  ['240.0.0.0/4', 'RFC 1112', ['Reserved (former class E)', 'Réservé (ancienne classe E)']],
+  ['255.255.255.255/32', 'RFC 919', ['Limited broadcast', 'Diffusion limitée']],
+  ['::/128', 'RFC 4291', ['Unspecified address', 'Adresse non spécifiée']],
+  ['::1/128', 'RFC 4291', ['Loopback', 'Bouclage local']],
+  ['::ffff:0:0/96', 'RFC 4291', ['IPv4-mapped', 'IPv4 mappée']],
+  ['64:ff9b::/96', 'RFC 6052', ['NAT64', 'NAT64']],
+  ['64:ff9b:1::/48', 'RFC 8215', ['Local-use NAT64', 'NAT64 à usage local']],
+  ['100::/64', 'RFC 6666', ['Discard only', 'Trou noir (rejet)']],
+  ['2001::/32', 'RFC 4380', ['Teredo', 'Teredo']],
+  ['2001:db8::/32', 'RFC 3849', ['Documentation', 'Documentation']],
+  ['2002::/16', 'RFC 3056', ['6to4 (obsolete)', '6to4 (obsolète)']],
+  ['3fff::/20', 'RFC 9637', ['Documentation', 'Documentation']],
+  ['2000::/3', 'RFC 4291', ['Global unicast', 'Unicast global']],
+  ['fc00::/7', 'RFC 4193', ['Unique local (ULA)', 'Locale unique (ULA)']],
+  ['fe80::/10', 'RFC 4291', ['Link-local', 'Lien local']],
+  ['ff00::/8', 'RFC 4291', ['Multicast', 'Multicast']],
+];
+
+export const ICMP: [family: 'ICMPv4' | 'ICMPv6', type: string, name: string, use: Bi][] = [
+  ['ICMPv4', '0', 'Echo Reply', ['Ping reply', 'Réponse au ping']],
+  ['ICMPv4', '3/0', 'Network Unreachable', ['No route to the network', 'Aucune route vers le réseau']],
+  ['ICMPv4', '3/1', 'Host Unreachable', ['The last router does not reach the host', 'Le dernier routeur ne joint pas l’hôte']],
+  ['ICMPv4', '3/3', 'Port Unreachable', ['No UDP service is listening', 'Aucun service UDP à l’écoute']],
+  ['ICMPv4', '3/4', 'Fragmentation Needed', ['Path MTU discovery: never filter it', 'Découverte du MTU : ne jamais la filtrer']],
+  ['ICMPv4', '3/13', 'Administratively Prohibited', ['Rejected by a firewall', 'Rejeté par un pare-feu']],
+  ['ICMPv4', '5', 'Redirect', ['Better route available, often disabled', 'Meilleure route disponible, souvent désactivé']],
+  ['ICMPv4', '8', 'Echo Request', ['Ping', 'Ping']],
+  ['ICMPv4', '11/0', 'TTL Exceeded', ['Traceroute, or a routing loop', 'Traceroute, ou boucle de routage']],
+  ['ICMPv4', '11/1', 'Reassembly Timeout', ['A fragment was lost', 'Fragment perdu']],
+  ['ICMPv4', '12', 'Parameter Problem', ['Malformed IP header', 'En-tête IP mal formé']],
+  ['ICMPv6', '1/0', 'No Route', ['No route to the destination', 'Aucune route vers la destination']],
+  ['ICMPv6', '1/1', 'Administratively Prohibited', ['Rejected by a firewall', 'Rejeté par un pare-feu']],
+  ['ICMPv6', '1/4', 'Port Unreachable', ['No UDP service is listening', 'Aucun service UDP à l’écoute']],
+  ['ICMPv6', '2', 'Packet Too Big', ['Path MTU discovery: never filter it', 'Découverte du MTU : ne jamais la filtrer']],
+  ['ICMPv6', '3', 'Hop Limit Exceeded', ['Traceroute, or a routing loop', 'Traceroute, ou boucle de routage']],
+  ['ICMPv6', '128', 'Echo Request', ['Ping', 'Ping']],
+  ['ICMPv6', '129', 'Echo Reply', ['Ping reply', 'Réponse au ping']],
+  ['ICMPv6', '130-132', 'MLD', ['Multicast group membership', 'Adhésion aux groupes multicast']],
+  ['ICMPv6', '133', 'Router Solicitation', ['A host looks for a router', 'Un hôte cherche un routeur']],
+  ['ICMPv6', '134', 'Router Advertisement', ['Prefix and gateway for SLAAC', 'Préfixe et passerelle pour SLAAC']],
+  ['ICMPv6', '135', 'Neighbor Solicitation', ['Equivalent of an ARP request', 'Équivalent d’une requête ARP']],
+  ['ICMPv6', '136', 'Neighbor Advertisement', ['Equivalent of an ARP reply', 'Équivalent d’une réponse ARP']],
+];
+
+export const MULTICAST: [addr: string, proto: string, scope: Bi][] = [
+  ['224.0.0.0/24', 'Local control', ['Never routed', 'Jamais routé']],
+  ['224.0.0.1', 'All hosts', ['Link', 'Lien']], ['224.0.0.2', 'All routers', ['Link', 'Lien']],
+  ['224.0.0.5 / .6', 'OSPF', ['Link', 'Lien']], ['224.0.0.9', 'RIPv2', ['Link', 'Lien']],
+  ['224.0.0.10', 'EIGRP', ['Link', 'Lien']], ['224.0.0.13', 'PIM', ['Link', 'Lien']],
+  ['224.0.0.18', 'VRRP', ['Link', 'Lien']], ['224.0.0.22', 'IGMPv3', ['Link', 'Lien']],
+  ['224.0.0.251', 'mDNS', ['Link', 'Lien']], ['224.0.0.252', 'LLMNR', ['Link', 'Lien']],
+  ['224.0.1.1', 'NTP', ['Global', 'Global']], ['224.0.1.129', 'PTP', ['Routable', 'Routable']],
+  ['232.0.0.0/8', 'SSM', ['Source-specific', 'Source spécifique']],
+  ['239.0.0.0/8', 'Private', ['Organisation', 'Organisation']],
+  ['239.255.255.250', 'SSDP / UPnP, WS-Discovery', ['Site', 'Site']],
+  ['ff01::/16', 'Interface-local', ['Interface', 'Interface']], ['ff02::/16', 'Link-local', ['Link', 'Lien']],
+  ['ff05::/16', 'Site-local', ['Site', 'Site']], ['ff08::/16', 'Organization-local', ['Organisation', 'Organisation']], ['ff0e::/16', 'Global', ['Global', 'Global']],
+  ['ff02::1', 'All nodes', ['Link', 'Lien']], ['ff02::2', 'All routers', ['Link', 'Lien']],
+  ['ff02::5 / ::6', 'OSPFv3', ['Link', 'Lien']], ['ff02::9', 'RIPng', ['Link', 'Lien']], ['ff02::a', 'EIGRP', ['Link', 'Lien']],
+  ['ff02::d', 'PIM', ['Link', 'Lien']], ['ff02::16', 'MLDv2', ['Link', 'Lien']], ['ff02::fb', 'mDNS', ['Link', 'Lien']],
+  ['ff02::1:2', 'DHCPv6', ['Link', 'Lien']], ['ff02::1:3', 'LLMNR', ['Link', 'Lien']],
+  ['ff02::1:ff00:0/104', 'Solicited-node', ['Link', 'Lien']],
+];
+
+/** Octets ajoutés par chaque encapsulation (en-têtes externes compris, sur IPv4). */
+export const ENCAPSULATIONS: Record<string, number> = {
+  none: 0, 'PPPoE (8)': 8, '802.1Q in payload (4)': 4, 'GRE (24)': 24, 'IPIP (20)': 20, '6in4 (20)': 20,
+  'VXLAN (50)': 50, 'WireGuard IPv4 (60)': 60, 'WireGuard IPv6 (80)': 80, 'IPsec ESP tunnel AES-GCM (~62)': 62, 'IPsec ESP NAT-T (~70)': 70,
+};
+
+export const IPV6_PREFIXES: [prefix: string, use: Bi][] = [
+  ['/12', ['Allocation to a regional registry', 'Attribution à un registre régional']],
+  ['/32', ['Usual allocation to a provider', 'Attribution usuelle à un opérateur']],
+  ['/48', ['Site or company: 65,536 /64 networks', 'Site ou entreprise : 65 536 réseaux /64']],
+  ['/56', ['Residential customer: 256 /64 networks', 'Client résidentiel : 256 réseaux /64']],
+  ['/60', ['Small delegation: 16 /64 networks', 'Petite délégation : 16 réseaux /64']],
+  ['/64', ['One LAN, required by SLAAC', 'Un réseau local, requis par SLAAC']],
+  ['/127', ['Point-to-point link (RFC 6164)', 'Lien point à point (RFC 6164)']],
+  ['/128', ['Single address, loopback', 'Adresse unique, loopback']],
+];
+
+export const CONCEPTS: Record<string, { title: Bi; body: Bi }> = {
+  'arp-vs-ndp': { title: ['ARP and NDP', 'ARP et NDP'], body: [
+    'Both map an IP address to a MAC address on the local link.\n\nARP (IPv4) broadcasts "who has 192.168.1.1?" to every host in EtherType 0x0806 frames. NDP (IPv6) uses ICMPv6: a Neighbor Solicitation goes to the solicited-node multicast group, so only a few hosts process it. NDP also covers router discovery, SLAAC and duplicate address detection.\n\nNeither is authenticated: ARP spoofing and rogue RAs are countered on switches by Dynamic ARP Inspection, DHCP snooping and RA Guard.\n\nCheck: arp -a, ip neigh, Get-NetNeighbor.',
+    'Les deux associent une adresse IP à une adresse MAC sur le lien local.\n\nARP (IPv4) diffuse « qui a 192.168.1.1 ? » à tous les hôtes, en trames EtherType 0x0806. NDP (IPv6) repose sur ICMPv6 : la sollicitation vise le groupe multicast du nœud sollicité, si bien que peu d’hôtes la traitent. NDP assure aussi la découverte des routeurs, SLAAC et la détection d’adresses dupliquées.\n\nAucun n’est authentifié : l’usurpation ARP et les faux RA se contrent sur les commutateurs avec Dynamic ARP Inspection, DHCP snooping et RA Guard.\n\nVérifier : arp -a, ip neigh, Get-NetNeighbor.'] },
+  asn: { title: ['Autonomous systems and BGP', 'Systèmes autonomes et BGP'], body: [
+    'An autonomous system is a set of networks under one routing policy, identified by an ASN. Autonomous systems exchange their prefixes with BGP; the most specific prefix wins, then the path attributes.\n\nPublic numbers: 1-64495 and 131072-4199999999. Private: 64512-65534 and 4200000000-4294967294. Documentation: 64496-64511 and 65536-65551.\n\nRPKI signs the right of an AS to announce a prefix and limits route hijacking.',
+    'Un système autonome est un ensemble de réseaux soumis à une même politique de routage, identifié par un ASN. Les systèmes autonomes s’échangent leurs préfixes par BGP ; le préfixe le plus spécifique l’emporte, puis les attributs de chemin.\n\nNuméros publics : 1-64495 et 131072-4199999999. Privés : 64512-65534 et 4200000000-4294967294. Documentation : 64496-64511 et 65536-65551.\n\nRPKI signe le droit d’un AS à annoncer un préfixe et limite les détournements de routes.'] },
+  cgnat: { title: ['Carrier-grade NAT', 'NAT opérateur (CGNAT)'], body: [
+    'The provider shares one public IPv4 address between several customers and gives each router an address in 100.64.0.0/10 (RFC 6598).\n\nHow to recognise it: the WAN address of the router differs from the public address seen by a website, or sits in 100.64.0.0 - 100.127.255.255.\n\nConsequences: port forwarding, self-hosting and incoming VPNs fail; blocklists and quotas are shared with neighbours. Ways out: IPv6, a static public address, or an outbound tunnel.',
+    'L’opérateur partage une adresse IPv4 publique entre plusieurs clients et attribue à chaque routeur une adresse de 100.64.0.0/10 (RFC 6598).\n\nLe reconnaître : l’adresse WAN du routeur diffère de l’adresse publique vue par un site, ou se situe entre 100.64.0.0 et 100.127.255.255.\n\nConséquences : redirection de ports, auto-hébergement et VPN entrants impossibles ; listes noires et quotas partagés avec les voisins. Solutions : IPv6, adresse publique fixe, ou tunnel sortant.'] },
+  cidr: { title: ['CIDR notation', 'Notation CIDR'], body: [
+    'The number after the slash counts the network bits. 192.168.1.0/24 keeps 24 bits for the network and 8 for hosts: 256 addresses, 254 usable.\n\nEach extra bit halves the block: /25 = 128, /26 = 64, /27 = 32. A block must start on a multiple of its size. /31 is valid on point-to-point links (RFC 3021) and /32 is a single host.\n\nClasses A, B and C were abandoned in 1993 (RFC 1519).',
+    'Le nombre après la barre compte les bits de réseau. 192.168.1.0/24 réserve 24 bits au réseau et 8 aux hôtes : 256 adresses, dont 254 utilisables.\n\nChaque bit supplémentaire divise le bloc par deux : /25 = 128, /26 = 64, /27 = 32. Un bloc commence toujours sur un multiple de sa taille. /31 est valide en point à point (RFC 3021) et /32 désigne un seul hôte.\n\nLes classes A, B et C sont abandonnées depuis 1993 (RFC 1519).'] },
+  'embedded-ipv4': { title: ['IPv4 inside IPv6', 'IPv4 dans IPv6'], body: [
+    'Mapped, ::ffff:a.b.c.d: a dual-stack socket showing an IPv4 peer; never on the wire.\nNAT64, 64:ff9b::a.b.c.d: an IPv6-only client reaching an IPv4 server, with DNS64.\n6to4, 2002:aabb:ccdd::/48: obsolete automatic tunnel (RFC 7526).\nTeredo, 2001::/32: obsolete tunnel over UDP; the client address and port are inverted bit by bit.\nCompatible, ::a.b.c.d: deprecated.\n\nIn access lists, filter the mapped form as well as the IPv4 form.',
+    'Mappée, ::ffff:a.b.c.d : socket double pile affichant un pair IPv4 ; jamais sur le réseau.\nNAT64, 64:ff9b::a.b.c.d : client IPv6 seul joignant un serveur IPv4, avec DNS64.\n6to4, 2002:aabb:ccdd::/48 : tunnel automatique obsolète (RFC 7526).\nTeredo, 2001::/32 : tunnel UDP obsolète ; l’adresse et le port du client y sont inversés bit à bit.\nCompatible, ::a.b.c.d : déprécié.\n\nDans les listes d’accès, filtrer la forme mappée autant que la forme IPv4.'] },
+  'ipv6-privacy': { title: ['IPv6 privacy addresses', 'Adresses IPv6 temporaires'], body: [
+    'With EUI-64, the interface identifier contains the MAC address, so a device can be followed from one network to another.\n\nRFC 8981 creates random temporary addresses, preferred for outgoing traffic and renewed about every day. RFC 7217 creates an address that is stable on one network and different on the next.\n\nIn a managed network, temporary addresses complicate logs. Disable them on servers: Set-NetIPv6Protocol -UseTemporaryAddresses Disabled, or sysctl net.ipv6.conf.all.use_tempaddr=0.',
+    'Avec EUI-64, l’identifiant d’interface contient l’adresse MAC : un appareil peut être suivi d’un réseau à l’autre.\n\nLa RFC 8981 crée des adresses temporaires aléatoires, préférées pour le trafic sortant et renouvelées chaque jour environ. La RFC 7217 crée une adresse stable sur un réseau et différente sur le suivant.\n\nSur un réseau administré, les adresses temporaires compliquent la lecture des journaux. Les désactiver sur les serveurs : Set-NetIPv6Protocol -UseTemporaryAddresses Disabled, ou sysctl net.ipv6.conf.all.use_tempaddr=0.'] },
+  'link-local': { title: ['Link-local and APIPA', 'Lien local et APIPA'], body: [
+    'In IPv4, a host without a DHCP answer picks an address in 169.254.0.0/16. Seeing one almost always means a DHCP failure: cable, VLAN, exhausted scope, or missing relay.\n\nIn IPv6, fe80::/10 is normal and mandatory on every interface. NDP and router gateways use it. The interface must be given: ping fe80::1%eth0.\n\nNo router forwards these addresses.',
+    'En IPv4, un hôte sans réponse DHCP choisit une adresse dans 169.254.0.0/16. En voir une signale presque toujours une panne DHCP : câble, VLAN, étendue saturée ou relais absent.\n\nEn IPv6, fe80::/10 est normale et obligatoire sur chaque interface. NDP et les passerelles s’en servent. Il faut préciser l’interface : ping fe80::1%eth0.\n\nAucun routeur ne transmet ces adresses.'] },
+  'private-public': { title: ['Private and public addresses', 'Adresses privées et publiques'], body: [
+    'Private (RFC 1918): 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16. Free to use, never routed on the Internet. The second block stops at 172.31.255.255: 172.32.0.1 is public.\n\nPublic addresses are unique and assigned by the registries. NAT translates between the two but is not a firewall.\n\nBefore linking two sites by VPN, check that their private ranges do not overlap.',
+    'Privées (RFC 1918) : 10.0.0.0/8, 172.16.0.0/12 et 192.168.0.0/16. Libres d’usage, jamais routées sur Internet. Le deuxième bloc s’arrête à 172.31.255.255 : 172.32.0.1 est publique.\n\nLes adresses publiques sont uniques et attribuées par les registres. Le NAT traduit entre les deux, mais n’est pas un pare-feu.\n\nAvant de relier deux sites par VPN, vérifier que leurs plages privées ne se chevauchent pas.'] },
+  'reverse-dns': { title: ['Reverse DNS and reverse zones', 'DNS inverse et zones inverses'], body: [
+    'A PTR record maps an address to a name. The address is reversed: 192.0.2.10 becomes 10.2.0.192.in-addr.arpa; IPv6 is written digit by digit under ip6.arpa.\n\nZones are cut on octets in IPv4 (/8, /16, /24) and on hexadecimal digits in IPv6. Below /24, the provider delegates with CNAME records (RFC 2317).\n\nThe address holder controls the reverse zone, usually the provider. Mail servers expect the PTR name to resolve back to the same address.',
+    'Un enregistrement PTR associe une adresse à un nom. L’adresse est inversée : 192.0.2.10 devient 10.2.0.192.in-addr.arpa ; l’IPv6 s’écrit chiffre par chiffre sous ip6.arpa.\n\nLes zones se découpent à l’octet en IPv4 (/8, /16, /24) et au chiffre hexadécimal en IPv6. En dessous du /24, l’opérateur délègue par des CNAME (RFC 2317).\n\nLe détenteur de l’adresse gère la zone inverse, en général l’opérateur. Les serveurs de messagerie attendent que le nom PTR résolve vers la même adresse.'] },
+  supernetting: { title: ['Supernetting', 'Agrégation de routes'], body: [
+    'Aggregation replaces several contiguous networks with one shorter prefix: 192.168.0.0/24 to 192.168.3.0/24 become 192.168.0.0/22.\n\nTwo conditions: the number of blocks is a power of two, and the first one is aligned on the size of the result. 192.168.1.0/24 and 192.168.2.0/24 do not merge.\n\nA covering supernet that includes unused networks attracts their traffic: add a null route to avoid loops.',
+    'L’agrégation remplace plusieurs réseaux contigus par un préfixe plus court : 192.168.0.0/24 à 192.168.3.0/24 deviennent 192.168.0.0/22.\n\nDeux conditions : un nombre de blocs puissance de deux, et un premier bloc aligné sur la taille du résultat. 192.168.1.0/24 et 192.168.2.0/24 ne fusionnent pas.\n\nUn sur-réseau couvrant des réseaux inutilisés attire leur trafic : ajouter une route nulle pour éviter les boucles.'] },
+  vlsm: { title: ['VLSM', 'VLSM'], body: [
+    'VLSM gives each subnet the size it needs instead of one mask for all.\n\nMethod: sort the needs from largest to smallest, add 2 addresses to each, round up to a power of two, then allocate one after the other.\n\nExample in 192.168.1.0/24: 100 hosts → /25 (.0), 50 → /26 (.128), 20 → /27 (.192), link → /30 (.224). Leave room to grow: renumbering costs more than an oversized subnet.',
+    'VLSM donne à chaque sous-réseau la taille dont il a besoin, au lieu d’un masque unique.\n\nMéthode : trier les besoins du plus grand au plus petit, ajouter 2 adresses à chacun, arrondir à la puissance de deux, puis allouer à la suite.\n\nExemple dans 192.168.1.0/24 : 100 hôtes → /25 (.0), 50 → /26 (.128), 20 → /27 (.192), liaison → /30 (.224). Prévoir de la marge : renuméroter coûte plus cher qu’un sous-réseau trop grand.'] },
+  'wildcard-masks': { title: ['Wildcard masks', 'Masques génériques'], body: [
+    'The inverse of a subnet mask: 0 = the bit must match, 1 = ignored. /24 gives 0.0.0.255. Subtract each octet of the mask from 255.\n\nUsed by Cisco access lists and OSPF: access-list 10 permit 192.168.1.0 0.0.0.255.\n\n0.0.0.0 matches one host (keyword host), 255.255.255.255 matches everything (keyword any). A non-contiguous wildcard is valid: 0.0.0.254 selects even or odd addresses.',
+    'L’inverse du masque de sous-réseau : 0 = le bit doit correspondre, 1 = ignoré. /24 donne 0.0.0.255. Soustraire chaque octet du masque de 255.\n\nUtilisé par les listes d’accès Cisco et OSPF : access-list 10 permit 192.168.1.0 0.0.0.255.\n\n0.0.0.0 vise un hôte (mot-clé host), 255.255.255.255 vise tout (mot-clé any). Un masque non contigu est valide : 0.0.0.254 sélectionne les adresses paires ou impaires.'] },
+};

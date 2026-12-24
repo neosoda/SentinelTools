@@ -4,11 +4,24 @@ import path from 'path';
 import { TOOLS, TOOL_BY_SLUG, CATEGORIES, searchTools } from '../src/data/catalog';
 import { FR_TOOLS } from '../src/lib/i18n.fr';
 import { UI } from '../src/lib/i18n';
+import legacy from '../src/data/legacy-routes.json';
 
 const engDir = path.resolve(__dirname, '../src/components/tools/engines');
 const read = (f: string) => fs.readFileSync(path.join(engDir, f), 'utf8');
 
 describe('catalog integrity', () => {
+  it('les compteurs affichés correspondent au catalogue', () => {
+    for (const c of CATEGORIES.filter((x) => !x.isCareer)) expect(c.count, c.id).toBe(c.toolSlugs.length);
+    for (const l of ['en', 'fr'] as const) for (const k of ['searchPlaceholder', 'heroSub', 'notFoundBody']) expect(UI[l][k]).toContain(String(TOOLS.length));
+  });
+  it('toute ancienne adresse mène à un outil ou une page existante', () => {
+    const pages = ['/', '/contact/', '/privacy/', '/favorites/', ...CATEGORIES.map((c) => `/${c.id}/`)];
+    for (const [from, to] of Object.entries(legacy.networkingToolbox)) {
+      const slug = to.match(/^\/tools\/(.+)\/$/)?.[1];
+      expect(slug ? !!TOOL_BY_SLUG[slug] : pages.includes(to), `${from} -> ${to}`).toBe(true);
+    }
+    for (const [from, to] of Object.entries(legacy.aliases)) { expect(TOOL_BY_SLUG[from], from).toBeUndefined(); expect(TOOL_BY_SLUG[to], to).toBeTruthy(); }
+  });
   it('slugs are unique', () => {
     const slugs = TOOLS.map((t) => t.slug);
     expect(new Set(slugs).size).toBe(slugs.length);
@@ -36,8 +49,8 @@ describe('catalog integrity', () => {
     expect(searchTools('json').length).toBeGreaterThan(0);
   });
   it('every network-category tool has a spec in NetworkEngine (no placeholders)', () => {
-    const src = read('NetworkEngine.tsx');
-    const missing = TOOLS.filter((t) => t.primaryCategory === 'network' && !src.includes(`'${t.slug}':`));
+    const src = read('NetworkEngine.tsx') + read('networkSpecsExtra.ts');
+    const missing = TOOLS.filter((t) => t.primaryCategory === 'network' && !src.includes(`'${t.slug}':`) && !src.includes(`SPECS['${t.slug}']`));
     expect(missing.map((t) => t.slug)).toEqual([]);
   });
   it('every simple/pdf spec slug exists in the catalog', () => {

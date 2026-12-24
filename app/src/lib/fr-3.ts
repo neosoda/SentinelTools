@@ -69,11 +69,7 @@ export default {
   'regex-splitter': ['Séparateur regex', 'Découper un texte avec une regex'],
   'regex-match-extractor': ['Extracteur de correspondances', 'Lister toutes les correspondances d’une regex'],
   'jwt-generator': ['Générateur JWT', 'Créer un JWT signé localement'],
-  'subnet-calculator': ['Calculatrice sous-réseau', 'Adresse réseau, diffusion, hôtes utilisables'],
   'cidr-splitter': ['Découpeur CIDR', 'Diviser un réseau en sous-réseaux égaux'],
-  'ip-range-to-cidr': ['Plage IP vers CIDR', 'CIDR minimaux couvrant une plage'],
-  'ipv6-calculator': ['Calculatrice IPv6', 'Compresser, développer et analyser des IPv6'],
-  'ip-converter': ['Convertisseur IP', 'IPv4 en entier, hexa, binaire, IPv6 mappée'],
   'chmod-calculator': ['Calculatrice chmod', 'Permissions en notation symbolique et octale'],
   'code-to-image': ['Code en image', 'Exporter un extrait de code en belle image'],
   'unix-timestamp': ['Timestamp Unix', 'Convertir date ↔ secondes Unix'],
@@ -98,6 +94,5 @@ export default {
   'golden-ratio': ['Nombre d’or', 'Calculer des proportions 1.618…'],
   'number-base-converter': ['Convertisseur de base', 'Binaire, octal, décimal, hexadécimal'],
   'random-string': ['Chaîne aléatoire', 'Chaîne de caractères aléatoire'],
-  'secret-generator': ['Générateur de secret', 'Secret cryptographique aléatoire'],
   'file-hash': ['Hash de fichier', 'Empreinte SHA-256 d’un fichier'],
 } as Record<string, [string, string]>;

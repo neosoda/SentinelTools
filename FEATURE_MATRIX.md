@@ -2,7 +2,7 @@
 
 Couverture fonctionnelle de chaque source (TechSentinel Toolbox / pdf.techsentinel.fr, networking-toolbox, browserytools, GenSentinel, BentoPDF) vers SentinelTools.
 
-**Total: 510 fonctionnalités — INTEGRATED: 444 — EXCLUDED (justifié): 66 — TODO: 0**
+**Total: 540 fonctionnalités — INTEGRATED: 464 — PARTIAL (sonde serveur remplacée par une analyse locale ou des commandes): 25 — EXCLUDED (justifié): 51 — TODO: 0**
 
 | Source | Fonctionnalité source | Slug SentinelTools | Statut |
 |---|---|---|---|
@@ -244,106 +244,108 @@ Couverture fonctionnelle de chaque source (TechSentinel Toolbox / pdf.techsentin
 | browserytools | `yaml-json` | `yaml-json` | INTEGRATED |
 | browserytools | `zero-shot-classifier` | `-` | EXCLUDED: zero-shot classification needs an ML model — privacy-by-design |
 | browserytools | `zip` | `zip-tool` | INTEGRATED |
+| gensentinel | `memorable-passphrase` | `passphrase-generator` | INTEGRATED |
+| gensentinel | `password` | `password-generator` | INTEGRATED |
 | gensentinel | `alphanumeric-token` | `alphanumeric-token` | INTEGRATED |
+| gensentinel | `uuid-v4` | `uuid-generator` | INTEGRATED |
 | gensentinel | `api-key` | `api-key-generator` | INTEGRATED |
-| gensentinel | `django-secret-key` | `django-secret-key` | INTEGRATED |
 | gensentinel | `hex-key` | `hex-key-generator` | INTEGRATED |
 | gensentinel | `jwt-secret` | `jwt-secret-generator` | INTEGRATED |
-| gensentinel | `memorable-passphrase` | `passphrase-generator` | INTEGRATED |
+| gensentinel | `django-secret-key` | `django-secret-key` | INTEGRATED |
 | gensentinel | `mongodb-objectid` | `mongodb-objectid` | INTEGRATED |
-| gensentinel | `uuid-v4` | `uuid-generator` | INTEGRATED |
 | gensentinel | `wifi-password` | `wifi-password-generator` | INTEGRATED |
-| networking-toolbox | `cidr` | `cidr-summarize` | INTEGRATED |
-| networking-toolbox | `cidr/alignment` | `cidr-summarize` | INTEGRATED |
+| gensentinel | thèmes Terminal et Cyberpunk, raccourci `R` | `-` | EXCLUDED: hors du design system ; raccourci à une lettre contraire à WCAG 2.1.4 |
+| networking-toolbox | `cidr` | `/network/` | INTEGRATED |
+| networking-toolbox | `cidr/alignment` | `cidr-alignment` | INTEGRATED |
 | networking-toolbox | `cidr/allocator` | `cidr-allocator` | INTEGRATED |
 | networking-toolbox | `cidr/compare` | `cidr-compare` | INTEGRATED |
-| networking-toolbox | `cidr/deaggregate` | `cidr-union` | INTEGRATED |
+| networking-toolbox | `cidr/deaggregate` | `cidr-deaggregate` | INTEGRATED |
 | networking-toolbox | `cidr/gaps` | `cidr-gaps` | INTEGRATED |
 | networking-toolbox | `cidr/mask-converter` | `cidr-mask-converter` | INTEGRATED |
 | networking-toolbox | `cidr/mask-converter/cidr-to-subnet-mask` | `cidr-mask-converter` | INTEGRATED |
 | networking-toolbox | `cidr/mask-converter/subnet-mask-to-cidr` | `cidr-mask-converter` | INTEGRATED |
 | networking-toolbox | `cidr/next-available` | `cidr-next-available` | INTEGRATED |
 | networking-toolbox | `cidr/range-to-cidr` | `ip-range-to-cidrs` | INTEGRATED |
-| networking-toolbox | `cidr/set-operations` | `cidr-union` | INTEGRATED |
+| networking-toolbox | `cidr/set-operations` | `cidr-overlap` | INTEGRATED |
 | networking-toolbox | `cidr/set-operations/contains` | `cidr-contains` | INTEGRATED |
 | networking-toolbox | `cidr/set-operations/diff` | `cidr-diff` | INTEGRATED |
 | networking-toolbox | `cidr/set-operations/overlap` | `cidr-overlap` | INTEGRATED |
 | networking-toolbox | `cidr/split` | `cidr-splitter` | INTEGRATED |
 | networking-toolbox | `cidr/summarize` | `cidr-summarize` | INTEGRATED |
 | networking-toolbox | `cidr/wildcard-mask` | `cidr-wildcard` | INTEGRATED |
-| networking-toolbox | `dhcp` | `dhcp-option-encoder` | INTEGRATED |
+| networking-toolbox | `dhcp` | `/network/` | INTEGRATED |
 | networking-toolbox | `dhcp/calculators/lease-time` | `dhcp-lease` | INTEGRATED |
 | networking-toolbox | `dhcp/kea-isc-snippets` | `dhcp-snippets` | INTEGRATED |
-| networking-toolbox | `dhcp/tools/fingerprinting` | `-` | EXCLUDED: DHCP fingerprint DB — needs external DB |
+| networking-toolbox | `dhcp/tools/fingerprinting` | `dhcp-fingerprint` | INTEGRATED |
 | networking-toolbox | `dhcp/v4/options/freeform-tlv` | `dhcp-option-encoder` | INTEGRATED |
 | networking-toolbox | `dhcp/v4/options/option119-domain-search` | `dhcp-option-encoder` | INTEGRATED |
 | networking-toolbox | `dhcp/v4/options/option121-classless-routes` | `dhcp-option-encoder` | INTEGRATED |
 | networking-toolbox | `dhcp/v4/options/option150-tftp-server` | `dhcp-option-encoder` | INTEGRATED |
 | networking-toolbox | `dhcp/v4/options/option3-default-gateway` | `dhcp-option-encoder` | INTEGRATED |
-| networking-toolbox | `dhcp/v4/options/option43-vendor-specific` | `dhcp-option-encoder` | INTEGRATED |
+| networking-toolbox | `dhcp/v4/options/option43-vendor-specific` | `dhcp-option-43` | INTEGRATED |
 | networking-toolbox | `dhcp/v4/options/option51-lease-time` | `dhcp-option-encoder` | INTEGRATED |
-| networking-toolbox | `dhcp/v4/options/option60-vendor-class` | `dhcp-option-encoder` | INTEGRATED |
+| networking-toolbox | `dhcp/v4/options/option60-vendor-class` | `dhcp-option-43` | INTEGRATED |
 | networking-toolbox | `dhcp/v4/options/option61-clientid` | `dhcp-option-encoder` | INTEGRATED |
 | networking-toolbox | `dhcp/v4/options/option82-relay-agent` | `dhcp-option-encoder` | INTEGRATED |
 | networking-toolbox | `dhcp/v4/options/options6-15-dns` | `dhcp-option-encoder` | INTEGRATED |
-| networking-toolbox | `dhcp/v4/options/pxe-boot-profile` | `dhcp-option-encoder` | INTEGRATED |
+| networking-toolbox | `dhcp/v4/options/pxe-boot-profile` | `dhcp-pxe-profile` | INTEGRATED |
 | networking-toolbox | `dhcp/v6/identity/duid-generator` | `dhcpv6-duid` | INTEGRATED |
 | networking-toolbox | `dhcp/v6/identity/iaid-calculator` | `dhcpv6-iaid` | INTEGRATED |
-| networking-toolbox | `dhcp/v6/options/option23-24-dns` | `dhcpv6-duid` | INTEGRATED |
-| networking-toolbox | `dhcp/v6/options/option25-prefix-delegation` | `dhcpv6-duid` | INTEGRATED |
-| networking-toolbox | `dhcp/v6/options/option39-fqdn` | `dhcpv6-duid` | INTEGRATED |
-| networking-toolbox | `diagnostics` | `dns-lookup` | INTEGRATED |
+| networking-toolbox | `dhcp/v6/options/option23-24-dns` | `dhcpv6-options` | INTEGRATED |
+| networking-toolbox | `dhcp/v6/options/option25-prefix-delegation` | `dhcpv6-options` | INTEGRATED |
+| networking-toolbox | `dhcp/v6/options/option39-fqdn` | `dhcpv6-options` | INTEGRATED |
+| networking-toolbox | `diagnostics` | `/network/` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns` | `dns-lookup` | INTEGRATED |
-| networking-toolbox | `diagnostics/dns/axfr-tester` | `-` | EXCLUDED: AXFR needs raw TCP to authoritative NS — impossible in browser |
+| networking-toolbox | `diagnostics/dns/axfr-tester` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
 | networking-toolbox | `diagnostics/dns/blacklist-checker` | `dnsbl-check` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns/caa-effective` | `dns-caa-check` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns/dmarc-check` | `dns-dmarc-check` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns/dnssec-adflag` | `dns-dnssec-check` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns/dnssec-validation-chain` | `dns-dnssec-check` | INTEGRATED |
-| networking-toolbox | `diagnostics/dns/glue-check` | `dns-lookup` | INTEGRATED |
+| networking-toolbox | `diagnostics/dns/glue-check` | `dns-delegation-check` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns/lookup` | `dns-lookup` | INTEGRATED |
-| networking-toolbox | `diagnostics/dns/ns-soa-check` | `dns-lookup` | INTEGRATED |
+| networking-toolbox | `diagnostics/dns/ns-soa-check` | `dns-delegation-check` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns/propagation` | `dns-propagation` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns/query-performance` | `dns-query-performance` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns/reverse-lookup` | `dns-reverse-lookup` | INTEGRATED |
-| networking-toolbox | `diagnostics/dns/soa-serial` | `dns-lookup` | INTEGRATED |
+| networking-toolbox | `diagnostics/dns/soa-serial` | `dns-delegation-check` | INTEGRATED |
 | networking-toolbox | `diagnostics/dns/spf-evaluator` | `dns-spf-check` | INTEGRATED |
-| networking-toolbox | `diagnostics/dns/spf-flatten` | `spf-builder` | INTEGRATED |
-| networking-toolbox | `diagnostics/dns/trace` | `dns-propagation` | INTEGRATED |
+| networking-toolbox | `diagnostics/dns/spf-flatten` | `spf-flatten` | INTEGRATED |
+| networking-toolbox | `diagnostics/dns/trace` | `dns-delegation-check` | PARTIAL: chaîne de délégation via résolveur DoH, pas d’interrogation directe des serveurs racine |
 | networking-toolbox | `diagnostics/email/dmarc-check` | `dns-dmarc-check` | INTEGRATED |
-| networking-toolbox | `diagnostics/email/greylist-tester` | `-` | EXCLUDED: greylisting probe needs SMTP connection — impossible in browser |
-| networking-toolbox | `diagnostics/email/mail-tls-check` | `-` | EXCLUDED: STARTTLS probe needs raw TCP — impossible in browser |
+| networking-toolbox | `diagnostics/email/greylist-tester` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/email/mail-tls-check` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
 | networking-toolbox | `diagnostics/email/mx-health` | `dns-mx-health` | INTEGRATED |
 | networking-toolbox | `diagnostics/email/spf-check` | `dns-spf-check` | INTEGRATED |
-| networking-toolbox | `diagnostics/http/compression` | `http-headers-reference` | INTEGRATED |
-| networking-toolbox | `diagnostics/http/cookie-security` | `http-headers-reference` | INTEGRATED |
-| networking-toolbox | `diagnostics/http/cors-check` | `http-headers-reference` | INTEGRATED |
-| networking-toolbox | `diagnostics/http/headers` | `http-headers-reference` | INTEGRATED |
-| networking-toolbox | `diagnostics/http/perf` | `http-client` | INTEGRATED |
-| networking-toolbox | `diagnostics/http/redirect-trace` | `http-client` | INTEGRATED |
-| networking-toolbox | `diagnostics/http/security` | `http-headers-reference` | INTEGRATED |
-| networking-toolbox | `diagnostics/network/asn-geo-lookup` | `-` | EXCLUDED: needs RDAP/WHOIS external API |
-| networking-toolbox | `diagnostics/network/bgp-route-lookup` | `-` | EXCLUDED: needs BGP looking glass API |
-| networking-toolbox | `diagnostics/network/http-ping` | `http-client` | INTEGRATED |
-| networking-toolbox | `diagnostics/network/ipv6-connectivity-checker` | `-` | EXCLUDED: needs raw ICMPv6 — impossible in browser |
-| networking-toolbox | `diagnostics/network/tcp-port-check` | `-` | EXCLUDED: raw TCP scan impossible in browser sandbox |
-| networking-toolbox | `diagnostics/rdap/asn` | `-` | EXCLUDED: RDAP external API |
-| networking-toolbox | `diagnostics/rdap/domain` | `-` | EXCLUDED: RDAP external API |
-| networking-toolbox | `diagnostics/rdap/ip` | `-` | EXCLUDED: RDAP external API |
-| networking-toolbox | `diagnostics/tls/alpn` | `-` | EXCLUDED: TLS details not exposed to browsers |
-| networking-toolbox | `diagnostics/tls/banner` | `-` | EXCLUDED: raw TLS not accessible from browser |
-| networking-toolbox | `diagnostics/tls/certificate` | `-` | EXCLUDED: cert chain not exposed to fetch(); DoH AD flag covers validation |
-| networking-toolbox | `diagnostics/tls/cipher-presets` | `-` | EXCLUDED: covered by http-headers-reference |
-| networking-toolbox | `diagnostics/tls/ct-log-search` | `-` | EXCLUDED: CT log external API |
-| networking-toolbox | `diagnostics/tls/handshake-analyzer` | `-` | EXCLUDED: raw TLS handshake not accessible from browser |
-| networking-toolbox | `diagnostics/tls/ocsp-stapling` | `-` | EXCLUDED: OCSP stapling not exposed to fetch() |
-| networking-toolbox | `diagnostics/tls/versions` | `-` | EXCLUDED: TLS version not exposed to fetch() |
-| networking-toolbox | `dns` | `dns-record-generator` | INTEGRATED |
-| networking-toolbox | `dns/dnssec/cds-cdnskey-builder` | `dnssec-ds` | INTEGRATED |
+| networking-toolbox | `diagnostics/http/compression` | `http-headers-analyzer` | PARTIAL: analyse locale d’une réponse collée ; la requête elle-même exige un serveur |
+| networking-toolbox | `diagnostics/http/cookie-security` | `http-headers-analyzer` | PARTIAL: analyse locale d’une réponse collée ; la requête elle-même exige un serveur |
+| networking-toolbox | `diagnostics/http/cors-check` | `http-headers-analyzer` | PARTIAL: analyse locale d’une réponse collée ; la requête elle-même exige un serveur |
+| networking-toolbox | `diagnostics/http/headers` | `http-headers-analyzer` | PARTIAL: analyse locale d’une réponse collée ; la requête elle-même exige un serveur |
+| networking-toolbox | `diagnostics/http/perf` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/http/redirect-trace` | `http-headers-analyzer` | PARTIAL: analyse locale d’une réponse collée ; la requête elle-même exige un serveur |
+| networking-toolbox | `diagnostics/http/security` | `http-headers-analyzer` | PARTIAL: analyse locale d’une réponse collée ; la requête elle-même exige un serveur |
+| networking-toolbox | `diagnostics/network/asn-geo-lookup` | `asn-lookup` | INTEGRATED |
+| networking-toolbox | `diagnostics/network/bgp-route-lookup` | `asn-lookup` | INTEGRATED |
+| networking-toolbox | `diagnostics/network/http-ping` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/network/ipv6-connectivity-checker` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/network/tcp-port-check` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/rdap/asn` | `asn-lookup` | PARTIAL: AS, préfixe, registre, pays et date via DNS ; pas les contacts RDAP |
+| networking-toolbox | `diagnostics/rdap/domain` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/rdap/ip` | `asn-lookup` | PARTIAL: AS, préfixe, registre, pays et date via DNS ; pas les contacts RDAP |
+| networking-toolbox | `diagnostics/tls/alpn` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/tls/banner` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/tls/certificate` | `certificate-decoder` | PARTIAL: analyse locale d’une réponse collée ; la requête elle-même exige un serveur |
+| networking-toolbox | `diagnostics/tls/cipher-presets` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/tls/ct-log-search` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/tls/handshake-analyzer` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/tls/ocsp-stapling` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `diagnostics/tls/versions` | `network-command-builder` | PARTIAL: réalisé hors navigateur : commandes fournies (`curl`, `openssl`, `dig`, `nmap`…) |
+| networking-toolbox | `dns` | `/network/` | INTEGRATED |
+| networking-toolbox | `dns/dnssec/cds-cdnskey-builder` | `dnssec-cds-cdnskey` | INTEGRATED |
 | networking-toolbox | `dns/dnssec/dnskey-tag` | `dnssec-dnskey-tag` | INTEGRATED |
 | networking-toolbox | `dns/dnssec/ds-generator` | `dnssec-ds` | INTEGRATED |
 | networking-toolbox | `dns/dnssec/nsec3-hash` | `dnssec-nsec3` | INTEGRATED |
-| networking-toolbox | `dns/dnssec/rrsig-planner` | `dns-record-generator` | INTEGRATED |
+| networking-toolbox | `dns/dnssec/rrsig-planner` | `dnssec-rrsig-planner` | INTEGRATED |
 | networking-toolbox | `dns/edns-size-estimator` | `dns-edns-size` | INTEGRATED |
 | networking-toolbox | `dns/generators` | `dns-record-generator` | INTEGRATED |
 | networking-toolbox | `dns/generators/a-aaaa-bulk` | `dns-bulk-a-aaaa` | INTEGRATED |
@@ -359,23 +361,23 @@ Couverture fonctionnelle de chaque source (TechSentinel Toolbox / pdf.techsentin
 | networking-toolbox | `dns/generators/rp-builder` | `dns-record-generator` | INTEGRATED |
 | networking-toolbox | `dns/generators/spf-builder` | `spf-builder` | INTEGRATED |
 | networking-toolbox | `dns/generators/srv-builder` | `dns-record-generator` | INTEGRATED |
-| networking-toolbox | `dns/generators/sshfp-generator` | `dns-record-generator` | INTEGRATED |
+| networking-toolbox | `dns/generators/sshfp-generator` | `sshfp-generator` | INTEGRATED |
 | networking-toolbox | `dns/generators/svcb-https-builder` | `dns-record-generator` | INTEGRATED |
-| networking-toolbox | `dns/generators/tlsa-generator` | `dns-record-generator` | INTEGRATED |
+| networking-toolbox | `dns/generators/tlsa-generator` | `tlsa-generator` | INTEGRATED |
 | networking-toolbox | `dns/generators/txt-escape` | `dns-txt-escape` | INTEGRATED |
 | networking-toolbox | `dns/label-normalizer` | `dns-label-normalizer` | INTEGRATED |
 | networking-toolbox | `dns/record-validator` | `dns-record-validator` | INTEGRATED |
 | networking-toolbox | `dns/reverse/ptr-generator` | `reverse-zone` | INTEGRATED |
-| networking-toolbox | `dns/reverse/ptr-sweep-planner` | `ip-enumerate` | INTEGRATED |
+| networking-toolbox | `dns/reverse/ptr-sweep-planner` | `ptr-coverage-planner` | INTEGRATED |
 | networking-toolbox | `dns/reverse/reverse-zones` | `reverse-zone` | INTEGRATED |
 | networking-toolbox | `dns/reverse/zone-generator` | `reverse-zone` | INTEGRATED |
 | networking-toolbox | `dns/ttl-calculator` | `dns-ttl` | INTEGRATED |
-| networking-toolbox | `dns/zone` | `dns-zone-stats` | INTEGRATED |
+| networking-toolbox | `dns/zone` | `dns-zone-linter` | INTEGRATED |
 | networking-toolbox | `dns/zone/diff` | `dns-zone-diff` | INTEGRATED |
 | networking-toolbox | `dns/zone/linter` | `dns-zone-linter` | INTEGRATED |
-| networking-toolbox | `dns/zone/name-length-checker` | `dns-label-normalizer` | INTEGRATED |
+| networking-toolbox | `dns/zone/name-length-checker` | `dns-zone-linter` | INTEGRATED |
 | networking-toolbox | `dns/zone/stats` | `dns-zone-stats` | INTEGRATED |
-| networking-toolbox | `ip-address-convertor` | `ip-representations` | INTEGRATED |
+| networking-toolbox | `ip-address-convertor` | `/network/` | INTEGRATED |
 | networking-toolbox | `ip-address-convertor/distance` | `ip-distance` | INTEGRATED |
 | networking-toolbox | `ip-address-convertor/enumerate` | `ip-enumerate` | INTEGRATED |
 | networking-toolbox | `ip-address-convertor/eui64` | `eui64-from-mac` | INTEGRATED |
@@ -395,12 +397,40 @@ Couverture fonctionnelle de chaque source (TechSentinel Toolbox / pdf.techsentin
 | networking-toolbox | `ip-address-convertor/representations` | `ip-representations` | INTEGRATED |
 | networking-toolbox | `ip-address-convertor/ula-generator` | `ula-generator` | INTEGRATED |
 | networking-toolbox | `ip-address-convertor/validator` | `ip-validator` | INTEGRATED |
-| networking-toolbox | `subnetting` | `ipv4-subnet-calculator` | INTEGRATED |
+| networking-toolbox | `reference` | `/network/` | INTEGRATED |
+| networking-toolbox | `reference/arp-vs-ndp` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/asn` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/cgnat` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/cidr` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/common-subnets` | `cidr-cheatsheet` | INTEGRATED |
+| networking-toolbox | `reference/icmp` | `icmp-reference` | INTEGRATED |
+| networking-toolbox | `reference/ipv6-address-types` | `ip-ranges-reference` | INTEGRATED |
+| networking-toolbox | `reference/ipv6-embedded-ipv4` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/ipv6-prefix-lengths` | `cidr-cheatsheet` | INTEGRATED |
+| networking-toolbox | `reference/ipv6-privacy-addresses` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/link-local-apipa` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/mtu-mss` | `mtu-mss-calculator` | INTEGRATED |
+| networking-toolbox | `reference/multicast` | `multicast-reference` | INTEGRATED |
+| networking-toolbox | `reference/network-classes` | `ip-ranges-reference` | INTEGRATED |
+| networking-toolbox | `reference/ports` | `port-reference` | INTEGRATED |
+| networking-toolbox | `reference/private-vs-public-ip` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/reserved-ranges` | `ip-ranges-reference` | INTEGRATED |
+| networking-toolbox | `reference/reverse-dns` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/reverse-zones` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/special-use-ipv4` | `ip-ranges-reference` | INTEGRATED |
+| networking-toolbox | `reference/supernetting` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/vlsm` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `reference/wildcard-masks` | `network-concepts` | INTEGRATED |
+| networking-toolbox | `subnetting` | `/network/` | INTEGRATED |
 | networking-toolbox | `subnetting/ipv4-subnet-calculator` | `ipv4-subnet-calculator` | INTEGRATED |
 | networking-toolbox | `subnetting/ipv6-subnet-calculator` | `ipv6-subnet-calculator` | INTEGRATED |
 | networking-toolbox | `subnetting/planner` | `subnet-planner` | INTEGRATED |
 | networking-toolbox | `subnetting/supernet-calculator` | `supernet-calculator` | INTEGRATED |
 | networking-toolbox | `subnetting/vlsm-calculator` | `vlsm-calculator` | INTEGRATED |
+| networking-toolbox | mode hors ligne (service worker) | `sw.js` | INTEGRATED |
+| networking-toolbox | API HTTP de calcul (`/api/*`, `swagger.yaml`) | `-` | EXCLUDED: exige un serveur ; SentinelTools est un export statique |
+| networking-toolbox | recherche constructeur par MAC (`/api/internal/mac-lookup`) | `-` | EXCLUDED: exige une API externe |
+| networking-toolbox | CSS personnalisé, thèmes multiples, dispositions d’accueil | `-` | EXCLUDED: hors du design system |
 | tools-src | `arithmetic-sequence` | `arithmetic-sequence` | INTEGRATED |
 | tools-src | `audio` | `-` | EXCLUDED: container page |
 | tools-src | `audio-converter` | `audio-converter` | INTEGRATED |

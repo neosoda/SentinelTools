@@ -8,7 +8,7 @@ export function selectEngineKey(tool: Pick<ToolDef, 'slug' | 'primaryCategory'>,
   if (simple[s]) return 'SimpleEngine';
   if (pdf[s]) return 'PdfSimpleEngine';
 
-  if (tool.primaryCategory === 'network' || s.startsWith('cidr-') || s.startsWith('ipv') || s.startsWith('dns') || s.startsWith('dhcp') || s === 'subnet-calculator' || s === 'ip-converter' || s === 'ip-range-to-cidr' || s === 'eui64-from-mac' || s === 'mac-formats' || s === 'reverse-zone' || s === 'random-ip' || s === 'ip-enumerate' || s === 'nth-ip' || s === 'ip-distance' || s === 'ip-validator' || s === 'ip-regex' || s === 'ip-representations' || s === 'ula-generator' || s === 'solicited-node' || s === 'nat64-address' || s === 'teredo-info' || s === 'vlsm-calculator' || s === 'supernet-calculator' || s === 'subnet-planner') {
+  if (tool.primaryCategory === 'network' || s === 'cidr-splitter') {
     return 'NetworkEngine';
   }
 
@@ -58,9 +58,6 @@ export function selectEngineKey(tool: Pick<ToolDef, 'slug' | 'primaryCategory'>,
       'passphrase-generator',
       'pin-generator',
       'random-string',
-      'random-hex',
-      'random-base64',
-      'secret-generator',
       'text-redactor',
       'encrypt-text',
       'decrypt-text',

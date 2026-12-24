@@ -1,33 +1,20 @@
 'use client';
 
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Copy, Check, Dices, Play } from 'lucide-react';
 import type { ToolEngineProps } from '../ToolShell';
 import * as N from '@/lib/network';
+import { doh } from '@/lib/dnsdiag';
+import { parseIp, ptrName } from '@/lib/ipset';
 import { useLang } from '@/lib/LangContext';
-
-type Val = Record<string, string>;
-type Row = [string, string];
-interface Out { rows?: Row[]; text?: string; error?: string }
-interface Field {
-  id: string;
-  label: string;
-  def?: string;
-  ph?: string;
-  type?: 'text' | 'number' | 'textarea' | 'select';
-  options?: string[];
-}
-interface Spec {
-  fields: Field[];
-  run: (v: Val) => Out | Promise<Out>;
-  textAreaRows?: number;
-}
+import { netLabel } from '@/lib/netLabels';
+import { NETWORK_SPECS_EXTRA, type Out, type Row, type Spec, type Val } from './networkSpecsExtra';
 
 const err = (m: string): Out => ({ error: m });
 
 export const SPECS: Record<string, Spec> = {
   'ipv4-subnet-calculator': {
-    fields: [{ id: 'cidr', label: 'CIDR block', def: '192.168.1.0/24', ph: '10.0.0.0/8' }],
+    fields: [{ id: 'cidr', label: 'CIDR block, or IP and mask', def: '192.168.1.0/24', ph: '10.0.0.0/8, 10.0.0.0 255.0.0.0' }],
     run: (v) => {
       const i = N.cidrInfo(v.cidr);
       if (!i) return err('Enter a valid IPv4 CIDR, e.g. 192.168.1.0/24');
@@ -50,20 +37,6 @@ export const SPECS: Record<string, Spec> = {
         ['Network', i.network], ['Prefix length', `/${i.prefix}`],
         ['Range start', i.rangeStart], ['Range end', i.rangeEnd], ['Total addresses', i.total],
       ] };
-    },
-  },
-  'supernet-calculator': {
-    fields: [{ id: 'list', label: 'CIDR blocks (one per line)', type: 'textarea', def: '192.168.0.0/24\n192.168.1.0/24\n192.168.2.0/24\n192.168.3.0/24' }],
-    run: (v) => {
-      const cidrs = v.list.split('\n').map((s) => s.trim()).filter(Boolean);
-      const ranges: [number, number][] = [];
-      for (const c of cidrs) {
-        const p = N.parseCidr(c);
-        if (!p) return err(`Invalid CIDR: ${c}`);
-        ranges.push(N.cidrToRange(p.ip, p.prefix));
-      }
-      const merged = N.normalizeRanges(ranges);
-      return { text: merged.flatMap(([s, e]) => N.rangeToCidrs(s, e)).join('\n'), rows: [['Blocks in', String(cidrs.length)], ['Merged ranges', String(merged.length)]] };
     },
   },
   'vlsm-calculator': {
@@ -95,132 +68,6 @@ export const SPECS: Record<string, Spec> = {
         text: res.map((r) => `${r.cidr.padEnd(20)} hosts=${r.hosts}`).join('\n'),
         rows: [['Subnets', String(res.length)], ['Addresses used', `${used} / ${total}`], ['Utilization', `${Math.round((used / total) * 100)}%`]],
       };
-    },
-  },
-  'cidr-summarize': {
-    fields: [{ id: 'cidr', label: 'CIDR', def: '172.16.0.0/12' }],
-    run: (v) => {
-      const i = N.cidrInfo(v.cidr);
-      if (!i) return err('Invalid CIDR');
-      return { text: `${i.cidrNotation}  network ${i.network}  broadcast ${i.broadcast}  hosts ${i.firstHost} - ${i.lastHost}  mask ${i.netmask}  wildcard ${i.wildcard}  usable ${i.usableHosts}` };
-    },
-  },
-  'cidr-compare': {
-    fields: [{ id: 'a', label: 'CIDR A', def: '10.0.0.0/8' }, { id: 'b', label: 'CIDR B', def: '10.1.0.0/16' }],
-    run: (v) => {
-      const pa = N.parseCidr(v.a), pb = N.parseCidr(v.b);
-      if (!pa || !pb) return err('Invalid CIDR');
-      const ra = N.cidrToRange(pa.ip, pa.prefix), rb = N.cidrToRange(pb.ip, pb.prefix);
-      const sa = ra[1] - ra[0] + 1, sb = rb[1] - rb[0] + 1;
-      let rel = 'disjoint';
-      if (N.rangeContains(ra, rb)) rel = 'A contains B';
-      else if (N.rangeContains(rb, ra)) rel = 'B contains A';
-      else if (N.rangesIntersect([ra], [rb]).length) rel = 'partially overlapping';
-      return { rows: [['A size', String(sa)], ['B size', String(sb)], ['Larger', sa > sb ? 'A' : sa < sb ? 'B' : 'equal'], ['Relationship', rel]] };
-    },
-  },
-  'cidr-contains': {
-    fields: [{ id: 'a', label: 'CIDR', def: '192.168.0.0/16' }, { id: 'b', label: 'IP or CIDR to test', def: '192.168.5.10' }],
-    run: (v) => {
-      const pa = N.parseCidr(v.a);
-      if (!pa) return err('Invalid CIDR');
-      const ra = N.cidrToRange(pa.ip, pa.prefix);
-      const pb = N.parseCidr(v.b);
-      let inside: boolean, label: string;
-      if (pb) {
-        const rb = N.cidrToRange(pb.ip, pb.prefix);
-        inside = N.rangeContains(ra, rb); label = v.b;
-      } else {
-        const ip = N.parseIPv4(v.b);
-        if (ip === null) return err('Second value must be an IP or CIDR');
-        inside = ip >= ra[0] && ip <= ra[1]; label = N.intToIPv4(ip);
-      }
-      return { rows: [['Container', `${N.intToIPv4(ra[0])}/${pa.prefix}`], ['Value', label], ['Contained', inside ? 'YES' : 'NO']] };
-    },
-  },
-  'cidr-overlap': {
-    fields: [{ id: 'a', label: 'CIDR A', def: '10.0.0.0/24' }, { id: 'b', label: 'CIDR B', def: '10.0.0.128/25' }],
-    run: (v) => {
-      const pa = N.parseCidr(v.a), pb = N.parseCidr(v.b);
-      if (!pa || !pb) return err('Invalid CIDR');
-      const inter = N.rangesIntersect([N.cidrToRange(pa.ip, pa.prefix)], [N.cidrToRange(pb.ip, pb.prefix)]);
-      if (!inter.length) return { rows: [['Overlap', 'none']] };
-      const [s, e] = inter[0];
-      return { rows: [['Overlap', 'YES'], ['Shared range', `${N.intToIPv4(s)} - ${N.intToIPv4(e)}`], ['Shared addresses', String(e - s + 1)], ['Shared CIDRs', N.rangeToCidrs(s, e).join(', ')]] };
-    },
-  },
-  'cidr-diff': {
-    fields: [{ id: 'a', label: 'From (CIDR list, one per line)', type: 'textarea', def: '10.0.0.0/24' }, { id: 'b', label: 'Subtract (CIDR list, one per line)', type: 'textarea', def: '10.0.0.128/25' }],
-    run: (v) => {
-      const toRanges = (s: string) => {
-        const out: [number, number][] = [];
-        for (const line of s.split('\n').map((x) => x.trim()).filter(Boolean)) {
-          const p = N.parseCidr(line);
-          if (!p) return null;
-          out.push(N.cidrToRange(p.ip, p.prefix));
-        }
-        return out;
-      };
-      const A = toRanges(v.a), B = toRanges(v.b);
-      if (!A || !B) return err('Invalid CIDR in list');
-      const d = N.rangesDiff(A, B);
-      return { text: d.flatMap(([s, e]) => N.rangeToCidrs(s, e)).join('\n') || '(empty)', rows: [['Resulting blocks', String(d.length)]] };
-    },
-  },
-  'cidr-union': {
-    fields: [{ id: 'list', label: 'CIDR list (one per line)', type: 'textarea', def: '192.168.0.0/25\n192.168.0.128/25\n10.0.0.0/8' }],
-    run: (v) => {
-      const ranges: [number, number][] = [];
-      for (const line of v.list.split('\n').map((x) => x.trim()).filter(Boolean)) {
-        const p = N.parseCidr(line);
-        if (!p) return err(`Invalid CIDR: ${line}`);
-        ranges.push(N.cidrToRange(p.ip, p.prefix));
-      }
-      const u = N.rangesUnion([], ranges);
-      return { text: u.flatMap(([s, e]) => N.rangeToCidrs(s, e)).join('\n'), rows: [['Input blocks', String(ranges.length)], ['Minimal covering CIDRs', String(u.flatMap(([s, e]) => N.rangeToCidrs(s, e)).length)]] };
-    },
-  },
-  'cidr-gaps': {
-    fields: [{ id: 'list', label: 'CIDR list (one per line)', type: 'textarea', def: '10.0.0.0/24\n10.0.2.0/24\n10.0.4.0/24' }],
-    run: (v) => {
-      const ranges: [number, number][] = [];
-      for (const line of v.list.split('\n').map((x) => x.trim()).filter(Boolean)) {
-        const p = N.parseCidr(line);
-        if (!p) return err(`Invalid CIDR: ${line}`);
-        ranges.push(N.cidrToRange(p.ip, p.prefix));
-      }
-      const g = N.rangesGaps(ranges);
-      return { text: g.map(([s, e]) => `${N.intToIPv4(s)} - ${N.intToIPv4(e)}  (${N.rangeToCidrs(s, e).join(', ')})`).join('\n') || '(no gaps)', rows: [['Gaps found', String(g.length)]] };
-    },
-  },
-  'cidr-allocator': {
-    fields: [
-      { id: 'pool', label: 'Pool CIDR', def: '10.10.0.0/22' },
-      { id: 'prefix', label: 'Subnet prefix to allocate', type: 'number', def: '26' },
-      { id: 'count', label: 'How many', type: 'number', def: '4' },
-    ],
-    run: (v) => {
-      const p = N.parseCidr(v.pool);
-      const prefix = parseInt(v.prefix, 10);
-      const count = Math.min(256, parseInt(v.count, 10) || 1);
-      if (!p || !(prefix > p.prefix && prefix <= 32) || !(count >= 1)) return err('Check pool, prefix (must be larger than pool prefix) and count');
-      const split = N.splitCidr(v.pool, count);
-      if (!split) return err('Cannot split into that many subnets');
-      return { text: split.map((c, i) => `#${i + 1}  ${c}  (${N.cidrInfo(c)?.usableHosts} usable)`).join('\n') };
-    },
-  },
-  'cidr-next-available': {
-    fields: [
-      { id: 'cidr', label: 'CIDR', def: '192.168.1.0/24' },
-      { id: 'used', label: 'Used addresses (comma/space separated)', type: 'textarea', def: '192.168.1.1, 192.168.1.2' },
-    ],
-    run: (v) => {
-      const p = N.parseCidr(v.cidr);
-      if (!p) return err('Invalid CIDR');
-      const [s, e] = N.cidrToRange(p.ip, p.prefix);
-      const used = new Set(v.used.split(/[,\s]+/).filter(Boolean).map((x) => N.parseIPv4(x)).filter((x): x is number => x !== null));
-      for (let i = s + 1; i < e; i++) if (!used.has(i >>> 0)) return { rows: [['Next available', N.intToIPv4(i >>> 0)]] };
-      return err('No free address in range');
     },
   },
   'cidr-mask-converter': {
@@ -255,15 +102,6 @@ export const SPECS: Record<string, Spec> = {
         ['Binary', N.bin32(wild)],
       ];
       return { rows };
-    },
-  },
-  'ip-range-to-cidrs': {
-    fields: [{ id: 'start', label: 'Start IP', def: '192.168.0.0' }, { id: 'end', label: 'End IP', def: '192.168.3.255' }],
-    run: (v) => {
-      const s = N.parseIPv4(v.start), e = N.parseIPv4(v.end);
-      if (s === null || e === null || s > e) return err('Invalid range');
-      const cidrs = N.rangeToCidrs(s, e);
-      return { text: cidrs.join('\n'), rows: [['CIDR blocks', String(cidrs.length)], ['Addresses covered', String(e - s + 1)]] };
     },
   },
   'ipv6-expand': {
@@ -329,28 +167,11 @@ export const SPECS: Record<string, Spec> = {
       return err('Address has no embedded IPv4 (not ::ffff:x.x.x.x nor 64:ff9b::/96)');
     },
   },
-  'eui64-from-mac': {
-    fields: [{ id: 'mac', label: 'MAC address', def: '00:1A:2B:3C:4D:5E' }],
-    run: (v) => {
-      const e = N.macToEUI64(v.mac);
-      return e ? { rows: [['EUI-64', e], ['Link-local IPv6', `fe80::${e.replace(/(..)(?=.)/g, '$1:')}`]] } : err('Invalid MAC address');
-    },
-  },
   'ipv6-link-local': {
     fields: [{ id: 'mac', label: 'MAC address', def: '00:1A:2B:3C:4D:5E' }],
     run: (v) => {
       const ll = N.eui64ToLinkLocal(v.mac);
       return ll ? { rows: [['Link-local address', ll]] } : err('Invalid MAC address');
-    },
-  },
-  'solicited-node': {
-    fields: [{ id: 'ip', label: 'IPv6 address', def: '2001:db8::1234:5678' }],
-    run: (v) => {
-      const x = N.parseIPv6(v.ip);
-      if (x === null) return err('Invalid IPv6');
-      const low24 = x & 0xffffffn;
-      const sn = `ff02::1:ff${((low24 >> 16n) & 0xffn).toString(16).padStart(2, '0')}:${low24.toString(16).padStart(6, '0')}`;
-      return { rows: [['Solicited-node multicast', sn]] };
     },
   },
   'nat64-address': {
@@ -360,54 +181,9 @@ export const SPECS: Record<string, Spec> = {
       return r ? { rows: [['NAT64 IPv6', r]] } : err('Invalid input');
     },
   },
-  'teredo-info': {
-    fields: [{ id: 'ip', label: 'Teredo IPv6 address', def: '2001:0000:4136:e378:8000:63bf:3f57:fdfc' }],
-    run: (v) => {
-      const x = N.parseIPv6(v.ip);
-      if (x === null) return err('Invalid IPv6');
-      const hex = N.ipv6ToExpanded(x);
-      const g = hex.split(':').map((h) => parseInt(h, 16));
-      const isTeredo = g[0] === 0x2001 && g[1] === 0x0000;
-      const not16 = (w: number) => 0xffff ^ w;
-      const serverV4 = `${(not16(g[2]) >> 8) & 255}.${not16(g[2]) & 255}.${(not16(g[3]) >> 8) & 255}.${not16(g[3]) & 255}`;
-      const clientV4 = `${(not16(g[5]) >> 8) & 255}.${not16(g[5]) & 255}.${(not16(g[6]) >> 8) & 255}.${not16(g[6]) & 255}`;
-      return { rows: [
-        ['Teredo prefix 2001:0000::/32', isTeredo ? 'YES' : 'NO'],
-        ['Server IPv4 (deobfuscated)', serverV4],
-        ['Client IPv4 (deobfuscated)', clientV4],
-        ['Client port (deobfuscated)', String(not16(g[4]))],
-      ] };
-    },
-  },
   'ula-generator': {
     fields: [],
     run: () => ({ rows: [['ULA (fd00::/8)', N.generateULA()]] }),
-  },
-  'random-ip': {
-    fields: [{ id: 'v', label: 'Version', type: 'select', options: ['ipv4', 'ipv6'], def: 'ipv4' }],
-    run: (v) => ({ rows: [['Random ' + v.v.toUpperCase(), v.v === 'ipv6' ? N.randomIPv6() : N.randomIPv4()] ] }),
-  },
-  'ip-enumerate': {
-    fields: [{ id: 'start', label: 'Start', def: '192.168.1.1' }, { id: 'end', label: 'End', def: '192.168.1.20' }, { id: 'limit', label: 'Max (cap)', type: 'number', def: '100' }],
-    run: (v) => {
-      const out = N.enumerateRange(v.start, v.end, Math.min(10000, parseInt(v.limit, 10) || 100));
-      if (!out) return err('Invalid range');
-      return { text: out.join('\n'), rows: [['Listed', `${out.length} addresses`]] };
-    },
-  },
-  'nth-ip': {
-    fields: [{ id: 'start', label: 'Base IP', def: '10.0.0.1' }, { id: 'n', label: 'N steps', type: 'number', def: '100' }],
-    run: (v) => {
-      const r = N.nthIp(v.start, parseInt(v.n, 10));
-      return r ? { rows: [['Result', r]] } : err('Invalid input');
-    },
-  },
-  'ip-distance': {
-    fields: [{ id: 'a', label: 'IP A', def: '10.0.0.1' }, { id: 'b', label: 'IP B', def: '10.0.3.1' }],
-    run: (v) => {
-      const d = N.ipDistance(v.a, v.b);
-      return d === null ? err('Invalid IPs') : { rows: [['Distance', String(d)], ['Direction', N.parseIPv4(v.a)! <= N.parseIPv4(v.b)! ? 'A ≤ B' : 'A > B']] };
-    },
   },
   'ip-validator': {
     fields: [{ id: 'v', label: 'Value', def: '2001:db8::/32', ph: 'IP, IPv6 or CIDR' }],
@@ -422,44 +198,11 @@ export const SPECS: Record<string, Spec> = {
       return { rows };
     },
   },
-  'ip-regex': {
-    fields: [{ id: 'kind', label: 'What to match', type: 'select', options: ['ipv4', 'ipv4-cidr'], def: 'ipv4' }],
-    run: (v) => {
-      const re = v.kind === 'ipv4' ? N.ipv4Regex() : `${N.ipv4Regex().slice(1, -1)}\\/(3[0-2]|[12]?\\d)`;
-      return { text: re, rows: [['Regex', re], ['Test in JS', `new RegExp("${re}").test("192.168.1.1")`]] };
-    },
-  },
-  'ip-representations': {
-    fields: [{ id: 'ip', label: 'IPv4 address', def: '192.168.1.1' }],
-    run: (v) => {
-      const r = N.ipRepresentations(v.ip);
-      return r ? { rows: r.map((x) => [x.label, x.value] as Row) } : err('Invalid IPv4');
-    },
-  },
   'mac-formats': {
     fields: [{ id: 'mac', label: 'MAC address', def: '00:1A:2B:3C:4D:5E' }],
     run: (v) => {
       const r = N.macFormats(v.mac);
       return r ? { rows: r.map((x) => [x.label, x.value] as Row) } : err('Invalid MAC address');
-    },
-  },
-  'dns-record-generator': {
-    fields: [
-      { id: 'kind', label: 'Record type', type: 'select', options: ['A', 'AAAA', 'CNAME', 'MX', 'NS', 'TXT', 'SRV', 'CAA', 'PTR', 'NAPTR', 'SPF', 'RP', 'SSHFP', 'TLSA', 'LOC', 'SVCB', 'HTTPS', 'DS'], def: 'A' },
-      { id: 'name', label: 'Owner name', def: 'www.example.com' },
-      { id: 'ttl', label: 'TTL', def: '3600' },
-      { id: 'value', label: 'Value / target', def: '203.0.113.10', ph: 'depends on record type' },
-      { id: 'priority', label: 'Priority (MX/SRV/CAA flags/SVCB)', def: '10' },
-      { id: 'extra', label: 'Extra (port for SRV, service/proto, tag for CAA…)', def: '', ph: 'optional' },
-    ],
-    run: (v) => {
-      const params: Record<string, string> = { name: v.name, ttl: v.ttl, value: v.value, priority: v.priority };
-      if (v.kind === 'SRV') { const [service, proto] = v.extra.split(/[,/\s]+/); params.service = service ?? 'sip'; params.proto = proto ?? 'tcp'; params.port = v.priority; params.target = v.value; }
-      if (v.kind === 'CAA') { params.flags = v.priority; params.tag = v.extra || 'issue'; }
-      if (v.kind === 'SVCB' || v.kind === 'HTTPS') { params.params = v.extra; params.target = v.value; }
-      if (v.kind === 'DS') { params.keytag = v.priority; params.digest = v.value; }
-      const r = N.buildDnsRecord(v.kind, params);
-      return r ? { text: r } : err('Could not build record — check fields for ' + v.kind);
     },
   },
   'dns-bulk-a-aaaa': {
@@ -494,62 +237,11 @@ export const SPECS: Record<string, Spec> = {
     ],
     run: (v) => ({ text: `_dmarc 3600 IN TXT "${N.buildDmarc(v.policy, parseInt(v.pct, 10) || 100, v.rua, undefined, v.sp || undefined)}"` }),
   },
-  'dkim-keygen': {
-    fields: [
-      { id: 'selector', label: 'Selector', def: 's1' },
-      { id: 'domain', label: 'Domain', def: 'example.com' },
-      { id: 'bits', label: 'Key size', type: 'select', options: ['1024', '2048'], def: '2048' },
-    ],
-    run: async (v) => {
-      try {
-        const kp = await crypto.subtle.generateKey({ name: 'RSASSA-PKCS1-v1_5', modulusLength: parseInt(v.bits, 10), publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, true, ['sign', 'verify']);
-        const spki = await crypto.subtle.exportKey('spki', kp.publicKey);
-        const b64 = btoa(String.fromCharCode(...new Uint8Array(spki))).replace(/-----[^-]+-----/g, '').replace(/\s/g, '');
-        return { text: `${v.selector}._domainkey.${v.domain} 3600 IN TXT "v=DKIM1; k=rsa; p=${b64}"\n\nPrivate key stays in this browser session only — export it now if you need it.` };
-      } catch { return err('WebCrypto unavailable'); }
-    },
-  },
-  'dnssec-ds': {
-    fields: [
-      { id: 'name', label: 'Owner name', def: 'example.com' },
-      { id: 'dnskey', label: 'DNSKEY rdata (flags proto alg key…)', type: 'textarea', def: '256 3 8 AwEAAcNEU67LJI5GEgF9QLNqNSUwQci7wGHX8eC6i9xMG8cQP1WOZZYY...' },
-      { id: 'dt', label: 'Digest type', type: 'select', options: ['2 (SHA-256)', '4 (SHA-384)'], def: '2 (SHA-256)' },
-    ],
-    run: async (v) => {
-      const dt = v.dt.startsWith('4') ? 4 : 2;
-      const tag = N.dnskeyTag(v.dnskey);
-      const digest = await N.dsDigest(v.name + ' ' + v.dnskey, dt as 2 | 4);
-      if (!digest) return err('Could not compute digest');
-      return { text: `${v.name} 3600 IN DS ${tag} 8 ${dt} ${digest}` };
-    },
-  },
-  'dnssec-nsec3': {
-    fields: [
-      { id: 'name', label: 'Name to hash', def: 'www.example.com' },
-      { id: 'salt', label: 'Salt (hex, or -)', def: '-' },
-      { id: 'iters', label: 'Iterations', type: 'number', def: '0' },
-    ],
-    run: async (v) => {
-      const h = await N.nsec3Hash(v.name, v.salt, parseInt(v.iters, 10) || 0);
-      return h ? { rows: [['NSEC3 hash (base32)', h + '.'], ['Algorithm', '1 (SHA-1)'], ['Iterations', v.iters], ['Salt', v.salt || '(none)']] } : err('Hash failed');
-    },
-  },
-  'dnssec-dnskey-tag': {
-    fields: [{ id: 'dnskey', label: 'DNSKEY rdata', type: 'textarea', def: '256 3 8 AwEAAcNEU67LJI5GEgF9QLNqNSUwQci7wGHX8eC6i9xMG8cQP1WOZZYY' }],
-    run: (v) => ({ rows: [['Key tag', String(N.dnskeyTag(v.dnskey))]] }),
-  },
   'dns-txt-escape': {
     fields: [{ id: 's', label: 'Text', type: 'textarea', def: 'v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAverylongkey...' }],
     run: (v) => {
       const chunks = N.txtEscape(v.s);
       return { text: chunks.join(' '), rows: [['Chunks', String(chunks.length)], ['Max chunk length', '255']] };
-    },
-  },
-  'idn-punycode': {
-    fields: [{ id: 'd', label: 'Domain', def: 'münchen.de' }],
-    run: (v) => {
-      const r = N.punycode(v.d);
-      return r ? { rows: [['ACE form', r]] } : err('Invalid domain');
     },
   },
   'dns-label-normalizer': {
@@ -585,20 +277,6 @@ export const SPECS: Record<string, Spec> = {
       return { rows: [['Type', type ?? '?'], ['Problems', problems.join('; ') || 'none — looks valid']] };
     },
   },
-  'reverse-zone': {
-    fields: [
-      { id: 'ip', label: 'IP address', def: '203.0.113.10' },
-      { id: 'v', label: 'Version', type: 'select', options: ['ipv4', 'ipv6'], def: 'ipv4' },
-    ],
-    run: (v) => {
-      if (v.v === 'ipv4') {
-        const z = N.reverseZoneIPv4(v.ip);
-        return z ? { rows: [['Zone', z + '.'], ['PTR name', `${N.parseIPv4(v.ip)! >>> 0 & 255}.${(N.parseIPv4(v.ip)! >>> 8) & 255}.${(N.parseIPv4(v.ip)! >>> 16) & 255}.in-addr.arpa`]] } : err('Invalid IPv4');
-      }
-      const z = N.reverseZoneIPv6(v.ip);
-      return z ? { rows: [['Zone', z + '.'], ['PTR name', z]] } : err('Invalid IPv6');
-    },
-  },
   'dns-ttl': {
     fields: [{ id: 'secs', label: 'Seconds', type: 'number', def: '86400' }],
     run: (v) => {
@@ -606,82 +284,6 @@ export const SPECS: Record<string, Spec> = {
       if (!Number.isFinite(s) || s < 0) return err('Enter seconds ≥ 0');
       const r100 = (n: number) => String(Math.round(n * 100) / 100);
       return { rows: [['Human', N.ttlHuman(s)], ['Seconds', String(s)], ['Minutes', r100(s / 60)], ['Hours', r100(s / 3600)], ['Days', r100(s / 86400)]] };
-    },
-  },
-  'dns-edns-size': {
-    fields: [],
-    run: () => ({ rows: [
-      ['IPv4 minimum (RFC 6891)', '512 bytes'], ['IPv6 minimum', '1280 bytes'],
-      ['Common safe EDNS0 size', '1232 bytes (avoids fragmentation)'], ['Recommended modern', '1400–1452 bytes'], ['DNSSEC with large keys', '4096 bytes'],
-    ] }),
-  },
-  'dns-zone-stats': {
-    fields: [{ id: 'zone', label: 'Zone file content', type: 'textarea', def: 'example.com. 3600 IN SOA ns1.example.com. admin.example.com. 2026010101 7200 3600 1209600 3600\nwww 3600 IN A 203.0.113.10\nmail 3600 IN A 203.0.113.20\n@ 3600 IN MX 10 mail' }],
-    run: (v) => {
-      const counts: Record<string, number> = {};
-      let lines = 0;
-      for (const line of v.zone.split('\n')) {
-        const t = line.trim();
-        if (!t || t.startsWith(';')) continue;
-        lines++;
-        const m = t.match(/\bIN\s+([A-Z0-9]+)\b/i);
-        const type = m ? m[1].toUpperCase() : '(no IN type)';
-        counts[type] = (counts[type] ?? 0) + 1;
-      }
-      return { rows: [['Non-comment lines', String(lines)], ...Object.entries(counts).map(([k, c]) => [k as string, String(c)] as Row)] };
-    },
-  },
-  'dns-zone-diff': {
-    fields: [
-      { id: 'a', label: 'Zone A', type: 'textarea', def: 'www 3600 IN A 203.0.113.10\nmail 3600 IN A 203.0.113.20' },
-      { id: 'b', label: 'Zone B', type: 'textarea', def: 'www 3600 IN A 203.0.113.11\napi 3600 IN A 203.0.113.30' },
-    ],
-    run: (v) => {
-      const norm = (s: string) => new Set(s.split('\n').map((x) => x.trim()).filter(Boolean).map((x) => x.replace(/\s+/g, ' ')));
-      const A = norm(v.a), B = norm(v.b);
-      const onlyA = [...A].filter((x) => !B.has(x));
-      const onlyB = [...B].filter((x) => !A.has(x));
-      return { text: [...onlyA.map((x) => `- ${x}`), ...onlyB.map((x) => `+ ${x}`)].join('\n') || '(identical)', rows: [['Only in A', String(onlyA.length)], ['Only in B', String(onlyB.length)]] };
-    },
-  },
-  'dns-zone-linter': {
-    fields: [{ id: 'zone', label: 'Zone file content', type: 'textarea', def: 'example.com. 3600 IN SOA ns1.example.com admin.example.com 2026010101 7200 3600 1209600 3600\nwww 3600 IN A 999.1.1.1' }],
-    run: (v) => {
-      const problems: string[] = [];
-      v.zone.split('\n').forEach((line, i) => {
-        const t = line.trim();
-        if (!t || t.startsWith(';')) return;
-        if (/\bIN\s+A\s+(\S+)/i.test(t)) {
-          const ip = t.match(/\bIN\s+A\s+(\S+)/i)![1];
-          if (!N.isValidIPv4(ip)) problems.push(`line ${i + 1}: invalid A address ${ip}`);
-        }
-        if (/\bIN\s+AAAA\s+(\S+)/i.test(t)) {
-          const ip = t.match(/\bIN\s+AAAA\s+(\S+)/i)![1];
-          if (!N.isValidIPv6(ip)) problems.push(`line ${i + 1}: invalid AAAA address ${ip}`);
-        }
-        if (/\sIN\s+MX\s+\S+\s*$/i.test(t)) problems.push(`line ${i + 1}: MX missing target`);
-        if (!/\bIN\b/i.test(t) && !t.startsWith('$')) problems.push(`line ${i + 1}: missing IN class`);
-      });
-      return { rows: [['Problems', problems.join('\n') || 'none found']] };
-    },
-  },
-  'dhcp-option-encoder': {
-    fields: [
-      { id: 'opt', label: 'Option number', type: 'number', def: '6' },
-      { id: 'kind', label: 'Value type', type: 'select', options: ['ip-list', 'string', 'uint32', 'hex'], def: 'ip-list' },
-      { id: 'value', label: 'Value', def: '8.8.8.8, 1.1.1.1', ph: 'per type' },
-    ],
-    run: (v) => {
-      const opt = parseInt(v.opt, 10);
-      if (!(opt >= 0 && opt <= 255)) return err('Option 0-255');
-      let hex: string | null = null;
-      if (v.kind === 'ip-list') hex = N.encodeIPv4List(v.value);
-      else if (v.kind === 'string') hex = Array.from(new TextEncoder().encode(v.value)).map((b) => b.toString(16).padStart(2, '0')).join('').toUpperCase();
-      else if (v.kind === 'uint32') { const n = parseInt(v.value, 10); if (!Number.isFinite(n) || n < 0 || n > 0xffffffff) return err('uint32 0..4294967295'); hex = n.toString(16).padStart(8, '0').toUpperCase(); }
-      else { if (!/^[0-9a-f]+$/i.test(v.value.replace(/\s/g, '')) || v.value.replace(/\s/g, '').length % 2) return err('hex pairs required'); hex = v.value.replace(/\s/g, '').toUpperCase(); }
-      if (!hex) return err('Could not encode value');
-      const enc = N.dhcpOptionHex(opt, hex);
-      return enc ? { rows: [['Option', String(opt)], ['Length', String(hex.length / 2) + ' bytes'], ['Encoded hex', enc]] } : err('Encode failed');
     },
   },
   'dhcp-lease': {
@@ -693,10 +295,6 @@ export const SPECS: Record<string, Spec> = {
       return { rows: [['Lease (T)', r.lease], ['Renewal T1 (50%)', r.t1], ['Rebinding T2 (87.5%)', r.t2]] };
     },
   },
-  'dhcpv6-duid': {
-    fields: [{ id: 'type', label: 'DUID type', type: 'select', options: ['DUID-LLT', 'DUID-LL'], def: 'DUID-LLT' }],
-    run: (v) => ({ rows: [[v.type, v.type === 'DUID-LLT' ? N.duidLLT() : N.duidLL()]] }),
-  },
   'dhcpv6-iaid': {
     fields: [{ id: 'mac', label: 'MAC address', def: '00:1A:2B:3C:4D:5E' }],
     run: (v) => {
@@ -704,14 +302,8 @@ export const SPECS: Record<string, Spec> = {
       return r ? { rows: [['IAID (hex)', r]] } : err('Invalid MAC');
     },
   },
-  'dhcp-snippets': {
-    fields: [
-      { id: 'subnet', label: 'Subnet', def: '192.168.10.0/24' },
-      { id: 'pool', label: 'Pool range', def: '192.168.10.100 - 192.168.10.200' },
-    ],
-    run: (v) => ({ text: `--- Kea ---\n${N.keaSnippet(v.subnet, v.pool)}\n\n--- ISC dhcpd ---\n${N.iscSnippet(v.subnet, v.pool)}` }),
-  },
   'dns-lookup': {
+    network: true,
     fields: [
       { id: 'name', label: 'Domain', def: 'example.com' },
       { id: 'type', label: 'Record type', type: 'select', options: ['A', 'AAAA', 'MX', 'TXT', 'NS', 'SOA', 'CNAME', 'CAA', 'SRV'], def: 'A' },
@@ -724,6 +316,7 @@ export const SPECS: Record<string, Spec> = {
     },
   },
   'dns-propagation': {
+    network: true,
     fields: [{ id: 'name', label: 'Domain', def: 'example.com' }, { id: 'type', label: 'Type', type: 'select', options: ['A', 'AAAA', 'MX', 'TXT', 'NS'], def: 'A' }],
     run: async (v) => {
       const res = await N.dohMulti(v.name, v.type);
@@ -731,16 +324,20 @@ export const SPECS: Record<string, Spec> = {
     },
   },
   'dns-reverse-lookup': {
-    fields: [{ id: 'ip', label: 'IPv4 address', def: '8.8.8.8' }],
+    network: true,
+    fields: [{ id: 'ip', label: 'IPv4 or IPv6 address', def: '8.8.8.8' }],
     run: async (v) => {
-      const z = N.reverseZoneIPv4(v.ip);
-      if (!z) return err('Invalid IPv4');
-      const q = await N.dohQuery(z, 'PTR');
-      const answers = ((q.data?.Answer as { data?: string }[] | undefined) ?? []).map((a) => a.data ?? '');
-      return { rows: [['PTR zone', z], ['PTR record', answers.join(', ') || '(none)'], ['Latency', q.ms + ' ms']] };
+      const ip = parseIp(v.ip);
+      if (!ip) return err('Invalid IP address');
+      const name = ptrName(ip.v, ip.n);
+      const names = (await doh(name, 'PTR')).answers.filter((a) => a.type === 12).map((a) => a.data);
+      // Confirmation directe : le nom doit résoudre vers la même adresse (exigé par les serveurs de messagerie).
+      const back = names[0] ? (await doh(names[0], ip.v === 4 ? 'A' : 'AAAA')).answers.some((a) => parseIp(a.data)?.n === ip.n) : false;
+      return { rows: [['PTR name', name], ['PTR record', names.join(', ') || '(none)'], ['Resolves back to the address', back ? 'YES' : 'NO']] };
     },
   },
   'dns-query-performance': {
+    network: true,
     fields: [{ id: 'name', label: 'Domain', def: 'google.com' }],
     run: async (v) => {
       const res = await N.dohMulti(v.name, 'A');
@@ -750,33 +347,8 @@ export const SPECS: Record<string, Spec> = {
       return { rows };
     },
   },
-  'dns-dmarc-check': {
-    fields: [{ id: 'domain', label: 'Domain', def: 'google.com' }],
-    run: async (v) => {
-      const q = await N.dohQuery(`_dmarc.${v.domain}`, 'TXT');
-      const answers = ((q.data?.Answer as { data?: string }[] | undefined) ?? []).map((a) => (a.data ?? '').replace(/^"|"$/g, ''));
-      const rec = answers.find((a) => a.startsWith('v=DMARC1'));
-      return { rows: [['DMARC record', rec || '(none found)']], text: rec || '' };
-    },
-  },
-  'dns-spf-check': {
-    fields: [{ id: 'domain', label: 'Domain', def: 'google.com' }],
-    run: async (v) => {
-      const q = await N.dohQuery(v.domain, 'TXT');
-      const answers = ((q.data?.Answer as { data?: string }[] | undefined) ?? []).map((a) => (a.data ?? '').replace(/^"|"$/g, ''));
-      const rec = answers.find((a) => a.startsWith('v=spf1'));
-      return { rows: [['SPF record', rec || '(none found)']] };
-    },
-  },
-  'dns-caa-check': {
-    fields: [{ id: 'domain', label: 'Domain', def: 'google.com' }],
-    run: async (v) => {
-      const q = await N.dohQuery(v.domain, 'CAA');
-      const answers = ((q.data?.Answer as { data?: string }[] | undefined) ?? []).map((a) => a.data ?? '');
-      return { text: answers.join('\n') || '(no CAA records)', rows: [['CAA records', String(answers.length)]] };
-    },
-  },
   'dns-mx-health': {
+    network: true,
     fields: [{ id: 'domain', label: 'Domain', def: 'gmail.com' }],
     run: async (v) => {
       const q = await N.dohQuery(v.domain, 'MX');
@@ -793,17 +365,8 @@ export const SPECS: Record<string, Spec> = {
       return { rows, text: lines.join('\n') };
     },
   },
-  'dns-dnssec-check': {
-    fields: [{ id: 'domain', label: 'Domain', def: 'cloudflare.com' }],
-    run: async (v) => {
-      const q = await N.dohQuery(v.domain, 'A');
-      const ad = (q.data?.AD as boolean | undefined) ?? false;
-      const key = await N.dohQuery(v.domain, 'DNSKEY');
-      const keys = ((key.data?.Answer as unknown[] | undefined) ?? []).length;
-      return { rows: [['AD flag (authentic data)', ad ? 'YES — DNSSEC validated' : 'NO'], ['DNSKEY records', String(keys)], ['Note', 'AD is set by the validating resolver (dns.google)']] };
-    },
-  },
   'dnsbl-check': {
+    network: true,
     fields: [{ id: 'ip', label: 'IPv4 address', def: '127.0.0.2' }, { id: 'zone', label: 'DNSBL zone', def: 'zen.spamhaus.org' }],
     run: async (v) => {
       try {
@@ -814,21 +377,8 @@ export const SPECS: Record<string, Spec> = {
   },
 };
 
-// Slugs historiques du registre « développeur » : mêmes moteurs que leurs équivalents réseau, plus variantes dédiées.
-SPECS['subnet-calculator'] = {
-  fields: [{ id: 'cidr', label: 'IPv4 CIDR or "IP mask"', def: '192.168.1.42/24', ph: '10.0.0.0/8 or 10.0.0.0 255.0.0.0' }],
-  run: (v) => {
-    const m = v.cidr.trim().match(/^(\S+)\s+(\d+\.\d+\.\d+\.\d+)$/);
-    let input = v.cidr.trim();
-    if (m) {
-      const mask = N.parseIPv4(m[2]);
-      const pre = mask === null ? -1 : N.maskToPrefix(mask);
-      if (pre < 0) return err('Invalid subnet mask');
-      input = `${m[1]}/${pre}`;
-    }
-    return SPECS['ipv4-subnet-calculator'].run({ cidr: input });
-  },
-};
+Object.assign(SPECS, NETWORK_SPECS_EXTRA);
+
 SPECS['cidr-splitter'] = {
   fields: [{ id: 'cidr', label: 'Network to split', def: '10.0.0.0/16' }, { id: 'count', label: 'Number of subnets', type: 'number', def: '4' }],
   run: (v) => {
@@ -839,31 +389,7 @@ SPECS['cidr-splitter'] = {
     return { text: res.join('\n'), rows: [['Subnets', String(res.length)], ['New prefix', res[0].slice(res[0].indexOf('/'))]] };
   },
 };
-SPECS['ip-range-to-cidr'] = SPECS['ip-range-to-cidrs'];
-SPECS['ip-converter'] = {
-  fields: [{ id: 'ip', label: 'IPv4 address', def: '192.168.1.10' }],
-  run: (v) => {
-    const reps = N.ipRepresentations(v.ip);
-    if (!reps) return err('Enter a valid IPv4 address');
-    const mapped = N.ipv4ToIPv6Mapped(v.ip);
-    return { rows: [...reps.map((r): Row => [r.label, r.value]), ...(mapped ? [['IPv4-mapped IPv6', mapped] as Row] : [])] };
-  },
-};
-SPECS['ipv6-calculator'] = {
-  fields: [{ id: 'ip', label: 'IPv6 address or prefix', def: '2001:db8:0:0:0:0:0:1/64', ph: '2001:db8::/48' }],
-  run: (v) => {
-    const [addr, pre] = v.ip.trim().split('/');
-    const n = N.parseIPv6(addr);
-    if (n === null) return err('Enter a valid IPv6 address, e.g. 2001:db8::1 or 2001:db8::/48');
-    const rows: Row[] = [['Compressed', N.ipv6ToCompressed(n)], ['Expanded', N.ipv6ToExpanded(n)]];
-    if (pre !== undefined) {
-      const info = N.ipv6PrefixInfo(v.ip.trim());
-      if (!info) return err('Invalid prefix length (0-128)');
-      rows.push(['Network', info.network], ['Prefix length', `/${info.prefix}`], ['Range start', info.rangeStart], ['Range end', info.rangeEnd], ['Total addresses', info.total]);
-    }
-    return { rows };
-  },
-};
+const REGENERATE = new Set(['random-ip', 'dkim-keygen']);
 
 export function NetworkEngine({ tool }: ToolEngineProps) {
   const slug = tool.slug;
@@ -873,21 +399,24 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
     spec?.fields.forEach((f) => { v[f.id] = f.def ?? (f.type === 'select' ? f.options?.[0] ?? '' : ''); });
     return v;
   });
-  const { t } = useLang();
+  const { t, lang } = useLang();
+  const runId = useRef(0);
   const [out, setOut] = useState<Out | null>(null);
   const [copied, setCopied] = useState(false);
   const [busy, setBusy] = useState(false);
 
   const run = async () => {
     if (!spec) return;
+    // Une exécution plus récente rend les précédentes caduques (réponses DoH ou clés RSA tardives).
+    const id = ++runId.current;
     setBusy(true);
     try {
-      const r = await spec.run(vals);
-      setOut(r);
+      const r = await spec.run(vals, lang);
+      if (id === runId.current) setOut(r);
     } catch (e) {
-      setOut(err((e as Error).message));
+      if (id === runId.current) setOut(err((e as Error).message));
     } finally {
-      setBusy(false);
+      if (id === runId.current) setBusy(false);
     }
   };
 
@@ -900,15 +429,19 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
   }, [slug]);
 
   useEffect(() => {
-    if (spec && spec.fields.length <= 4) run();
+    if (!spec) return;
+    // Requête DoH : aucun envoi pendant la saisie ; un résultat devenu obsolète est effacé.
+    if (spec.network) { runId.current++; setBusy(false); setOut(null); } else run();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [JSON.stringify(vals), slug]);
+  }, [JSON.stringify(vals), slug, lang]);
 
   const copy = (s: string) => {
     navigator.clipboard?.writeText(s);
     setCopied(true);
     setTimeout(() => setCopied(false), 1200);
   };
+
+  const copyText = [out?.table?.map((r) => r.map((c) => netLabel(c, lang)).join('\t')).join('\n'), out?.text].filter(Boolean).join('\n\n');
 
   if (!spec) {
     return (
@@ -921,9 +454,9 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
   return (
     <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1fr_1fr]">
       <div className="card p-5 space-y-4">
-        {spec.fields.map((f) => (
+        {spec.fields.filter((f) => !f.when || f.when(vals)).map((f) => (
           <div key={f.id}>
-            <label className="mb-1.5 block text-[12px] font-extrabold text-[var(--ink-2)]">{f.label}</label>
+            <label className="mb-1.5 block text-[12px] font-extrabold text-[var(--ink-2)]">{netLabel(f.label, lang)}</label>
             {f.type === 'textarea' ? (
               <textarea
                 className="jk-input w-full font-mono text-[13px]"
@@ -955,7 +488,7 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
           <button type="button" onClick={run} disabled={busy} className="jk-btn jk-btn-primary inline-flex items-center gap-2 px-4 py-2 text-[13px]">
             <Play className="size-3.5" /> {busy ? t('working') : t('run')}
           </button>
-          {spec.fields.length === 0 && (
+          {(spec.fields.length === 0 || REGENERATE.has(slug)) && (
             <button type="button" onClick={run} className="jk-btn inline-flex items-center gap-2 px-4 py-2 text-[13px]">
               <Dices className="size-3.5" /> {t('generateNew')}
             </button>
@@ -963,15 +496,15 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
         </div>
         {out?.error && (
           <div className="rounded-[8px] border border-red-300 bg-red-50 p-3 text-[13px] text-red-700 dark:border-red-900 dark:bg-red-950 dark:text-red-300">
-            {out.error}
+            {netLabel(out.error, lang)}
           </div>
         )}
       </div>
       <div className="card p-5 space-y-3">
         <div className="flex items-center justify-between">
           <div className="text-[13px] font-extrabold">{t('result')}</div>
-          {out?.text && (
-            <button type="button" onClick={() => copy(out.text!)} className="jk-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]">
+          {copyText && (
+            <button type="button" onClick={() => copy(copyText)} className="jk-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[12px]">
               {copied ? <Check className="size-3.5" /> : <Copy className="size-3.5" />} {copied ? t('copied') : t('copy')}
             </button>
           )}
@@ -980,16 +513,32 @@ export function NetworkEngine({ tool }: ToolEngineProps) {
           <dl className="divide-y divide-[var(--edge)] overflow-hidden rounded-[10px] border border-[var(--edge)]">
             {out.rows.map(([k, v], i) => (
               <div key={i} className="grid grid-cols-1 gap-0.5 sm:grid-cols-[180px_1fr] sm:gap-3 bg-[var(--paper)] px-3.5 py-2.5">
-                <dt className="text-[12px] font-bold text-[var(--ink-3)]">{k}</dt>
-                <dd className="break-all font-mono text-[12.5px]">{v}</dd>
+                <dt className="text-[12px] font-bold text-[var(--ink-3)]">{netLabel(k, lang)}</dt>
+                <dd className="min-w-0 whitespace-pre-wrap [overflow-wrap:anywhere] font-mono text-[12.5px]">{netLabel(v, lang)}</dd>
               </div>
             ))}
           </dl>
         )}
-        {out?.text && (
-          <pre className="max-h-[420px] overflow-auto rounded-[10px] border border-[var(--edge)] bg-[var(--paper)] p-3.5 font-mono text-[12.5px] whitespace-pre-wrap break-all">{out.text}</pre>
+        {out?.table && (
+          <div tabIndex={0} role="region" aria-label={t('result')} className="max-h-[560px] overflow-auto rounded-[10px] border border-[var(--edge)] bg-[var(--paper)]">
+            <table className="w-full text-left text-[12.5px]">
+              <thead>
+                <tr>{out.table[0].map((h) => <th key={h} scope="col" className="sticky top-0 border-b border-[var(--edge)] bg-[var(--paper)] px-3 py-2 text-[12px] font-bold text-[var(--ink-2)]">{netLabel(h, lang)}</th>)}</tr>
+              </thead>
+              <tbody>
+                {out.table.slice(1).map((r, i) => (
+                  <tr key={i} className="border-b border-[var(--edge)] last:border-0">
+                    {r.map((c, j) => <td key={j} className={`px-3 py-1.5 align-top ${j === 0 ? 'whitespace-nowrap font-mono font-bold' : '[overflow-wrap:anywhere]'}`}>{netLabel(c, lang)}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         )}
-        {!out && <p className="text-[12.5px] text-[var(--ink-3)]">{t('resultsAppearHere')}</p>}
+        {out?.text && (
+          <pre tabIndex={0} className="max-h-[420px] overflow-auto rounded-[10px] border border-[var(--edge)] bg-[var(--paper)] p-3.5 font-mono text-[12.5px] whitespace-pre-wrap [overflow-wrap:anywhere]">{out.text}</pre>
+        )}
+        {!out && <p className="text-[12.5px] text-[var(--ink-3)]">{t(spec.network ? 'networkRunHint' : 'resultsAppearHere')}</p>}
       </div>
     </div>
   );

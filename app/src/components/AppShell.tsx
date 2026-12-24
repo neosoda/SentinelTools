@@ -58,6 +58,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     : null;
   const activeTool = activeToolSlug ? TOOL_BY_SLUG[activeToolSlug] : null;
 
+  // Hors ligne : service worker en production seulement (contexte sécurisé requis).
+  useEffect(() => {
+    if (process.env.NODE_ENV === 'production' && 'serviceWorker' in navigator && window.isSecureContext) {
+      navigator.serviceWorker.register('/sw.js').catch(() => { /* navigation privée ou stockage refusé */ });
+    }
+  }, []);
+
   useEffect(() => {
     if (activeCatId) {
       setExpandedCats((prev) => ({ ...prev, [activeCatId]: true }));
@@ -285,7 +292,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             {!sidebarCollapsed && (
               <>
                 <span className="min-w-0 flex-1 text-[13.5px] font-semibold leading-tight text-[var(--ink)]">
-                  Search everything
+                  {t("openSearch")}
                 </span>
                 <span className="inline-flex items-center gap-0.5">
                   <kbd className="min-w-[20px] rounded-[3px] border border-[var(--edge)] bg-[var(--surface)] px-1 text-center font-mono text-[10.5px] leading-[16px] font-bold text-[var(--ink-2)] shadow-[1px_1px_0_var(--shadow-color)]">
@@ -332,7 +339,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
           {!sidebarCollapsed && (
             <div className="mt-5 mb-1.5 px-2 text-[11.5px] font-semibold text-[var(--ink-3)]">
-              Tools
+              {t("toolsLabel")}
             </div>
           )}
 
@@ -749,7 +756,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <span className="absolute top-0 inset-x-3 h-[3px] bg-[var(--ink)]" />
           )}
           <Settings className="size-5" strokeWidth={2} />
-          <span>Settings</span>
+          <span>{t("settings")}</span>
         </Link>
       </nav>
 

@@ -31,7 +31,6 @@ export default {
   'image-recolor': ['Recolorier une image', 'Remplacer une couleur par une autre'],
   'transparent-bg': ['Fond transparent', 'Rendre la couleur de bord transparente'],
   'api-key-generator': ['Générateur de clé API', 'Clé API aléatoire avec préfixe optionnel'],
-  'hex-key-generator': ['Générateur de clé hex', 'Clé cryptographique aléatoire en hexa'],
   'django-secret-key': ['Générateur SECRET_KEY Django', 'Clé aléatoire de 50 caractères pour Django'],
   'mongodb-objectid': ['Générateur ObjectId MongoDB', 'ObjectId hex de 24 caractères'],
   'wifi-password-generator': ['Générateur de mot de passe WiFi', 'Mot de passe WiFi sans ambiguïté'],

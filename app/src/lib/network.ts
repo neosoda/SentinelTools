@@ -58,7 +58,10 @@ export function parseCidr(s: string): { ip: number; prefix: number } | null {
 }
 
 export function cidrInfo(input: string): CidrInfo | null {
-  const p = parseCidr(input);
+  const m = input.trim().match(/^(\S+)[\s/]+(\d+\.\d+\.\d+\.\d+)$/);
+  const mask4 = m ? parseIPv4(m[2]) : null;
+  if (m && (mask4 === null || maskToPrefix(mask4) < 0)) return null;
+  const p = parseCidr(m ? `${m[1]}/${maskToPrefix(mask4!)}` : input);
   if (!p) return null;
   const mask = prefixToMask(p.prefix);
   const network = (p.ip & mask) >>> 0;
@@ -111,73 +114,6 @@ export function cidrToRange(ip: number, prefix: number): Range {
   const mask = prefixToMask(prefix);
   const start = (ip & mask) >>> 0;
   return [start, (start | (~mask >>> 0)) >>> 0];
-}
-
-export function rangeToCidrs(start: number, end: number): string[] {
-  const out: string[] = [];
-  let s = start >>> 0, e = end >>> 0;
-  if (s > e) return out;
-  while (s <= e) {
-    let maxSize = 1;
-    while (maxSize * 2 <= e - s + 1 && (s & (maxSize * 2 - 1)) === 0 && maxSize < 2 ** 32) maxSize *= 2;
-    const prefix = 32 - Math.round(Math.log2(maxSize));
-    const mask = prefixToMask(prefix);
-    const blockStart = (s & mask) >>> 0;
-    out.push(`${intToIPv4(blockStart)}/${prefix}`);
-    // Keep the 2^32 sentinel as a Number; truncating to uint32 wraps to zero.
-    s = blockStart + 2 ** (32 - prefix);
-  }
-  return out;
-}
-
-export function normalizeRanges(ranges: Range[]): Range[] {
-  const sorted = [...ranges].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
-  const out: Range[] = [];
-  for (const r of sorted) {
-    const last = out[out.length - 1];
-    if (last && r[0] <= last[1] + 1) {
-      if (r[1] > last[1]) last[1] = r[1];
-    } else out.push([r[0], r[1]]);
-  }
-  return out;
-}
-
-export function rangesUnion(a: Range[], b: Range[]): Range[] {
-  return normalizeRanges([...a, ...b]);
-}
-
-export function rangesIntersect(a: Range[], b: Range[]): Range[] {
-  const out: Range[] = [];
-  for (const [s1, e1] of a) for (const [s2, e2] of b) {
-    const s = Math.max(s1, s2), e = Math.min(e1, e2);
-    if (s <= e) out.push([s, e]);
-  }
-  return normalizeRanges(out);
-}
-
-export function rangesDiff(a: Range[], b: Range[]): Range[] {
-  let cur = normalizeRanges(a);
-  for (const [bs, be] of normalizeRanges(b)) {
-    const next: Range[] = [];
-    for (const [s, e] of cur) {
-      if (be < s || bs > e) { next.push([s, e]); continue; }
-      if (bs > s) next.push([s, bs - 1]);
-      if (be < e) next.push([be + 1, e]);
-    }
-    cur = next;
-  }
-  return cur;
-}
-
-export function rangesGaps(a: Range[]): Range[] {
-  const n = normalizeRanges(a);
-  const out: Range[] = [];
-  for (let i = 1; i < n.length; i++) out.push([n[i - 1][1] + 1, n[i][0] - 1]);
-  return out.filter(([s, e]) => s <= e);
-}
-
-export function rangeContains(outer: Range, inner: Range): boolean {
-  return outer[0] <= inner[0] && inner[1] <= outer[1];
 }
 
 // Split a CIDR into N equal subnets (prefix increases by log2(n), n must be power of 2)
@@ -302,13 +238,6 @@ export function ipv6PrefixInfo(input: string): { network: string; prefix: number
   };
 }
 
-export function ipv6SolicitedNode(addr: string): string | null {
-  const v = parseIPv6(addr);
-  if (v === null) return null;
-  const low = v & 0xffffffffn;
-  return ipv6ToCompressed((0xff02000000000000000000000000n << 32n) | 0x1n << 32n | 0xff000000n | low).replace(/^/, 'ff02::1:ff');
-}
-
 export function macToEUI64(mac: string): string | null {
   const m = mac.trim().toLowerCase().match(/^([0-9a-f]{2})[:-]?([0-9a-f]{2})[:-]?([0-9a-f]{2})[:-]?([0-9a-f]{2})[:-]?([0-9a-f]{2})[:-]?([0-9a-f]{2})$/);
   if (!m) return null;
@@ -334,18 +263,11 @@ export function ipv4ToIPv6Mapped(ipv4: string): string | null {
   return ipv6ToCompressed(0xffff00000000n + BigInt(v));
 }
 
-export function ipv6ToIPv4Mapped(addr: string): string | null {
-  const v = parseIPv6(addr);
-  if (v === null) return null;
-  if ((v >> 32n) !== 0xffffn) return null;
-  return intToIPv4(Number(v & 0xffffffffn));
-}
-
 export function ipv4ToNat64(ipv4: string, prefix = '64:ff9b::'): string | null {
   const v = parseIPv4(ipv4);
   if (v === null) return null;
-  const p = parseIPv6(prefix);
-  if (p === null) return null;
+  const p = parseIPv6(prefix.replace(/\/96$/, ''));
+  if (p === null || (p & 0xffffffffn) !== 0n) return null;
   return ipv6ToCompressed(p | BigInt(v));
 }
 
@@ -363,59 +285,8 @@ export function generateULA(): string {
   return ipv6ToCompressed(parseIPv6(hex)!);
 }
 
-export function randomIPv4(): string {
-  const b = new Uint8Array(4);
-  crypto.getRandomValues(b);
-  return Array.from(b).join('.');
-}
-
-export function randomIPv6(): string {
-  const b = new Uint8Array(16);
-  crypto.getRandomValues(b);
-  let v = 0n;
-  for (const x of b) v = (v << 8n) | BigInt(x);
-  return ipv6ToCompressed(v);
-}
-
-export function enumerateRange(start: string, end: string, limit = 1000): string[] | null {
-  const s = parseIPv4(start), e = parseIPv4(end);
-  if (s === null || e === null || s > e) return null;
-  const out: string[] = [];
-  for (let i = s; i <= Math.min(e, s + limit - 1); i++) out.push(intToIPv4(i >>> 0));
-  return out;
-}
-
-export function nthIp(start: string, n: number): string | null {
-  const s = parseIPv4(start);
-  if (s === null || n < 0) return null;
-  return intToIPv4((s + n) >>> 0);
-}
-
-export function ipDistance(a: string, b: string): number | null {
-  const x = parseIPv4(a), y = parseIPv4(b);
-  if (x === null || y === null) return null;
-  return Math.abs(y - x);
-}
-
 export function isValidIPv4(s: string): boolean { return parseIPv4(s) !== null; }
 export function isValidIPv6(s: string): boolean { return parseIPv6(s) !== null; }
-
-export function ipv4Regex(): string {
-  return '^(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)(\\.(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)){3}$';
-}
-
-export function ipRepresentations(ip: string): { label: string; value: string }[] | null {
-  const v = parseIPv4(ip);
-  if (v === null) return null;
-  return [
-    { label: 'Dotted decimal', value: intToIPv4(v) },
-    { label: 'Integer (uint32)', value: String(v) },
-    { label: 'Hexadecimal', value: '0x' + v.toString(16).padStart(8, '0') },
-    { label: 'Octal', value: '0' + v.toString(8).padStart(11, '0') },
-    { label: 'Binary', value: v.toString(2).padStart(32, '0').replace(/(.{8})/g, '$1 ').trim() },
-    { label: 'URL integer', value: `http://${v}/` },
-  ];
-}
 
 export function macFormats(mac: string): { label: string; value: string }[] | null {
   const m = mac.trim().toLowerCase().match(/^([0-9a-f]{2})[:-]?([0-9a-f]{2})[:-]?([0-9a-f]{2})[:-]?([0-9a-f]{2})[:-]?([0-9a-f]{2})[:-]?([0-9a-f]{2})$/);
@@ -437,33 +308,53 @@ function escTxt(s: string): string {
   return s.replace(/\\/g, '\\\\').replace(/"/g, '\\"');
 }
 
-export function buildDnsRecord(kind: string, params: Record<string, string>): string | null {
-  const name = params.name?.trim() || '@';
-  const ttl = params.ttl?.trim() || '3600';
+export type DnsKind = 'A' | 'AAAA' | 'CNAME' | 'MX' | 'NS' | 'TXT' | 'SRV' | 'CAA' | 'PTR' | 'NAPTR' | 'RP' | 'SSHFP' | 'TLSA' | 'LOC' | 'SVCB' | 'HTTPS' | 'DS';
+
+/** Coordonnée décimale → « d m s.sss H » (RFC 1876). */
+function locAngle(value: string | undefined, max: number, pos: string, neg: string): string | null {
+  const n = Number(value);
+  if (!value?.trim() || !Number.isFinite(n) || Math.abs(n) > max) return null;
+  const ms = Math.round(Math.abs(n) * 3600_000);
+  return `${Math.floor(ms / 3600_000)} ${Math.floor(ms / 60_000) % 60} ${((ms % 60_000) / 1000).toFixed(3)} ${n < 0 ? neg : pos}`;
+}
+
+export function buildDnsRecord(kind: DnsKind, p: Record<string, string>): string | null {
+  const head = `${p.name?.trim() || '@'} ${p.ttl?.trim() || '3600'} IN ${kind}`;
+  const num = (s: string | undefined, def: number, max = 65535): number | null => {
+    const n = s === undefined || s.trim() === '' ? def : Number(s);
+    return Number.isInteger(n) && n >= 0 && n <= max ? n : null;
+  };
+  const target = p.value?.trim() ?? '';
+  const isHost = /^(\.|@|[a-z0-9_*]([a-z0-9_.*-]*[a-z0-9])?\.?)$/i.test(target);
+  const prio = num(p.priority, 10);
   switch (kind) {
-    case 'A': {
-      const ip = parseIPv4(params.value ?? '');
-      return ip === null ? null : `${name} ${ttl} IN A ${intToIPv4(ip)}`;
+    case 'A': { const ip = parseIPv4(target); return ip === null ? null : `${head} ${intToIPv4(ip)}`; }
+    case 'AAAA': { const v = parseIPv6(target); return v === null ? null : `${head} ${ipv6ToCompressed(v)}`; }
+    case 'CNAME': case 'NS': case 'PTR': return isHost ? `${head} ${target}` : null;
+    case 'MX': return isHost && prio !== null ? `${head} ${prio} ${target}` : null;
+    case 'TXT': return `${head} ${txtEscape(p.value ?? '').join(' ')}`;
+    case 'SRV': {
+      const weight = num(p.weight, 5), port = num(p.port, 443);
+      if (!isHost || prio === null || weight === null || port === null || !p.service?.trim()) return null;
+      return `_${p.service.trim().replace(/^_/, '')}._${p.proto || 'tcp'}.${head} ${prio} ${weight} ${port} ${target}`;
     }
-    case 'AAAA': {
-      const v = parseIPv6(params.value ?? '');
-      return v === null ? null : `${name} ${ttl} IN AAAA ${ipv6ToCompressed(v)}`;
+    case 'CAA': return target ? `${head} ${p.flags || '0'} ${p.tag || 'issue'} "${escTxt(target)}"` : null;
+    case 'NAPTR': {
+      const order = num(p.order, 100), pref = num(p.pref, 10);
+      return order === null || pref === null ? null : `${head} ${order} ${pref} "${escTxt(p.nflags ?? '')}" "${escTxt(p.service ?? '')}" "${escTxt(p.regexp ?? '')}" ${p.replacement?.trim() || '.'}`;
     }
-    case 'CNAME': return `${name} ${ttl} IN CNAME ${params.value?.trim() || ''}`;
-    case 'MX': return `${name} ${ttl} IN MX ${params.priority ?? '10'} ${params.value?.trim() || ''}`;
-    case 'NS': return `${name} ${ttl} IN NS ${params.value?.trim() || ''}`;
-    case 'TXT': return `${name} ${ttl} IN TXT "${escTxt(params.value ?? '')}"`;
-    case 'SRV': return `${params.service ? '_' + params.service : '_s'}.${params.proto ? '_' + params.proto : '_tcp'}.${name} ${ttl} IN SRV ${params.priority ?? '0'} ${params.weight ?? '5'} ${params.port || '443'} ${params.target || ''}`;
-    case 'CAA': return `${name} ${ttl} IN CAA ${params.flags ?? '0'} ${params.tag || 'issue'} "${params.value || ''}"`;
-    case 'PTR': return `${name} ${ttl} IN PTR ${params.value?.trim() || ''}`;
-    case 'NAPTR': return `${name} ${ttl} IN NAPTR ${params.order ?? '100'} ${params.pref ?? '10'} "${params.flags || 'U'}" "${params.service || ''}" "${params.regexp || ''}" ${params.replacement || ''}`;
-    case 'SPF': return `${name} ${ttl} IN TXT "v=spf1 ${params.value || 'a mx -all'}"`;
-    case 'RP': return `${name} ${ttl} IN RP ${params.mailbox || ''} ${params.txt || ''}`;
-    case 'SSHFP': return `${name} ${ttl} IN SSHFP ${params.alg ?? '1'} ${params.fptype ?? '1'} ${(params.fingerprint || '').replace(/:/g, '').toUpperCase()}`;
-    case 'TLSA': return `${name} ${ttl} IN TLSA ${params.usage ?? '3'} ${params.selector ?? '1'} ${params.mtype ?? '1'} ${(params.cert || '').replace(/\s/g, '').toUpperCase()}`;
-    case 'LOC': return `${name} ${ttl} IN LOC ${params.loc || ''}`;
-    case 'SVCB': case 'HTTPS': return `${name} ${ttl} IN ${kind} ${params.priority ?? '1'} ${params.target || '.'} ${params.params || ''}`.trim();
-    case 'DS': return `${name} ${ttl} IN DS ${params.keytag || ''} ${params.alg ?? '8'} ${params.digestType ?? '2'} ${(params.digest || '').toUpperCase()}`;
+    case 'RP': {
+      const m = (p.mailbox ?? '').trim().match(/^([^@\s]+)@([^@\s]+)$/);
+      return m ? `${head} ${m[1].replace(/\./g, '\\.')}.${m[2].replace(/\.?$/, '.')} ${p.txt?.trim() || '.'}` : null;
+    }
+    case 'LOC': {
+      const lat = locAngle(p.lat, 90, 'N', 'S'), lon = locAngle(p.lon, 180, 'E', 'W'), alt = Number(p.alt || 0);
+      return lat && lon && Number.isFinite(alt) ? `${head} ${lat} ${lon} ${alt.toFixed(2)}m 1m 10000m 10m` : null;
+    }
+    case 'SVCB': case 'HTTPS': return isHost && prio !== null ? `${head} ${prio} ${target}${prio && p.params?.trim() ? ` ${p.params.trim()}` : ''}` : null;
+    case 'SSHFP': { const m = (p.rdata ?? '').trim().match(/^([1-46])\s+([12])\s+([0-9a-f\s:]+)$/i); const h = m?.[3].replace(/[\s:]/g, '') ?? ''; return m && h.length === (m[2] === '1' ? 40 : 64) ? `${head} ${m[1]} ${m[2]} ${h.toUpperCase()}` : null; }
+    case 'TLSA': { const m = (p.rdata ?? '').trim().match(/^([0-3])\s+([01])\s+([0-2])\s+([0-9a-f\s:]+)$/i); const h = m?.[4].replace(/[\s:]/g, '') ?? ''; return m && (m[3] === '0' ? h.length % 2 === 0 : h.length === (m[3] === '1' ? 64 : 128)) ? `${head} ${m[1]} ${m[2]} ${m[3]} ${h.toUpperCase()}` : null; }
+    case 'DS': { const m = (p.rdata ?? '').trim().match(/^(\d{1,5})\s+(\d{1,3})\s+([124])\s+([0-9a-f\s]+)$/i); const h = m?.[4].replace(/\s/g, '') ?? ''; return m && Number(m[1]) <= 65535 && h.length === { 1: 40, 2: 64, 4: 96 }[Number(m[3]) as 1 | 2 | 4] ? `${head} ${m[1]} ${m[2]} ${m[3]} ${h.toUpperCase()}` : null; }
     default: return null;
   }
 }
@@ -487,91 +378,43 @@ export function txtEscape(s: string, maxLen = 255): string[] {
   return out.length ? out : ['""'];
 }
 
-export function punycode(domain: string): string | null {
-  try {
-    return new URL(`http://${domain}`).hostname;
-  } catch {
-    return null;
-  }
+export function toAsciiDomain(domain: string): string | null {
+  // Les « _ » (_dmarc, _sip) sont valides en DNS ; l'analyse d'URL n'effectue que la conversion IDNA.
+  if (!domain || /[\s/:?#@\\]/.test(domain)) return null;
+  try { return new URL(`http://${domain}`).hostname || null; } catch { return null; }
 }
 
-export function reverseZoneIPv4(ip: string): string | null {
-  const v = parseIPv4(ip);
-  if (v === null) return null;
-  const o = [24, 16, 8, 0].map((sh) => (v >>> sh) & 255);
-  return `${o[3]}.${o[2]}.${o[1]}.${o[0]}.in-addr.arpa`;
-}
-
-export function reverseZoneIPv6(ip: string): string | null {
-  const v = parseIPv6(ip);
-  if (v === null) return null;
-  const hex = ipv6ToExpanded(v).replace(/:/g, '');
-  return [...hex].reverse().join('.') + '.ip6.arpa';
-}
-
-export function dnskeyTag(dnskeyRdata: string): number {
-  // simplified: sum bytes with rotation per RFC 4034
-  const clean = dnskeyRdata.replace(/\s/g, '');
-  let bytes: number[] = [];
-  const parts = clean.split(' ');
-  // flags(2) protocol(1) alg(1) key(base64)
-  const flags = parseInt(parts[0] ?? '0', 10) & 0xffff;
-  bytes = [flags >> 8, flags & 0xff, parseInt(parts[1] ?? '3', 10), parseInt(parts[2] ?? '8', 10)];
-  const keyB64 = (parts[3] ?? '').replace(/-/g, '+').replace(/_/g, '/');
-  try {
-    const bin = atob(keyB64);
-    for (let i = 0; i < bin.length; i++) bytes.push(bin.charCodeAt(i));
-  } catch { /* ignore */ }
-  let acc = 0;
-  bytes.forEach((b, i) => { acc += i & 1 ? b : b << 8; });
-  acc += (acc >> 16) & 0xffff;
-  return acc & 0xffff;
-}
-
-export async function nsec3Hash(name: string, salt: string, iterations: number): Promise<string | null> {
-  try {
-    let data = new TextEncoder().encode(name.toLowerCase().replace(/\.$/, '') + '.');
-    const saltBytes = salt && salt !== '-' ? hexToBytes(salt) : new Uint8Array(0);
-    for (let i = 0; i <= iterations; i++) {
-      const buf = new Uint8Array(data.length + saltBytes.length);
-      buf.set(data, 0);
-      buf.set(saltBytes, data.length);
-      const hash = new Uint8Array(await crypto.subtle.digest('SHA-1', buf));
-      data = hash;
+/** Décodage Punycode (RFC 3492) d'un nom « xn-- ». */
+export function toUnicodeDomain(ascii: string): string {
+  return ascii.split('.').map((label) => {
+    if (!/^xn--/i.test(label)) return label;
+    const src = label.slice(4).toLowerCase(), cut = src.lastIndexOf('-');
+    const out = cut > 0 ? Array.from(src.slice(0, cut), (c) => c.codePointAt(0)!) : [];
+    let n = 128, i = 0, bias = 72;
+    for (let pos = cut > 0 ? cut + 1 : 0; pos < src.length;) {
+      const old = i;
+      for (let w = 1, k = 36; ; k += 36) {
+        const c = src.charCodeAt(pos++);
+        const digit = c >= 97 && c <= 122 ? c - 97 : c >= 48 && c <= 57 ? c - 22 : 99;
+        if (digit > 35) return label;
+        i += digit * w;
+        const t = k <= bias ? 1 : k >= bias + 26 ? 26 : k - bias;
+        if (digit < t) break;
+        w *= 36 - t;
+      }
+      let delta = old === 0 ? Math.floor((i - old) / 700) : (i - old) >> 1;
+      const len = out.length + 1;
+      delta += Math.floor(delta / len);
+      let k = 0;
+      while (delta > 455) { delta = Math.floor(delta / 35); k += 36; }
+      bias = k + Math.floor((36 * delta) / (delta + 38));
+      n += Math.floor(i / len);
+      i %= len;
+      if (n > 0x10ffff) return label;
+      out.splice(i++, 0, n);
     }
-    return bytesToB32(data);
-  } catch { return null; }
-}
-
-function hexToBytes(hex: string): Uint8Array {
-  const out = new Uint8Array(hex.length / 2);
-  for (let i = 0; i < out.length; i++) out[i] = parseInt(hex.slice(i * 2, i * 2 + 2), 16);
-  return out;
-}
-
-function bytesToB32(bytes: Uint8Array): string {
-  const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
-  let bits = 0, value = 0, out = '';
-  for (const b of bytes) {
-    value = (value << 8) | b;
-    bits += 8;
-    while (bits >= 5) {
-      out += alphabet[(value >>> (bits - 5)) & 31];
-      bits -= 5;
-    }
-  }
-  if (bits > 0) out += alphabet[(value << (5 - bits)) & 31];
-  return out;
-}
-
-export async function dsDigest(dnskeyRdata: string, digestType: 2 | 4): Promise<string | null> {
-  try {
-    const name = 'example.'; // digest input = owner name + rdata; simplified uses rdata only for demo of key tag
-    const enc = new TextEncoder().encode(name + dnskeyRdata.replace(/\s/g, ''));
-    const algo = digestType === 2 ? 'SHA-256' : 'SHA-384';
-    const hash = new Uint8Array(await crypto.subtle.digest(algo, enc));
-    return Array.from(hash).map((b) => b.toString(16).padStart(2, '0')).join('').toUpperCase();
-  } catch { return null; }
+    return String.fromCodePoint(...out);
+  }).join('.');
 }
 
 export function ttlHuman(seconds: number): string {
@@ -591,24 +434,6 @@ export function ttlHuman(seconds: number): string {
 
 // ---------- DHCP ----------
 
-export function dhcpOptionHex(option: number, valueHex: string): string | null {
-  const v = valueHex.replace(/[^0-9a-f]/gi, '');
-  if (!v || v.length % 2) return null;
-  const len = v.length / 2;
-  return `${option.toString(16).padStart(2, '0')}${len.toString(16).padStart(2, '0')}${v}`.toUpperCase();
-}
-
-export function encodeIPv4List(ips: string): string | null {
-  const parts = ips.split(/[,\s]+/).filter(Boolean);
-  const bytes: string[] = [];
-  for (const p of parts) {
-    const v = parseIPv4(p);
-    if (v === null) return null;
-    bytes.push(...[24, 16, 8, 0].map((sh) => ((v >>> sh) & 255).toString(16).padStart(2, '0')));
-  }
-  return bytes.join('').toUpperCase();
-}
-
 export function dhcpLeaseInfo(leaseSeconds: number, renewalPct = 0.5, rebindingPct = 0.875): { t1: string; t2: string; lease: string } {
   return {
     t1: ttlHuman(Math.floor(leaseSeconds * renewalPct)),
@@ -617,40 +442,11 @@ export function dhcpLeaseInfo(leaseSeconds: number, renewalPct = 0.5, rebindingP
   };
 }
 
-export function duidLLT(): string {
-  const t = Math.floor(Date.now() / 1000);
-  const hw = new Uint8Array(6);
-  crypto.getRandomValues(hw);
-  const b = [0, 1, ...[t >> 24 & 255, t >> 16 & 255, t >> 8 & 255, t & 255], ...hw];
-  return b.map((x) => x.toString(16).padStart(2, '0')).join('').toUpperCase();
-}
-
-export function duidLL(): string {
-  const hw = new Uint8Array(6);
-  crypto.getRandomValues(hw);
-  const b = [0, 3, 1, ...hw];
-  return b.map((x) => x.toString(16).padStart(2, '0')).join('').toUpperCase();
-}
-
 export function iaidFromMac(mac: string): string | null {
   const m = macFormats(mac);
   if (!m) return null;
   const bare = m.find((x) => x.label === 'Bare')!.value;
   return parseInt(bare.slice(-8), 16).toString(16).padStart(8, '0').toUpperCase();
-}
-
-export function keaSnippet(subnet: string, pool: string): string {
-  return JSON.stringify({
-    'Dhcp4': {
-      'subnet4': [{ subnet, pools: [{ pool }] }],
-    },
-  }, null, 2);
-}
-
-export function iscSnippet(subnet: string, range: string): string {
-  const [net, prefix] = subnet.split('/');
-  const mask = prefix ? intToIPv4(prefixToMask(parseInt(prefix, 10))) : '255.255.255.0';
-  return `subnet ${net} netmask ${mask} {\n  range ${range};\n}`;
 }
 
 // ---------- DoH diagnostics (only network calls in the app; allowlisted resolvers) ----------

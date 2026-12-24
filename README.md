@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://tools.techsentinel.fr/">
-  <img src=".github/assets/sentineltools-banner.svg" alt="SentinelTools — 686 browser tools, 14 categories, zero file uploads, English and French" width="100%">
+  <img src=".github/assets/sentineltools-banner.svg" alt="SentinelTools — 703 browser tools, 14 categories, zero file uploads, English and French" width="100%">
 </a>
 
 # SentinelTools
@@ -14,7 +14,7 @@ No account. No file uploads. No tracking.
 [**Launch SentinelTools ↗**](https://tools.techsentinel.fr/) · [All tools](TOOL_CATALOG.md) · [Self-host](#self-hosting) · [Français](#français)
 
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-2a2723?style=flat-square)](LICENSE)
-[![Tools](https://img.shields.io/badge/tools-686-aee3c6?style=flat-square)](TOOL_CATALOG.md)
+[![Tools](https://img.shields.io/badge/tools-703-aee3c6?style=flat-square)](TOOL_CATALOG.md)
 [![CI](https://github.com/neosoda/SentinelTools/actions/workflows/ci.yml/badge.svg)](https://github.com/neosoda/SentinelTools/actions/workflows/ci.yml)
 [![Docker](https://img.shields.io/badge/Docker-self--hosted-a9b5ef?style=flat-square)](#self-hosting)
 
@@ -82,11 +82,11 @@ English and French interface and catalog, automatic browser language detection, 
 | [Social](https://tools.techsentinel.fr/social/) | Resize social images, prepare captions and check text lengths |
 | [Security](https://tools.techsentinel.fr/security/) | Password generation, cryptography and security utilities |
 | [Media](https://tools.techsentinel.fr/media/) | Inspect audio and video, extract frames and work with media |
-| [Network](https://tools.techsentinel.fr/network/) | IPv4/IPv6, CIDR, DNS, DHCP and network diagnostics |
+| [Network](https://tools.techsentinel.fr/network/) | IPv4/IPv6, CIDR, DNS, DNSSEC, DHCP, PXE, certificates, HTTP headers and network references |
 
 **Popular tools:** [Merge PDF](https://tools.techsentinel.fr/tools/pdf-merge/) · [Image compressor](https://tools.techsentinel.fr/tools/image-compress/) · [Subnet calculator](https://tools.techsentinel.fr/tools/ipv4-subnet-calculator/) · [DNS lookup](https://tools.techsentinel.fr/tools/dns-lookup/) · [JSON formatter](https://tools.techsentinel.fr/tools/json-formatter/) · [Password generator](https://tools.techsentinel.fr/tools/password-generator/)
 
-[Browse the complete catalog of 686 tools →](TOOL_CATALOG.md)
+[Browse the complete catalog of 703 tools →](TOOL_CATALOG.md)
 
 ## Privacy without compromise
 
@@ -94,7 +94,7 @@ SentinelTools has no application backend or upload endpoint. File processing use
 
 Preferences, favorites and recent activity are stored in your browser. You can erase them from Settings at any time.
 
-**Network exception:** DNS diagnostic tools send DNS-over-HTTPS queries to a strict allowlist (Google, Cloudflare and Quad9). These queries are not offline. Most other tools can continue working offline once their required assets are loaded.
+**Network exception:** DNS diagnostic tools send DNS-over-HTTPS queries to a strict allowlist (Google, Cloudflare and Quad9). They are sent only when you press Run. Pages you have already visited keep working offline.
 
 See the [security documentation](SECURITY.md) for the threat model and security controls.
 
@@ -132,6 +132,7 @@ Tagged images are also published through the [GHCR release workflow](.github/wor
 - Build pack: Dockerfile (or Docker Image with an existing GHCR tag).
 - Internal port: `8080`; health endpoint: `/healthz`.
 - Environment variables: none required.
+- Former addresses: point `nettools.techsentinel.fr` and `gen.techsentinel.fr` to this service to redirect every old page to its replacement.
 - Rollback: redeploy the previous image tag or Git commit.
 
 The supplied container runs nginx as a non-root user. Compose includes read-only filesystem, dropped capabilities, temporary storage and resource limits.
@@ -180,7 +181,7 @@ Found a bug or missing a useful tool? [Open an issue](https://github.com/neosoda
 
 **La boîte à outils universelle, directement dans votre navigateur.**
 
-SentinelTools rassemble 686 outils gratuits dans 14 catégories : PDF, images, développement, données, réseau, cybersécurité et bien plus encore.
+SentinelTools rassemble 703 outils gratuits dans 14 catégories : PDF, images, développement, données, réseau, cybersécurité et bien plus encore.
 
 Aucun compte, aucun envoi de fichiers, aucune télémétrie. Les traitements se font localement dans le navigateur ; seuls les outils de diagnostic DNS utilisent des requêtes DNS-over-HTTPS vers des résolveurs autorisés.
 

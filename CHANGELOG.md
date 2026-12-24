@@ -2,6 +2,30 @@
 
 Toutes les versions notables. Format : [SemVer](https://semver.org/), dates UTC.
 
+## [1.2.0] — 2026-12-24 — Consolidation de GenSentinel et networking-toolbox
+
+686 → **703 outils** : 25 ajoutés, 8 doublons fusionnés (anciennes adresses redirigées, favoris conservés).
+
+### Ajouté
+- **Réseau** : alignement et désagrégation CIDR, aide-mémoire des masques, calculateur MTU/MSS, recherche ASN et préfixe BGP (par DNS), générateur de commandes pour les sondes impossibles en navigateur.
+- **DNS** : délégation/NS/SOA/colle, aplatissement SPF, SSHFP, TLSA, CDS/CDNSKEY, planificateur RRSIG, couverture PTR.
+- **DHCP** : décodeur d'options, option 43 par constructeur, profils PXE, empreintes, options DHCPv6 (23, 24, 25, 39).
+- **Analyse locale** : en-têtes HTTP collés, certificats et chaînes PEM.
+- **Références bilingues** : ports, plages spéciales, ICMP, multicast, 12 notions réseau.
+- Mode hors ligne des pages visitées ; redirections de 191 adresses de networking-toolbox.
+
+### Corrigé
+- Résultats faux : nœud sollicité IPv6, adresse et port Teredo, lien local EUI-64, DS et key tag DNSSEC, NSEC3, nom PTR IPv4, port SRV, NAT64 avec `/96`, DUID-LLT, plage ISC dhcpd.
+- **DKIM** : la clé privée n'était jamais affichée, l'enregistrement publié était donc inutilisable.
+- `cidr-allocator` ignorait la taille demandée ; `supernet-calculator` ne calculait pas de sur-réseau.
+- Les outils DNS envoyaient une requête à chaque frappe ; ils attendent maintenant « Exécuter ».
+
+### Amélioré
+- Calculs CIDR en IPv4 **et** IPv6 ; SPF récursif avec compteur de requêtes ; DMARC et CAA hérités ; correspondance DS/DNSKEY vérifiée localement.
+- Mots de passe : chaque classe garantie, 128 caractères, quatre propositions ; clés en hexadécimal, Base64 ou Base64URL.
+- Champs, résultats et messages réseau traduits en français.
+- Attribution de Networking Toolbox à son autrice, Alicia Sykes.
+
 ## [1.1.0] — 2026-12-13 — Finalisation V1, audit comportemental, durcissement, CI & publication
 
 Cette version corrige des écarts entre le catalogue (« 686 outils ») et la réalité observée par un audit navigateur de chaque outil, finalise l'expérience bilingue FR/EN et prépare la publication en production.

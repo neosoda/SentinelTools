@@ -1,5 +1,8 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 import * as N from '../src/lib/network';
+import { aggregate, formatNet, intersectRanges, mergeRanges, parseNet, ptrName, rangeToNets, subtractRanges } from '../src/lib/ipset';
+
+const cidrs = (a: number, b: number) => rangeToNets({ v: 4, start: BigInt(a), end: BigInt(b) }).map(formatNet);
 
 describe('IPv4/CIDR', () => {
   it('parses and formats IPv4', () => {
@@ -20,8 +23,7 @@ describe('IPv4/CIDR', () => {
     expect(N.maskToPrefix(N.parseIPv4('255.0.255.0')!)).toBe(-1);
   });
   it('rangeToCidrs covers exactly', () => {
-    const cidrs = N.rangeToCidrs(N.parseIPv4('192.168.0.0')!, N.parseIPv4('192.168.3.255')!);
-    expect(cidrs).toEqual(['192.168.0.0/22']);
+    expect(cidrs(N.parseIPv4('192.168.0.0')!, N.parseIPv4('192.168.3.255')!)).toEqual(['192.168.0.0/22']);
   });
   it('splitCidr / vlsm', () => {
     expect(N.splitCidr('10.0.0.0/24', 4)).toEqual(['10.0.0.0/26', '10.0.0.64/26', '10.0.0.128/26', '10.0.0.192/26']);
@@ -30,11 +32,11 @@ describe('IPv4/CIDR', () => {
     expect(v![1].cidr).toBe('192.168.0.64/27');
   });
   it('set ops', () => {
-    const a = N.cidrToRange(N.parseIPv4('10.0.0.0')!, 24);
-    const b = N.cidrToRange(N.parseIPv4('10.0.0.128')!, 25);
-    expect(N.rangesIntersect([a], [b]).length).toBe(1);
-    expect(N.rangesDiff([a], [b]).map(([s, e]) => N.rangeToCidrs(s, e))).toEqual([['10.0.0.0/25']]);
-    expect(N.rangesUnion([], [a, b]).length).toBe(1);
+    const a = parseNet('10.0.0.0/24')!, b = parseNet('10.0.0.128/25')!;
+    expect(intersectRanges([a], [b]).length).toBe(1);
+    expect(subtractRanges([a], [b]).flatMap(rangeToNets).map(formatNet)).toEqual(['10.0.0.0/25']);
+    expect(mergeRanges([a, b]).length).toBe(1);
+    expect(aggregate([parseNet('2001:db8::/33')!, parseNet('2001:db8:8000::/33')!, a]).map(formatNet)).toEqual(['10.0.0.0/24', '2001:db8::/32']);
   });
 });
 
@@ -47,7 +49,7 @@ describe('IPv6', () => {
   });
   it('mapped conversions', () => {
     expect(N.ipv4ToIPv6Mapped('203.0.113.7')).toBe('::ffff:cb00:7107');
-    expect(N.ipv6ToIPv4Mapped('::ffff:203.0.113.7')).toBe('203.0.113.7');
+    expect(N.ipv4ToNat64('203.0.113.7', '64:ff9b::/96')).toBe('64:ff9b::cb00:7107');
     expect(N.ipv4ToNat64('203.0.113.7')).toBe('64:ff9b::cb00:7107');
   });
   it('eui64 / link-local / solicited-node', () => {
@@ -73,17 +75,13 @@ describe('DNS/DHCP builders', () => {
     expect(N.buildDmarc('reject', 100, 'd@example.com')).toContain('p=reject');
   });
   it('reverse zones', () => {
-    expect(N.reverseZoneIPv4('203.0.113.10')).toBe('10.113.0.203.in-addr.arpa');
-    expect(N.reverseZoneIPv6('2001:db8::1')!.endsWith('ip6.arpa')).toBe(true);
+    expect(ptrName(4, BigInt(N.parseIPv4('203.0.113.10')!))).toBe('10.113.0.203.in-addr.arpa');
+    expect(ptrName(6, N.parseIPv6('2001:db8::1')!)).toBe(`1.${'0.'.repeat(23)}8.b.d.0.1.0.0.2.ip6.arpa`);
   });
   it('txt chunking', () => {
     const chunks = N.txtEscape('x'.repeat(600));
     expect(chunks.length).toBe(3);
     expect(chunks[0].length).toBeLessThanOrEqual(257);
-  });
-  it('dhcp options', () => {
-    expect(N.encodeIPv4List('8.8.8.8, 1.1.1.1')).toBe('08080808 01010101'.replace(/ /g, ''));
-    expect(N.dhcpOptionHex(6, '08080808')).toBe('060408080808');
   });
   it('ttl human', () => {
     expect(N.ttlHuman(90061)).toBe('1d 1h 1m 1s');
@@ -116,9 +114,9 @@ describe('preproduction network regressions', () => {
     expect(N.parseIPv6('1:2:3:4:5:6:7:8')).not.toBeNull();
   });
   it('terminates at the IPv4 upper boundary and covers the full address space', () => {
-    expect(N.rangeToCidrs(0xffffffff, 0xffffffff)).toEqual(['255.255.255.255/32']);
-    expect(N.rangeToCidrs(0xfffffffe, 0xffffffff)).toEqual(['255.255.255.254/31']);
-    expect(N.rangeToCidrs(0, 0xffffffff)).toEqual(['0.0.0.0/0']);
+    expect(cidrs(0xffffffff, 0xffffffff)).toEqual(['255.255.255.255/32']);
+    expect(cidrs(0xfffffffe, 0xffffffff)).toEqual(['255.255.255.254/31']);
+    expect(cidrs(0, 0xffffffff)).toEqual(['0.0.0.0/0']);
   });
   it('rejects non-allowlisted paths without issuing a request', async () => {
     const fetch = vi.fn();

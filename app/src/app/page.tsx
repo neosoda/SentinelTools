@@ -525,7 +525,7 @@ export default function HomePage() {
         </ol>
       </section>
 
-      {/* BROWSE 686 TOOLS: 2 per row at 390px, 3 per row at 768px, 6 per row at 1440px */}
+      {/* BROWSE 703 TOOLS: 2 per row at 390px, 3 per row at 768px, 6 per row at 1440px */}
       <section aria-labelledby="cats-h">
         <div className="mb-4 flex items-center gap-3">
           <h2 id="cats-h" className="text-[24px] font-extrabold tracking-[-0.03em]">
@@ -777,9 +777,9 @@ export default function HomePage() {
 
           <div className="mt-6">
             <div className="mb-3 flex items-center justify-between">
-              <div className="text-[14px] font-extrabold">Privacy tools &middot; 36</div>
+              <div className="text-[14px] font-extrabold">Privacy tools &middot; {CATEGORY_BY_ID.security.toolSlugs.length}</div>
               <Link href="/security/" prefetch={false} className="text-[12.5px] font-bold text-[var(--ink)] hover:underline">
-                All 36 &rarr;
+                All {CATEGORY_BY_ID.security.toolSlugs.length} &rarr;
               </Link>
             </div>
             <ul className="grid grid-cols-1 gap-2.5 md:grid-cols-2">
@@ -788,7 +788,7 @@ export default function HomePage() {
                 'text-redactor',
                 'passphrase-generator',
                 'random-string',
-                'secret-generator',
+                'hex-key-generator',
                 'exif-viewer',
                 'exif-remover',
                 'jwt-inspect',

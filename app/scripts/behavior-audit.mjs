@@ -82,7 +82,12 @@ async function audit(page, slug) {
     const isNum = (await inp.getAttribute('type', { timeout: 2000 }).catch(() => null)) === 'number';
     await inp.fill(isNum ? '7' : 'sample 42').catch(() => {});
     await page.waitForTimeout(250);
-    const after = await mainText(page);
+    let after = await mainText(page);
+    if (after === before) {
+      // Outils DoH : rien n'est envoyé pendant la saisie, il faut lancer explicitement.
+      const run = page.locator('main button:visible', { hasText: /^\s*Run/i }).first();
+      if (await run.count()) { await run.click().catch(() => {}); await page.waitForTimeout(400); after = await mainText(page); }
+    }
     if (after === before) findings.push({ slug, kind: 'input-no-effect', detail: 'champ modifié sans changement de sortie' });
     else stats.numberReactive++;
   } else if (info.file > 0) stats.fileOnly++;

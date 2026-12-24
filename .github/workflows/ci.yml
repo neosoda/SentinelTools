@@ -32,6 +32,8 @@ jobs:
           PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
       - name: Audit des dépendances (haute gravité = bloquant)
         run: npm audit --audit-level=high
+      - name: Catalogue et redirections à jour
+        run: node scripts/gen-docs.mjs --check
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
@@ -45,11 +47,11 @@ jobs:
         run: |
           (cd out && python3 -m http.server 8899 >/dev/null 2>&1 &)
           for i in $(seq 1 20); do curl -fs localhost:8899/ >/dev/null && break || sleep 1; done
-      - name: E2E (701 pages + interactions)
+      - name: E2E (718 pages + interactions)
         run: npm run test:e2e
       - name: Parcours fonctionnels
         run: npm run test:journeys
-      - name: Audit comportemental (686 outils)
+      - name: Audit comportemental (703 outils)
         run: npm run audit:behavior
       - name: Accessibilité (axe-core, WCAG A/AA, clair + sombre)
         run: npm run audit:a11y
@@ -86,6 +88,13 @@ jobs:
           curl -fsI localhost:8080/tools/base64/ | grep -i "content-security-policy"
           curl -fs -o /dev/null -w '%{http_code}\n' localhost:8080/tools/ipv4-subnet-calculator/
           test "$(curl -s -o /dev/null -w '%{http_code}' localhost:8080/__preproduction_missing__/ )" = 404
+          # anciennes adresses : outils fusionnés, networking-toolbox et anciens domaines
+          loc() { curl -sI "$@" | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}'; }
+          test "$(loc localhost:8080/tools/ip-converter/)" = /tools/ip-representations/
+          test "$(loc localhost:8080/dhcp/v4/options/pxe-boot-profile)" = /tools/dhcp-pxe-profile/
+          test "$(loc -H 'Host: nettools.techsentinel.fr' localhost:8080/cidr/split)" = https://tools.techsentinel.fr/tools/cidr-splitter/
+          test "$(loc -H 'Host: gen.techsentinel.fr' localhost:8080/)" = https://tools.techsentinel.fr/security/
+          test -z "$(loc localhost:8080/)"
           docker cp st:/usr/share/nginx/html app/out
       - name: E2E derrière nginx et CSP
         run: npm run test:e2e

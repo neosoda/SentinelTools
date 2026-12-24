@@ -1,4 +1,9 @@
 import type { LanguagePreference } from './locale';
+import legacy from '@/data/legacy-routes.json';
+
+/** Outils fusionnés : les favoris et l'historique enregistrés suivent le nouvel identifiant. */
+const ALIASES: Record<string, string> = legacy.aliases;
+const currentSlug = (slug: string): string => ALIASES[slug] ?? slug;
 
 export type ThemePref = 'light' | 'dark' | 'system';
 
@@ -56,7 +61,7 @@ function safeWrite(key: string, val: unknown): void {
 }
 
 export function getFavorites(): string[] {
-  return safeRead<string[]>(KEYS.favorites, []);
+  return [...new Set(safeRead<string[]>(KEYS.favorites, []).map(currentSlug))];
 }
 
 export function toggleFavorite(slug: string): string[] {
@@ -67,7 +72,7 @@ export function toggleFavorite(slug: string): string[] {
 }
 
 export function getRecent(): RecentItem[] {
-  return safeRead<RecentItem[]>(KEYS.recent, []);
+  return safeRead<RecentItem[]>(KEYS.recent, []).map((r) => ({ ...r, toolSlug: currentSlug(r.toolSlug) }));
 }
 
 export function addRecent(item: Omit<RecentItem, 'id' | 'timestamp'>): void {

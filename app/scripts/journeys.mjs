@@ -132,6 +132,47 @@ check('code-to-image : canvas redessiné', (await cv()) !== c1 && (await cv()) >
   }
 }
 
+// Consolidation : outils fusionnés, champs conditionnels, confidentialité DoH, français, hors ligne
+{
+  await page.goto(`${BASE}/tools/ip-converter/`, { waitUntil: 'domcontentloaded' });
+  check('ancienne adresse ip-converter -> ip-representations', page.url().endsWith('/tools/ip-representations/'), page.url());
+  await page.goto(`${BASE}/subnetting/vlsm-calculator`, { waitUntil: 'domcontentloaded' });
+  check('ancienne adresse networking-toolbox redirigée', page.url().endsWith('/tools/vlsm-calculator/'), page.url());
+  await page.evaluate(() => localStorage.setItem('sentinelstudio_favorites_v1', JSON.stringify(['cidr-union', 'random-hex'])));
+  await page.goto(`${BASE}/favorites/`, { waitUntil: 'domcontentloaded' }); await page.waitForTimeout(600);
+  check('favoris : les outils fusionnés suivent', /CIDR Aggregator/.test(await main().innerText()) && /Secret Key Generator/.test(await main().innerText()));
+
+  await open('dns-record-generator');
+  await page.locator('main select').first().selectOption('SRV'); await page.waitForTimeout(300);
+  check('dns-record-generator : champs SRV affichés', /Weight/.test(await main().innerText()) && !/Latitude/.test(await main().innerText()));
+
+  const sent = [];
+  await ctx.route(/dns\.google|cloudflare-dns|quad9/, (r) => { sent.push(r.request().url()); return r.fulfill({ json: { Status: 0, AD: true, Answer: [{ name: 'x', type: 16, TTL: 60, data: 'v=spf1 ip4:192.0.2.0/24 -all' }] }, headers: { 'access-control-allow-origin': '*' } }); });
+  await open('dns-spf-check');
+  await page.locator('main input').first().fill('example.org'); await page.waitForTimeout(400);
+  check('DoH : aucune requête pendant la saisie', sent.length === 0, `${sent.length}`);
+  await page.getByRole('button', { name: /^\s*Run/ }).first().click(); await page.waitForTimeout(500);
+  check('dns-spf-check : évaluation après clic', sent.length > 0 && /-all/.test(await main().innerText()));
+
+  await open('password-generator');
+  const list = await page.locator('main ul code').allInnerTexts();
+  check('password-generator : 4 propositions complètes', list.length === 4 && list.every((p) => /[a-z]/.test(p) && /[A-Z]/.test(p) && /\d/.test(p) && /[^A-Za-z0-9]/.test(p)));
+  await open('dkim-keygen'); await page.waitForTimeout(2500);
+  check('dkim-keygen : clé privée fournie', /BEGIN PRIVATE KEY/.test(await main().innerText()));
+
+  const fr = await browser.newContext({ locale: 'fr-FR' });
+  const p2 = await fr.newPage();
+  await p2.goto(`${BASE}/tools/network-concepts/`); await p2.waitForTimeout(900);
+  const t = await p2.locator('main').innerText();
+  check('français suivi automatiquement (langue système)', /Notion réseau|Notions réseau/.test(t) && /Le nombre après la barre/.test(t));
+  // Hors ligne : la page visitée reste utilisable (contexte sécurisé : localhost ou HTTPS)
+  await p2.evaluate(() => navigator.serviceWorker.ready); await p2.reload(); await p2.waitForTimeout(900);
+  await fr.setOffline(true);
+  await p2.reload(); await p2.waitForTimeout(700);
+  check('hors ligne : page visitée disponible', /Le nombre après la barre/.test(await p2.locator('main').innerText()));
+  await fr.close();
+}
+
 await browser.close();
 let fail = 0;
 for (const [n, ok, x] of results) { if (!ok) fail++; console.log(`${ok ? 'OK  ' : 'FAIL'} ${n}${x ? ' — ' + x : ''}`); }

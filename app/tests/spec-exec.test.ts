@@ -10,7 +10,7 @@ beforeAll(() => {
   vi.stubGlobal('fetch', async () => new Response(JSON.stringify({ Status: 0, Answer: [] }), { headers: { 'content-type': 'application/dns-json' } }));
 });
 
-function defaults(fields: { id: string; def?: string; type?: string; options?: string[] }[] = []) {
+function defaults(fields: { id: string; def?: string; type?: string; options?: readonly string[] }[] = []) {
   const v: Record<string, string> = {};
   for (const f of fields) v[f.id] = f.def ?? (f.type === 'select' ? f.options?.[0] ?? '' : '');
   return v;
@@ -21,10 +21,11 @@ describe('network specs run with defaults', async () => {
   for (const [slug, spec] of Object.entries(SPECS)) {
     it(slug, async () => {
       expect(TOOL_BY_SLUG[slug]).toBeTruthy();
-      const out = await spec.run(defaults(spec.fields));
+      // Le moteur affiche les erreurs levées par les bibliothèques : même comportement ici.
+      const out = await (async () => spec.run(defaults(spec.fields)))().catch((e: Error): { error: string; text?: string; rows?: [string, string][]; table?: string[][] } => ({ error: e.message }));
       const txt = JSON.stringify(out);
       expect(txt).not.toMatch(BAD);
-      expect(out.rows?.length || out.text || out.error).toBeTruthy();
+      expect(out.rows?.length || out.text || out.table || out.error).toBeTruthy();
     });
   }
 });
@@ -32,8 +33,8 @@ describe('network specs run with defaults', async () => {
 describe('outils réseau précédemment sans moteur réel', async () => {
   const { SPECS } = await import('../src/components/tools/engines/NetworkEngine');
   const rows = async (slug: string, v: Record<string, string>) => Object.fromEntries(((await SPECS[slug].run(v)).rows ?? []));
-  it('subnet-calculator accepte « IP masque »', async () => {
-    const r = await rows('subnet-calculator', { cidr: '10.1.2.3 255.255.0.0' });
+  it('ipv4-subnet-calculator accepte « IP masque »', async () => {
+    const r = await rows('ipv4-subnet-calculator', { cidr: '10.1.2.3 255.255.0.0' });
     expect(r['Network address']).toBe('10.1.0.0');
     expect(r['Broadcast address']).toBe('10.1.255.255');
   });
@@ -42,20 +43,14 @@ describe('outils réseau précédemment sans moteur réel', async () => {
     expect(o.text).toBe('10.0.0.0/18\n10.0.64.0/18\n10.0.128.0/18\n10.0.192.0/18');
     expect((await SPECS['cidr-splitter'].run({ cidr: '10.0.0.0/31', count: '8' })).error).toBeTruthy();
   });
-  it('ip-range-to-cidr couvre la plage au plus juste', async () => {
-    expect((await SPECS['ip-range-to-cidr'].run({ start: '10.0.0.0', end: '10.0.0.255' })).text).toBe('10.0.0.0/24');
+  it('ip-range-to-cidrs couvre la plage au plus juste', async () => {
+    expect((await SPECS['ip-range-to-cidrs'].run({ start: '10.0.0.0', end: '10.0.0.255' })).text).toBe('10.0.0.0/24');
   });
-  it('ip-converter donne entier, hex et IPv6 mappée', async () => {
-    const r = await rows('ip-converter', { ip: '192.168.1.10' });
-    expect(r['Integer (uint32)']).toBe('3232235786');
+  it('ip-representations donne entier, hex et IPv6 mappée', async () => {
+    const r = await rows('ip-representations', { ip: '192.168.1.10' });
+    expect(r['Integer']).toBe('3232235786');
     expect(r['Hexadecimal']).toBe('0xc0a8010a');
     expect(r['IPv4-mapped IPv6']).toBeTruthy();
-  });
-  it('ipv6-calculator compresse, étend et calcule le préfixe', async () => {
-    const r = await rows('ipv6-calculator', { ip: '2001:db8:0:0:0:0:0:1/64' });
-    expect(r['Compressed']).toBe('2001:db8::1');
-    expect(r['Prefix length']).toBe('/64');
-    expect((await SPECS['ipv6-calculator'].run({ ip: 'zzz' })).error).toBeTruthy();
   });
 });
 
