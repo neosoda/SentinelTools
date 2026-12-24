@@ -202,7 +202,7 @@ Distributed under the [GNU Affero General Public License v3.0](LICENSE).
 
 <img src="app/public/icon.svg" width="30" height="30" alt="">
 
-**SentinelTools** · An open-source project by [TechSentinel](https://techsentinel.fr/)
+**SentinelTools** · An open-source project by [neosoda](https://github.com/neosoda)
 
 [Website](https://tools.techsentinel.fr/) · [Issues](https://github.com/neosoda/SentinelTools/issues) · [Source code](https://github.com/neosoda/SentinelTools)
 
