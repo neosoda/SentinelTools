@@ -2,7 +2,7 @@
 # Build: docker build -t sentineltools .
 # Run:   docker run -p 8080:8080 sentineltools
 
-FROM node:22-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /app
 # Playwright est une devDependency (tests E2E) : ne pas télécharger les navigateurs dans l'image
 ENV PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
